@@ -254,7 +254,6 @@ export default function Datenschutz() {
           <div className="flex gap-6 text-sm text-gray-500">
             <Link to="/impressum" className="hover:text-white transition-colors">Impressum</Link>
             <Link to="/datenschutz" className="hover:text-white transition-colors">Datenschutz</Link>
-            <Link to="/agb" className="hover:text-white transition-colors">AGB</Link>
           </div>
         </div>
       </footer>

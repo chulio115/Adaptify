@@ -642,7 +642,6 @@ export default function UeberUns() {
             <Link to="/" className="hover:text-white transition-colors">{t('about.footer.home')}</Link>
             <Link to="/impressum" className="hover:text-white transition-colors">{t('footer.legal.imprint')}</Link>
             <Link to="/datenschutz" className="hover:text-white transition-colors">{t('footer.legal.privacy')}</Link>
-            <Link to="/agb" className="hover:text-white transition-colors">{t('footer.legal.terms')}</Link>
           </div>
           
           <p className="text-sm text-gray-600">{t('footer.madeWith')}</p>

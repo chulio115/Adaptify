@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect } from 'react';
-import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { ThemeProvider } from './context/ThemeContext';
 import LandingPage from './components/LandingPage';
 import CookieBanner from './components/CookieBanner';
@@ -8,7 +8,7 @@ import ThemeWave from './components/ThemeWave';
 // Lazy load legal pages for better initial bundle size
 const Impressum = lazy(() => import('./pages/Impressum'));
 const Datenschutz = lazy(() => import('./pages/Datenschutz'));
-const AGB = lazy(() => import('./pages/AGB'));
+// AGB vorübergehend offline, bis ein Anwalt sie geprüft hat (src/pages/AGB.jsx bleibt erhalten)
 const UeberUns = lazy(() => import('./pages/UeberUns'));
 
 // Loading fallback component
@@ -54,11 +54,8 @@ function App() {
               <Datenschutz />
             </Suspense>
           } />
-          <Route path="/agb" element={
-            <Suspense fallback={<PageLoader />}>
-              <AGB />
-            </Suspense>
-          } />
+          {/* AGB offline bis zur anwaltlichen Prüfung */}
+          <Route path="/agb" element={<Navigate to="/" replace />} />
           <Route path="/ueber-uns" element={
             <Suspense fallback={<PageLoader />}>
               <UeberUns />
