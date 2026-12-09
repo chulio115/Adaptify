@@ -35,7 +35,7 @@ export default function Datenschutz() {
       <main className="pt-32 pb-20 px-6">
         <div className="max-w-3xl mx-auto">
           <h1 className="text-4xl md:text-5xl font-bold mb-4">Datenschutzerklärung</h1>
-          <p className="text-gray-400 mb-12">Stand: 28.11.2025</p>
+          <p className="text-gray-400 mb-12">Stand: 09.12.2026</p>
           
           <div className="space-y-10 text-gray-300 leading-relaxed">
             {/* 1. Verantwortlicher */}
@@ -45,10 +45,10 @@ export default function Datenschutz() {
                 Verantwortlicher im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:
               </p>
               <p className="mt-4 p-4 bg-white/5 rounded-xl border border-white/10">
-                <strong className="text-white">Adaptify Labs</strong><br />
-                Inhaber: Julius Schulze<br />
-                Poststraße 7<br />
-                21227 Bendestorf<br />
+                <strong className="text-white">Julius Schulze</strong><br />
+                Adaptify Labs<br />
+                Hamburger Str. 24a<br />
+                21423 Winsen (Luhe)<br />
                 E-Mail: info@adaptify-labs.de<br />
                 Telefon: 0151 5630 3193
               </p>
@@ -86,6 +86,11 @@ export default function Datenschutz() {
                 <li>Telefonnummer (optional)</li>
                 <li>Nachrichteninhalt</li>
               </ul>
+              <p className="mt-4">
+                Anfragen über das Kontaktformular werden über den Formulardienst unseres Hosters 
+                Netlify (Netlify Forms) entgegengenommen und dort gespeichert, bis wir sie löschen. 
+                Zu Netlify siehe Abschnitt 5.
+              </p>
               <h3 className="text-lg font-semibold text-white mt-6 mb-3">Speicherdauer:</h3>
               <p>
                 Die Daten werden gelöscht, sobald sie für die Erreichung des Zweckes ihrer Erhebung 
@@ -137,12 +142,17 @@ export default function Datenschutz() {
               <h2 className="text-2xl font-semibold text-white mb-4">5. Hosting</h2>
               <p>
                 Diese Website wird bei Netlify gehostet. Anbieter ist die Netlify, Inc.,
-                2325 3rd Street, Suite 296, San Francisco, CA 94107, USA.
+                101 2nd Street, San Francisco, CA 94105, USA.
               </p>
               <p className="mt-4">
                 Beim Besuch unserer Website erfasst Netlify automatisch Informationen in sogenannten 
                 Server-Log-Files. Diese Informationen werden temporär in einem Logfile gespeichert. 
                 Die Rechtsgrundlage für die Datenverarbeitung ist Art. 6 Abs. 1 lit. f DSGVO.
+              </p>
+              <p className="mt-4">
+                Dabei können Daten in die USA übermittelt werden. Netlify ist nach eigenen Angaben 
+                unter dem EU-US Data Privacy Framework zertifiziert. Für die USA besteht insoweit ein 
+                Angemessenheitsbeschluss der EU-Kommission (Art. 45 DSGVO).
               </p>
               <p className="mt-4">
                 Weitere Informationen finden Sie in der Datenschutzerklärung von Netlify:{' '}
@@ -154,6 +164,16 @@ export default function Datenschutz() {
                 >
                   Netlify Privacy Policy
                 </a>
+              </p>
+            </section>
+
+            {/* 5a. Schriftarten und Grafiken */}
+            <section>
+              <h2 className="text-2xl font-semibold text-white mb-4">Schriftarten und Grafiken</h2>
+              <p>
+                Schriftarten (Inter) und Logos werden direkt von unserem Server ausgeliefert. 
+                Beim Besuch dieser Website werden dafür keine Verbindungen zu Servern Dritter 
+                (z.B. Google Fonts oder Icon-CDNs) aufgebaut.
               </p>
             </section>
 
@@ -214,7 +234,7 @@ export default function Datenschutz() {
             <section>
               <h2 className="text-2xl font-semibold text-white mb-4">8. Aktualität und Änderung dieser Datenschutzerklärung</h2>
               <p>
-                Diese Datenschutzerklärung ist aktuell gültig und hat den Stand 28.11.2025.
+                Diese Datenschutzerklärung ist aktuell gültig und hat den Stand 09.12.2026.
               </p>
               <p className="mt-4">
                 Durch die Weiterentwicklung unserer Website oder aufgrund geänderter gesetzlicher 

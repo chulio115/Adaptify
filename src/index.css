@@ -2,7 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+/* Inter wird selbst gehostet (@fontsource/inter, Import in src/index.js), keine Anfragen an Google. */
 
 /* ═══════════════════════════════════════════════════════════════
    THEME SYSTEM - CSS Custom Properties with oklch() for smooth transitions

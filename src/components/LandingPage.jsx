@@ -83,28 +83,27 @@ function useFadeIn() {
 }
 
 /**
- * Tech Stack Tools with CDN logos
- * Using Simple Icons CDN for consistent, high-quality SVG logos
+ * Tech Stack Tools with self-hosted logos (public/logos, from simple-icons, CC0)
+ * Self-hosted on purpose: no requests to third-party CDNs (DSGVO)
  */
 const techStackTools = [
-  { name: 'Figma', logo: 'https://cdn.simpleicons.org/figma/white' },
-  { name: 'React', logo: 'https://cdn.simpleicons.org/react/61DAFB' },
-  { name: 'Tailwind CSS', logo: 'https://cdn.simpleicons.org/tailwindcss/06B6D4' },
-  { name: 'GitHub', logo: 'https://cdn.simpleicons.org/github/white' },
-  { name: 'GitHub Copilot', logo: 'https://cdn.simpleicons.org/githubcopilot/white' },
-  { name: 'Supabase', logo: 'https://cdn.simpleicons.org/supabase/3FCF8E' },
-  { name: 'MongoDB', logo: 'https://cdn.simpleicons.org/mongodb/47A248' },
-  { name: 'Netlify', logo: 'https://cdn.simpleicons.org/netlify/00C7B7' },
-  { name: 'Vercel', logo: 'https://cdn.simpleicons.org/vercel/white' },
-  { name: 'Stripe', logo: 'https://cdn.simpleicons.org/stripe/635BFF' },
-  { name: 'Zapier', logo: 'https://cdn.simpleicons.org/zapier/FF4A00' },
-  { name: 'Notion', logo: 'https://cdn.simpleicons.org/notion/white' },
-  { name: 'Slack', logo: 'https://cdn.simpleicons.org/slack/4A154B' },
-  { name: 'Jira', logo: 'https://cdn.simpleicons.org/jira/0052CC' },
-  { name: 'Confluence', logo: 'https://cdn.simpleicons.org/confluence/172B4D' },
-  { name: 'Trello', logo: 'https://cdn.simpleicons.org/trello/0052CC' },
-  { name: 'Webflow', logo: 'https://cdn.simpleicons.org/webflow/4353FF' },
-  { name: 'Zoho', logo: 'https://cdn.simpleicons.org/zoho/C8202B' },
+  { name: 'Figma', logo: '/logos/figma.svg' },
+  { name: 'React', logo: '/logos/react.svg' },
+  { name: 'Tailwind CSS', logo: '/logos/tailwind.svg' },
+  { name: 'GitHub', logo: '/logos/github.svg' },
+  { name: 'GitHub Copilot', logo: '/logos/copilot.svg' },
+  { name: 'Supabase', logo: '/logos/supabase.svg' },
+  { name: 'MongoDB', logo: '/logos/mongodb.svg' },
+  { name: 'Netlify', logo: '/logos/netlify.svg' },
+  { name: 'Vercel', logo: '/logos/vercel.svg' },
+  { name: 'Stripe', logo: '/logos/stripe.svg' },
+  { name: 'Zapier', logo: '/logos/zapier.svg' },
+  { name: 'Notion', logo: '/logos/notion.svg' },
+  { name: 'Jira', logo: '/logos/jira.svg' },
+  { name: 'Confluence', logo: '/logos/confluence.svg' },
+  { name: 'Trello', logo: '/logos/trello.svg' },
+  { name: 'Webflow', logo: '/logos/webflow.svg' },
+  { name: 'Zoho', logo: '/logos/zoho.svg' },
 ];
 
 export default function LandingPage() {
