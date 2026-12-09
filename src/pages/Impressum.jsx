@@ -54,7 +54,7 @@ export default function Impressum() {
               <h2 className="text-xl font-semibold text-white mb-4">Kontakt</h2>
               <p>
                 E-Mail: info@adaptify-labs.de<br />
-                Telefon: 0151 5630 3193
+                Telefon: 0174 6936470
               </p>
             </section>
 

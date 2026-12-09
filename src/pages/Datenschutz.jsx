@@ -50,7 +50,7 @@ export default function Datenschutz() {
                 Hamburger Str. 24a<br />
                 21423 Winsen (Luhe)<br />
                 E-Mail: info@adaptify-labs.de<br />
-                Telefon: 0151 5630 3193
+                Telefon: 0174 6936470
               </p>
             </section>
 
