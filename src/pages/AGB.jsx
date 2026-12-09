@@ -4,8 +4,9 @@ import logo from '../assets/logo.png';
 
 /**
  * AGB Page
- * Standard German Terms and Conditions for IT Services
- * Replace placeholders with actual data
+ * ACHTUNG: ANWALT PRÜFEN LASSEN, bevor diese AGB wieder online gehen.
+ * Offene Punkte (Audit 09.12.2026): Gerichtsstand-Platzhalter in § 12, gilt laut § 1 Abs. 3
+ * auch für Verbraucher, aber keine Widerrufsbelehrung. Nicht selbst umschreiben.
  */
 export default function AGB() {
   return (
@@ -43,7 +44,7 @@ export default function AGB() {
               <h2 className="text-2xl font-semibold text-white mb-4">§ 1 Geltungsbereich</h2>
               <p>
                 (1) Diese Allgemeinen Geschäftsbedingungen (AGB) gelten für alle Verträge zwischen 
-                Adaptify Labs, Poststraße 7, 21227 Bendestorf (nachfolgend "Anbieter") und dem Kunden über 
+                Julius Schulze, Adaptify Labs, Hamburger Str. 24a, 21423 Winsen (Luhe) (nachfolgend "Anbieter") und dem Kunden über 
                 Dienstleistungen im Bereich der Digitalisierung, IT-Beratung und Softwareentwicklung.
               </p>
               <p className="mt-4">
