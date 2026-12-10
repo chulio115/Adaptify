@@ -27,43 +27,6 @@ import ThemeToggle from './ThemeToggle';
 import LanguageToggle from './LanguageToggle';
 import { useTranslation } from 'react-i18next';
 
-// Counter Animation Hook
-// Count is initialized with the end value so the correct number is always shown
-// even before the IntersectionObserver triggers (prevents "0%" flash).
-function useCountUp(end, duration = 2000, start = 0) {
-  const [count, setCount] = useState(end);
-  const [hasAnimated, setHasAnimated] = useState(false);
-  const ref = useRef(null);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting && !hasAnimated) {
-          setHasAnimated(true);
-        }
-      },
-      { threshold: 0.3 }
-    );
-    if (ref.current) observer.observe(ref.current);
-    return () => observer.disconnect();
-  }, [hasAnimated]);
-
-  useEffect(() => {
-    if (!hasAnimated) return;
-    setCount(start);
-    let startTime = null;
-    const animate = (timestamp) => {
-      if (!startTime) startTime = timestamp;
-      const progress = Math.min((timestamp - startTime) / duration, 1);
-      setCount(Math.floor(progress * (end - start) + start));
-      if (progress < 1) requestAnimationFrame(animate);
-    };
-    requestAnimationFrame(animate);
-  }, [hasAnimated, end, duration, start]);
-
-  return { count, ref };
-}
-
 // Fade In Animation Hook
 function useFadeIn() {
   const [isVisible, setIsVisible] = useState(false);
@@ -132,7 +95,6 @@ export default function LandingPage() {
   const ctaFade = useFadeIn();
 
   // Counter hook for animated stat (manual work reduction)
-  const stat1 = useCountUp(40);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
@@ -582,10 +544,10 @@ export default function LandingPage() {
         <div className="max-w-5xl mx-auto">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {[
-              { ref: stat1.ref, value: stat1.count, suffix: '%', labelKey: 'stats.faster', icon: Zap },
-              { ref: null, value: 5, suffix: '+', labelKey: 'stats.projects', icon: Sparkles },
-              { ref: null, value: '2-4', labelKey: 'stats.setup', icon: Clock },
-              { ref: null, value: 100, suffix: '%', labelKey: 'stats.custom', icon: CheckCircle2 }
+              { ref: null, value: 1, labelKey: 'stats.faster', icon: Zap },
+              { ref: null, value: 5, labelKey: 'stats.projects', icon: Sparkles },
+              { ref: null, value: '2–4', labelKey: 'stats.setup', icon: Clock },
+              { ref: null, value: '0 €', labelKey: 'stats.custom', icon: CheckCircle2 }
             ].map((stat, i) => (
               <div 
                 key={i} 
@@ -630,25 +592,25 @@ export default function LandingPage() {
             {[
               { 
                 icon: Layers, 
-                name: 'Atlassian Suite', 
+                nameKey: 'tech.items.atlassian.name', 
                 taglineKey: 'tech.items.atlassian.tagline',
                 descKey: 'tech.items.atlassian.desc'
               },
               { 
                 icon: Sparkles, 
-                name: 'AI-Accelerated Dev', 
+                nameKey: 'tech.items.ai.name', 
                 taglineKey: 'tech.items.ai.tagline',
                 descKey: 'tech.items.ai.desc'
               },
               { 
                 icon: Cpu, 
-                name: 'Automation & AI Hub', 
+                nameKey: 'tech.items.automation.name', 
                 taglineKey: 'tech.items.automation.tagline',
                 descKey: 'tech.items.automation.desc'
               },
               { 
                 icon: Globe2, 
-                name: 'Web & App Builder', 
+                nameKey: 'tech.items.web.name', 
                 taglineKey: 'tech.items.web.tagline',
                 descKey: 'tech.items.web.desc'
               }
@@ -660,7 +622,7 @@ export default function LandingPage() {
                 <div>
                   <tech.icon className="w-8 h-8 text-brand mb-6" strokeWidth={1.5} />
                   
-                  <h3 className="text-2xl font-bold mb-3">{tech.name}</h3>
+                  <h3 className="text-2xl font-bold mb-3">{t(tech.nameKey)}</h3>
                   
                   <p className="text-sm font-medium mb-4 text-brand">
                     {t(tech.taglineKey)}
@@ -951,7 +913,7 @@ export default function LandingPage() {
           <div className="pt-6 border-t border-line">
             <div className="grid grid-cols-2 md:grid-cols-3 gap-8 md:gap-12">
               <p className="text-xs text-gray-600 col-span-1 md:col-span-2">
-                {t('footer.copyright')}
+                {t('footer.copyright', { year: new Date().getFullYear() })}
               </p>
               <p className="text-xs text-gray-500">
                 {t('footer.madeWith')}

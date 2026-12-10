@@ -52,3 +52,13 @@ Drei Zeichenströme wie Matrix-Regen, violettes Leitzeichen, Wortmarke „adapti
 - Theme-Wechsel: kurzer Matrix-Regen (~1,1 s) in den Farben des neuen Themes, blockiert nichts (`src/components/MatrixTransition.jsx`).
 - „Bewegung reduzieren“: schlichter Wechsel ohne Regen, Logo ohne Animation.
 - Keine weiteren Easter Eggs (Leuchtturm, Katamaran, Wellen und Konfetti sind entfernt).
+
+## 6. Sprache
+
+Ausführlich im Confluence-Sprachleitfaden („01 Vision & Positionierung“ → „Sprachleitfaden: So klingt Adaptify“). Kurzfassung:
+
+- Ich-Form (Adaptify = Julius), nie „wir“ als Firma. „Wir“ nur für du und ich gemeinsam.
+- Website: „du“ (eine Person, klein geschrieben), nicht „ihr/euer“. Erster persönlicher Kontakt per Mail oder Telefon: „Sie“.
+- Kurze Sätze, Alltagssprache, konkrete Ergebnisse statt Schlagworte. Lieber Punkt als Gedankenstrich.
+- Keine Zahl ohne Beleg, keine Angstmache, keine Superlative.
+- Rechtstexte (Impressum, Datenschutz, AGB, Einwilligungstexte) nicht nach diesem Leitfaden umschreiben.

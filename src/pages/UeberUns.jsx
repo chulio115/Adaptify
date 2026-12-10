@@ -550,7 +550,7 @@ export default function UeberUns() {
         <div className="fixed inset-0 bg-ink/80 backdrop-blur-sm z-50 flex items-center justify-center p-4">
           <div className="bg-surface border border-line rounded-3xl p-8 max-w-lg w-full max-h-[90vh] overflow-y-auto">
             <div className="flex justify-between items-center mb-6">
-              <h3 className="text-2xl font-bold">Bei Adaptify bewerben</h3>
+              <h3 className="text-2xl font-bold">Schreib mir</h3>
               <button onClick={() => { setJobModalOpen(false); setJobFormSubmitted(false); }} className="text-gray-500 hover:text-white">✕</button>
             </div>
             
@@ -559,8 +559,8 @@ export default function UeberUns() {
                 <div className="w-16 h-16 bg-emerald-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
                   <CheckCircle2 className="w-8 h-8 text-emerald-400" />
                 </div>
-                <h4 className="text-xl font-bold mb-2">Bewerbung eingegangen!</h4>
-                <p className="text-gray-400">Wir schauen uns deine Nachricht an und melden uns zeitnah.</p>
+                <h4 className="text-xl font-bold mb-2">Nachricht ist angekommen</h4>
+                <p className="text-gray-400">Ich lese sie mir in Ruhe durch und melde mich bei dir.</p>
               </div>
             ) : (
               <form 
@@ -596,11 +596,11 @@ export default function UeberUns() {
                 </div>
                 <div>
                   <label className="block text-sm text-gray-400 mb-2">Erfahrung / Skills</label>
-                  <input type="text" name="experience" placeholder="z.B. React, Node.js, Design..." className="w-full bg-white/5 border border-line rounded-xl px-4 py-3 focus:border-brand focus:outline-none" />
+                  <input type="text" name="experience" placeholder="z. B. Websites, Design, Automatisierung" className="w-full bg-white/5 border border-line rounded-xl px-4 py-3 focus:border-brand focus:outline-none" />
                 </div>
                 <div>
                   <label className="block text-sm text-gray-400 mb-2">Erzähl was über dich *</label>
-                  <textarea name="about" rows={5} required placeholder="Was treibt dich an? Warum Mittelstand? Was kannst du gut?" className="w-full bg-white/5 border border-line rounded-xl px-4 py-3 focus:border-brand focus:outline-none resize-none" />
+                  <textarea name="about" rows={5} required placeholder="Was treibt dich an? Was kannst du gut?" className="w-full bg-white/5 border border-line rounded-xl px-4 py-3 focus:border-brand focus:outline-none resize-none" />
                 </div>
                 <div className="flex items-start gap-2 text-xs text-gray-500">
                   <input
@@ -620,7 +620,7 @@ export default function UeberUns() {
                   </span>
                 </div>
                 <button type="submit" className="w-full btn-primary py-4">
-                  Bewerbung abschicken
+                  Nachricht senden
                 </button>
               </form>
             )}
