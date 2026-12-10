@@ -92,6 +92,7 @@ export default function LandingPage() {
   const techFade = useFadeIn();
   const projectsFade = useFadeIn();
   const statsFade = useFadeIn();
+  const processFade = useFadeIn();
   const ctaFade = useFadeIn();
 
   // Counter hook for animated stat (manual work reduction)
@@ -278,7 +279,7 @@ export default function LandingPage() {
       ═══════════════════════════════════════════════════════════════ */}
       <section 
         ref={heroFade.ref}
-        className={`min-h-screen flex items-center justify-center px-6 relative transition-all duration-1000 ${
+        className={`min-h-screen flex items-center justify-center px-6 pt-28 pb-16 md:pt-32 md:pb-28 relative transition-all duration-1000 ${
           heroFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
@@ -296,10 +297,6 @@ export default function LandingPage() {
                 {t('hero.titleHighlight')}
               </span>
             </span>
-            <br />
-            <span className="text-gray-400 text-2xl sm:text-3xl md:text-5xl lg:text-6xl">
-              {t('hero.subtitle2')}
-            </span>
           </h1>
           
           <p className="text-lg md:text-xl lg:text-2xl text-gray-400 mb-8 md:mb-12 max-w-3xl mx-auto leading-relaxed px-2">
@@ -314,11 +311,28 @@ export default function LandingPage() {
               {t('hero.cta')}
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </button>
+            <a
+              href="#projekte"
+              className="inline-flex items-center justify-center btn-secondary px-6 sm:px-8 py-4 text-base sm:text-lg"
+            >
+              {t('hero.secondary')}
+            </a>
           </div>
+
+          <p className="mt-5 text-sm text-gray-400 px-2">{t('hero.micro')}</p>
+
+          <ul className="mt-6 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-gray-300">
+            {t('hero.trust', { returnObjects: true }).map((item) => (
+              <li key={item} className="inline-flex items-center gap-2">
+                <CheckCircle2 className="w-4 h-4 text-brand" strokeWidth={1.5} />
+                {item}
+              </li>
+            ))}
+          </ul>
         </div>
         
         {/* Scroll Indicator */}
-        <div className="absolute bottom-8 inset-x-0 mx-auto w-fit flex flex-col items-center gap-2 text-gray-500 animate-bounce">
+        <div className="absolute bottom-8 inset-x-0 mx-auto w-fit hidden md:flex flex-col items-center gap-2 text-gray-500 animate-bounce">
           <span className="text-xs">{t('hero.learnMore')}</span>
           <div className="w-6 h-10 border-2 border-gray-600 rounded-full flex justify-center pt-2">
             <div className="w-1 h-2 bg-gray-500 rounded-full" />
@@ -486,44 +500,28 @@ export default function LandingPage() {
           
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { 
-                icon: Globe2, 
-                titleKey: 'services.items.web.title', 
-                descKey: 'services.items.web.desc'
-              },
-              { 
-                icon: Bot, 
-                titleKey: 'services.items.automation.title', 
-                descKey: 'services.items.automation.desc'
-              },
-              { 
-                icon: Code2, 
-                titleKey: 'services.items.apps.title', 
-                descKey: 'services.items.apps.desc'
-              },
-              { 
-                icon: Palette, 
-                titleKey: 'services.items.design.title', 
-                descKey: 'services.items.design.desc'
-              },
-              { 
-                icon: Layers, 
-                titleKey: 'services.items.process.title', 
-                descKey: 'services.items.process.desc'
-              },
-              { 
-                icon: Headphones, 
-                titleKey: 'services.items.support.title', 
-                descKey: 'services.items.support.desc'
-              }
+              { icon: Globe2, key: 'web' },
+              { icon: Bot, key: 'automation' },
+              { icon: Layers, key: 'process' },
+              { icon: Headphones, key: 'support' },
+              { icon: Palette, key: 'design' },
+              { icon: Code2, key: 'apps' }
             ].map((item, i) => (
               <div 
                 key={i} 
                 className="service-card bg-surface border border-line rounded-3xl p-8 transition-colors duration-300 hover:border-brand/40 flex flex-col"
               >
                 <item.icon className="w-8 h-8 text-brand mb-6" strokeWidth={1.5} />
-                <h3 className="text-xl font-semibold mb-3 leading-tight">{t(item.titleKey)}</h3>
-                <p className="text-gray-400 text-sm leading-relaxed flex-1">{t(item.descKey)}</p>
+                <h3 className="text-xl font-semibold mb-3 leading-tight">{t(`services.items.${item.key}.title`)}</h3>
+                <p className="text-gray-400 text-sm leading-relaxed flex-1">{t(`services.items.${item.key}.desc`)}</p>
+                <ul className="mt-6 space-y-2">
+                  {t(`services.items.${item.key}.points`, { returnObjects: true }).map((point) => (
+                    <li key={point} className="flex items-start gap-2 text-sm">
+                      <CheckCircle2 className="w-4 h-4 mt-0.5 text-brand shrink-0" strokeWidth={1.5} />
+                      <span>{point}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
             ))}
           </div>
@@ -639,6 +637,7 @@ export default function LandingPage() {
       <Divider />
 
       <section
+        id="projekte"
         ref={projectsFade.ref}
         className={`py-10 md:py-16 px-6 transition-all duration-1000 delay-200 ${
           projectsFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
@@ -796,6 +795,42 @@ export default function LandingPage() {
               </button>
             </div>
           </div>
+        </div>
+      </section>
+
+      <Divider />
+
+      {/* ═══════════════════════════════════════════════════════════════
+          PROCESS - How we work together
+      ═══════════════════════════════════════════════════════════════ */}
+      <section
+        id="ablauf"
+        ref={processFade.ref}
+        className={`py-10 md:py-16 px-6 transition-all duration-1000 delay-200 ${
+          processFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
+        }`}
+      >
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-16">
+            <span className="kicker mb-4 block">{t('process.badge')}</span>
+            <h2 className="text-3xl md:text-5xl font-bold mb-6">{t('process.title')}</h2>
+            <p className="text-gray-400 text-lg max-w-2xl mx-auto">{t('process.subtitle')}</p>
+          </div>
+
+          <ol className="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
+            {t('process.steps', { returnObjects: true }).map((step, i) => (
+              <li
+                key={step.title}
+                className="bg-surface border border-line rounded-3xl p-6"
+              >
+                <span className="inline-flex items-center justify-center w-8 h-8 rounded-full border border-brand/40 text-brand text-sm font-semibold mb-4">
+                  {i + 1}
+                </span>
+                <h3 className="text-lg font-semibold mb-2 leading-tight">{step.title}</h3>
+                <p className="text-gray-400 text-sm leading-relaxed">{step.desc}</p>
+              </li>
+            ))}
+          </ol>
         </div>
       </section>
 

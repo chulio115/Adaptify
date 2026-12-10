@@ -67,7 +67,7 @@ export default function CookieBanner() {
             <div className="flex-1 pr-8 md:pr-0">
               <h3 className="font-semibold mb-1 text-white">Wir nutzen Cookies 🍪</h3>
               <p className="text-sm text-gray-300">
-                Wir verwenden Cookies, um deine Erfahrung auf unserer Website zu verbessern.{' '}
+                Wir verwenden Cookies, um Ihre Erfahrung auf unserer Website zu verbessern.{' '}
                 <Link 
                   to="/datenschutz" 
                   className="text-brand hover:text-brand-hover underline underline-offset-2 transition-colors"

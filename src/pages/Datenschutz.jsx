@@ -113,9 +113,9 @@ export default function Datenschutz() {
                 auch nach einem Seitenwechsel identifiziert werden kann.
               </p>
               <ul className="list-disc list-inside space-y-2 ml-4 mt-4">
-                <li>Speicherung deiner Cookie-Einwilligung (akzeptiert / abgelehnt)</li>
-                <li>Speicherung deiner Spracheinstellung (z.B. Deutsch/Englisch)</li>
-                <li>Speicherung deiner Theme-Einstellung (Hell-/Dunkelmodus)</li>
+                <li>Speicherung Ihrer Cookie-Einwilligung (akzeptiert / abgelehnt)</li>
+                <li>Speicherung Ihrer Spracheinstellung (z.B. Deutsch/Englisch)</li>
+                <li>Speicherung Ihrer Theme-Einstellung (Hell-/Dunkelmodus)</li>
               </ul>
               <p className="mt-4">
                 Wir setzen keine Tracking- oder Marketing-Cookies ein und nutzen keine Webanalyse-
