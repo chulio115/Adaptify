@@ -118,18 +118,18 @@ export default function UeberUns() {
       {/* HERO */}
       <section 
         ref={heroFade.ref}
-        className={`pt-32 pb-20 md:pt-40 md:pb-28 px-6 relative transition-all duration-1000 ${
+        className={`pt-32 pb-12 md:pt-40 md:pb-16 px-6 relative transition-all duration-1000 ${
           heroFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
         
-        <div className="max-w-4xl mx-auto text-center relative z-10">
+        <div className="max-w-4xl xl:max-w-6xl mx-auto text-center relative z-10">
           <div className="inline-flex items-center gap-2 text-sm text-brand mb-6 border border-line rounded-full px-4 py-2 bg-surface">
             <Heart className="w-4 h-4" />
             <span>{t('about.badge')}</span>
           </div>
           
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-6 hyphens-manual">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold leading-tight mb-6 xl:mb-8 hyphens-manual">
             {t('about.hero.title')}{' '}
             <br className="hidden md:inline" />
             <span className="text-gradient">
@@ -146,7 +146,7 @@ export default function UeberUns() {
       {/* STORY - Easy Living */}
       <section 
         ref={storyFade.ref}
-        className={`py-20 md:py-28 px-6 transition-all duration-1000 delay-200 ${
+        className={`pt-8 pb-20 md:pt-12 md:pb-28 px-6 transition-all duration-1000 delay-200 ${
           storyFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
