@@ -346,7 +346,7 @@ export default function LandingPage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button 
               onClick={() => setModalOpen(true)}
-              className="group inline-flex items-center justify-center gap-3 btn-primary px-8 py-4 text-lg"
+              className="group inline-flex items-center justify-center gap-3 btn-primary px-6 sm:px-8 py-4 text-base sm:text-lg"
             >
               {t('hero.cta')}
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -355,7 +355,7 @@ export default function LandingPage() {
         </div>
         
         {/* Scroll Indicator */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-gray-500 animate-bounce">
+        <div className="absolute bottom-8 inset-x-0 mx-auto w-fit flex flex-col items-center gap-2 text-gray-500 animate-bounce">
           <span className="text-xs">{t('hero.learnMore')}</span>
           <div className="w-6 h-10 border-2 border-gray-600 rounded-full flex justify-center pt-2">
             <div className="w-1 h-2 bg-gray-500 rounded-full" />
@@ -851,7 +851,7 @@ export default function LandingPage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button 
               onClick={() => setModalOpen(true)}
-              className="group inline-flex items-center justify-center gap-3 btn-primary px-10 py-5 text-lg"
+              className="group inline-flex items-center justify-center gap-3 btn-primary px-6 sm:px-10 py-4 sm:py-5 text-base sm:text-lg"
             >
               {t('cta.button')}
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />

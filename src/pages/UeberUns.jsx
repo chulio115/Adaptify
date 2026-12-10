@@ -374,7 +374,7 @@ export default function UeberUns() {
           
           <button 
             onClick={() => setContactModalOpen(true)}
-            className="group inline-flex items-center justify-center gap-3 btn-primary px-8 py-4 text-lg"
+            className="group inline-flex items-center justify-center gap-3 btn-primary px-6 sm:px-8 py-4 text-base sm:text-lg"
           >
             {t('about.cta.button')}
             <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
