@@ -49,11 +49,11 @@ export default function CookieBanner() {
       }`}
     >
       <div className="max-w-4xl mx-auto">
-        <div className="relative bg-[#111111] backdrop-blur-xl border border-white/15 rounded-2xl p-6 shadow-2xl">
+        <div className="relative bg-surface border border-line rounded-3xl p-6">
           {/* Close button */}
           <button 
             onClick={handleDecline}
-            className="absolute top-4 right-4 text-white hover:text-gray-500 transition-colors"
+            className="absolute top-4 right-4 text-muted hover:text-fg transition-colors"
             aria-label="Schließen"
           >
             <X className="w-5 h-5" />
@@ -61,9 +61,7 @@ export default function CookieBanner() {
 
           <div className="flex flex-col md:flex-row items-start md:items-center gap-4 md:gap-6">
             {/* Icon */}
-            <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-cyan-500/20 to-violet-500/20 border border-white/10 flex items-center justify-center flex-shrink-0">
-              <Cookie className="w-6 h-6 text-cyan-400" />
-            </div>
+            <Cookie className="w-8 h-8 text-brand flex-shrink-0" />
 
             {/* Text */}
             <div className="flex-1 pr-8 md:pr-0">
@@ -72,7 +70,7 @@ export default function CookieBanner() {
                 Wir verwenden Cookies, um deine Erfahrung auf unserer Website zu verbessern.{' '}
                 <Link 
                   to="/datenschutz" 
-                  className="text-cyan-400 hover:text-cyan-300 underline underline-offset-2 transition-colors"
+                  className="text-brand hover:text-brand-hover underline underline-offset-2 transition-colors"
                 >
                   Mehr erfahren
                 </Link>
@@ -83,13 +81,13 @@ export default function CookieBanner() {
             <div className="flex gap-3 flex-shrink-0 w-full md:w-auto">
               <button
                 onClick={handleDecline}
-                className="flex-1 md:flex-none px-5 py-2.5 rounded-xl border border-white/10 text-sm font-medium hover:bg-white/5 transition-colors"
+                className="flex-1 md:flex-none btn-secondary px-5 py-2.5 text-sm"
               >
                 Ablehnen
               </button>
               <button
                 onClick={handleAccept}
-                className="flex-1 md:flex-none px-5 py-2.5 rounded-xl bg-gradient-to-r from-cyan-500 to-violet-500 text-sm font-medium hover:from-cyan-400 hover:to-violet-400 transition-all"
+                className="flex-1 md:flex-none btn-primary px-5 py-2.5 text-sm"
               >
                 Alle akzeptieren
               </button>

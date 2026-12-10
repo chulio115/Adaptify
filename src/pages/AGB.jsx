@@ -1,25 +1,26 @@
 import { Link } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
-import logo from '../assets/logo.png';
+import Logo from '../components/Logo';
 
 /**
  * AGB Page
- * Standard German Terms and Conditions for IT Services
- * Replace placeholders with actual data
+ * ACHTUNG: ANWALT PRÜFEN LASSEN, bevor diese AGB wieder online gehen.
+ * Offene Punkte (Audit 09.12.2026): Gerichtsstand-Platzhalter in § 12, gilt laut § 1 Abs. 3
+ * auch für Verbraucher, aber keine Widerrufsbelehrung. Nicht selbst umschreiben.
  */
 export default function AGB() {
   return (
-    <div className="min-h-screen bg-[#030303] text-white">
+    <div className="min-h-screen bg-ink text-fg">
       {/* Header */}
-      <header className="fixed top-0 left-0 right-0 z-50 bg-[#030303]/80 backdrop-blur-xl border-b border-white/5">
+      <header className="fixed top-0 left-0 right-0 z-50 bg-ink/80 backdrop-blur-xl border-b border-line">
         <div className="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
           <Link 
             to="/" 
-            className="flex items-center gap-3 group"
+            className="flex items-center rounded-md"
+            aria-label="Adaptify Labs, Startseite"
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
           >
-            <img src={logo} alt="Adaptify" className="h-10 w-auto" />
-            <span className="text-xl font-bold tracking-tight">Adaptify</span>
+            <Logo className="h-7 sm:h-9 w-auto shrink-0" />
           </Link>
           <Link 
             to="/" 
@@ -43,7 +44,7 @@ export default function AGB() {
               <h2 className="text-2xl font-semibold text-white mb-4">§ 1 Geltungsbereich</h2>
               <p>
                 (1) Diese Allgemeinen Geschäftsbedingungen (AGB) gelten für alle Verträge zwischen 
-                Adaptify Labs, Poststraße 7, 21227 Bendestorf (nachfolgend "Anbieter") und dem Kunden über 
+                Julius Schulze, Adaptify Labs, Hamburger Str. 24a, 21423 Winsen (Luhe) (nachfolgend "Anbieter") und dem Kunden über 
                 Dienstleistungen im Bereich der Digitalisierung, IT-Beratung und Softwareentwicklung.
               </p>
               <p className="mt-4">
@@ -271,7 +272,7 @@ export default function AGB() {
       </main>
 
       {/* Footer */}
-      <footer className="py-8 px-6 border-t border-white/10">
+      <footer className="py-8 px-6 border-t border-line">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-gray-600">© 2025 Adaptify. Alle Rechte vorbehalten.</p>
           <div className="flex gap-6 text-sm text-gray-500">

@@ -2,245 +2,159 @@
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+/* Manrope wird selbst gehostet (@fontsource-variable/manrope, Import in src/index.js),
+   keine Anfragen an Google. */
 
 /* ═══════════════════════════════════════════════════════════════
-   THEME SYSTEM - CSS Custom Properties with oklch() for smooth transitions
+   ADAPTIFY CI – TOKENS (Stand Dezember 2026)
+   Werte als RGB-Kanäle, damit Tailwind Deckkraft anhängen kann
+   (z. B. bg-brand/10). Hex-Werte stehen jeweils dahinter.
+   Quelle: Confluence „Adaptify Website: Designkonzept Relaunch“.
 ═══════════════════════════════════════════════════════════════ */
 
-/* Register custom properties for smooth color transitions */
-@property --theme-bg-l {
-  syntax: '<percentage>';
-  inherits: true;
-  initial-value: 2%;
+:root,
+.dark {
+  --bg: 10 13 18;            /* #0A0D12 Tinte */
+  --surface: 18 24 33;       /* #121821 */
+  --line: 34 43 54;          /* #222B36 */
+  --fg: 242 245 248;         /* #F2F5F8 */
+  --fg-2: 201 209 219;       /* #C9D1DB */
+  --muted: 152 163 179;      /* #98A3B3 */
+  --brand: 31 184 205;       /* #1FB8CD Cyan */
+  --brand-hover: 92 207 221; /* #5CCFDD */
+  --on-brand: 10 13 18;      /* #0A0D12 */
+  --brand-2: 155 135 245;    /* #9B87F5 Violett */
+  --danger: 242 139 130;     /* #F28B82 */
+  color-scheme: dark;
 }
 
-@property --theme-surface-l {
-  syntax: '<percentage>';
-  inherits: true;
-  initial-value: 4%;
-}
-
-@property --theme-text-l {
-  syntax: '<percentage>';
-  inherits: true;
-  initial-value: 100%;
-}
-
-@property --theme-accent-h {
-  syntax: '<number>';
-  inherits: true;
-  initial-value: 195;
-}
-
-:root {
-  /* Dark Mode (Default) */
-  --bg-primary: oklch(8% 0.01 250);
-  --bg-secondary: oklch(12% 0.01 250);
-  --bg-surface: oklch(6% 0.01 250);
-  --bg-elevated: oklch(15% 0.015 250);
-  
-  --text-primary: oklch(98% 0 0);
-  --text-secondary: oklch(65% 0.01 250);
-  --text-muted: oklch(45% 0.01 250);
-  
-  --border-subtle: oklch(25% 0.01 250);
-  --border-default: oklch(30% 0.01 250);
-  
-  /* Gradients */
-  --gradient-cyan: oklch(70% 0.15 195);
-  --gradient-violet: oklch(60% 0.2 300);
-  --gradient-start: var(--gradient-cyan);
-  --gradient-end: var(--gradient-violet);
-  
-  /* Accents */
-  --accent-cyan: oklch(70% 0.15 195);
-  --accent-violet: oklch(55% 0.25 300);
-  --accent-emerald: oklch(65% 0.2 160);
-  
-  /* Scrollbar */
-  --scrollbar-track: #030303;
-  --scrollbar-thumb: #333;
-  --scrollbar-hover: #555;
-  
-  /* THE Transition timing - fast and smooth */
-  --theme-transition: 400ms cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-/* Light Mode - Premium Cyan → Coral Theme */
 .light {
-  /* Backgrounds - warm cream undertone */
-  --bg-primary: oklch(98.5% 0.003 80);
-  --bg-secondary: oklch(96% 0.005 80);
-  --bg-surface: oklch(100% 0 0);
-  --bg-elevated: oklch(97.5% 0.008 80);
-  
-  /* Text - crisp, high contrast */
-  --text-primary: oklch(13% 0.02 250);  /* #171717 equivalent */
-  --text-secondary: oklch(35% 0.015 250);  /* #52525B equivalent */
-  --text-muted: oklch(50% 0.01 250);
-  
-  /* Borders - subtle warmth */
-  --border-subtle: oklch(92% 0.008 80);
-  --border-default: oklch(88% 0.01 80);
-  
-  /* Primary gradient: Cyan (#06B6D4) → Coral (#FF6B6B) */
-  --gradient-cyan: oklch(65% 0.14 195);   /* Rich cyan */
-  --gradient-coral: oklch(68% 0.18 25);   /* Warm coral */
-  --gradient-start: var(--gradient-cyan);
-  --gradient-end: var(--gradient-coral);
-  
-  /* Legacy violet mapping to coral */
-  --gradient-violet: var(--gradient-coral);
-  
-  /* Accents - vibrant but accessible */
-  --accent-cyan: oklch(55% 0.14 195);     /* Deeper cyan for text */
-  --accent-coral: oklch(60% 0.16 25);     /* Deeper coral for text */
-  --accent-violet: var(--accent-coral);
-  --accent-emerald: oklch(50% 0.15 160);
-  
-  /* Glow colors for special effects */
-  --glow-cyan: oklch(70% 0.12 195 / 0.3);
-  --glow-coral: oklch(75% 0.15 25 / 0.25);
-  
-  /* Scrollbar */
-  --scrollbar-track: #fafafa;
-  --scrollbar-thumb: #d4d4d4;
-  --scrollbar-hover: #a3a3a3;
+  --bg: 247 248 250;         /* #F7F8FA Papier */
+  --surface: 255 255 255;    /* #FFFFFF */
+  --line: 227 231 236;       /* #E3E7EC */
+  --fg: 16 20 26;            /* #10141A */
+  --fg-2: 46 54 66;          /* #2E3642 */
+  --muted: 90 100 114;       /* #5A6472 */
+  --brand: 10 120 137;       /* #0A7889 Cyan tief */
+  --brand-hover: 8 98 112;   /* #086270 */
+  --on-brand: 255 255 255;   /* #FFFFFF */
+  --brand-2: 91 68 194;      /* #5B44C2 Violett tief */
+  --danger: 179 38 30;       /* #B3261E */
+  color-scheme: light;
 }
 
 html {
   scroll-behavior: smooth;
-  /* Required for View Transitions API to work on the root element */
-  view-transition-name: root;
-}
-
-/* ═══════════════════════════════════════════════════════════════
-   VIEW TRANSITIONS API - THE REAL MAGIC
-   The circle LITERALLY paints the new theme onto the screen
-═══════════════════════════════════════════════════════════════ */
-
-/* Default wave origin (will be overridden by JS) */
-:root {
-  --wave-x: calc(100vw - 80px);
-  --wave-y: 40px;
-}
-
-/* ═══════════════════════════════════════════════════════════════
-   VIEW TRANSITIONS - THE SIGNATURE "FRISS-EFFEKT"
-   Dark "eats" light (or vice versa) - premium, buttery smooth
-   
-   PERFORMANCE OPTIMIZED:
-   - No filter/drop-shadow (causes re-paints)
-   - GPU-accelerated with will-change
-   - Snappy easing that feels responsive
-═══════════════════════════════════════════════════════════════ */
-
-/* The OLD view stays static underneath - NO animation */
-::view-transition-old(root) {
-  animation: none;
-  z-index: 1;
-}
-
-/* The NEW view - animation is applied PROGRAMMATICALLY via JS
-   This is more reliable than CSS-only approach because:
-   1. We can calculate exact click position
-   2. We can calculate exact radius needed to cover screen
-   3. Better browser compatibility */
-::view-transition-new(root) {
-  animation: none;
-  z-index: 9999;
-}
-
-/* Smooth edge during transition - no hard lines */
-::view-transition-image-pair(root) {
-  isolation: isolate;
-}
-
-/* Disable default crossfade, we use clip-path instead */
-::view-transition-old(root),
-::view-transition-new(root) {
-  mix-blend-mode: normal;
-}
-
-/* ═══════════════════════════════════════════════════════════════
-   FALLBACK OVERLAY for Safari/Firefox (no View Transitions API)
-   Uses a simple GPU-accelerated overlay fade instead of 
-   animating hundreds of DOM elements (which causes lag on mobile)
-═══════════════════════════════════════════════════════════════ */
-
-.theme-fallback-overlay {
-  /* GPU acceleration hints */
-  transform: translateZ(0);
-  backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;
-}
-
-/* Reduce motion for accessibility */
-@media (prefers-reduced-motion: reduce) {
-  ::view-transition-old(root),
-  ::view-transition-new(root) {
-    animation-duration: 0.01ms !important;
-  }
-  
-  .theme-fallback-overlay {
-    transition-duration: 0.01ms !important;
-  }
 }
 
 body {
-  font-family: 'Inter', system-ui, sans-serif;
+  font-family: 'Manrope Variable', Manrope, system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   margin: 0;
   padding: 0;
-  background: var(--bg-primary);
-  color: var(--text-primary);
+  background: rgb(var(--bg));
+  color: rgb(var(--fg));
+}
+
+h1, h2, h3 {
+  overflow-wrap: break-word;
+}
+
+h1, h2 {
+  text-wrap: balance;
+}
+
+/* Silbentrennung nur auf schmalen Bildschirmen, wo lange Wörter sonst überlaufen */
+@media (max-width: 639px) {
+  h1, h2, h3 {
+    hyphens: auto;
+    -webkit-hyphens: auto;
+  }
 }
 
 /* ═══════════════════════════════════════════════════════════════
-   PERFORMANCE OPTIMIZED - NO global transitions!
-   
-   The View Transitions API handles the animation.
-   Global transitions on ALL elements caused massive lag on mobile.
-   Now we only transition specific interactive elements.
+   BAUSTEINE
 ═══════════════════════════════════════════════════════════════ */
 
-/* Only transition interactive elements - NOT everything */
+/* Icons: Lucide mit Strich 1,5 (CI) */
+svg.lucide {
+  stroke-width: 1.5;
+}
+
+@layer components {
+  /* Primär-Button: Cyan-Fläche, ganz rund, kein Verlauf, kein Glow */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand font-semibold text-brand-on transition-colors duration-200;
+  }
+  .btn-primary:hover {
+    @apply bg-brand-hover;
+  }
+
+  /* Sekundär-Button: Kontur */
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-line font-semibold text-fg transition-colors duration-200;
+  }
+  .btn-secondary:hover {
+    @apply border-brand text-brand;
+  }
+
+  /* Kicker: kleine Überschrift in Versalien */
+  .kicker {
+    @apply text-xs font-semibold uppercase tracking-kicker text-brand;
+  }
+
+  /* Der eine Verlauf pro Ansicht: Cyan → Violett, nur für große Schrift */
+  .text-gradient {
+    background-image: linear-gradient(135deg, rgb(var(--brand)) 0%, rgb(var(--brand-2)) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+}
+
+/* Interaktive Elemente: kurze Übergänge */
 a, button {
-  transition: 
+  transition:
     color 200ms ease,
     background-color 200ms ease,
     border-color 200ms ease,
     transform 200ms ease;
 }
 
-/* Cards get subtle hover transitions */
 .service-card,
 .rounded-2xl.border,
+.rounded-3xl.border,
 .rounded-xl.border {
-  transition: 
+  transition:
     border-color 200ms ease,
     box-shadow 200ms ease,
     transform 200ms ease;
 }
 
-/* Infinite Scroll Animation - seamless loop */
+/* Im Light Mode höchstens ein ganz leichter Schatten */
+.light .service-card {
+  box-shadow: 0 1px 2px rgba(16, 20, 26, 0.04), 0 4px 12px rgba(16, 20, 26, 0.03);
+}
+
+.service-card {
+  /* Mindesthöhe für Touch auf dem Handy */
+  min-height: 140px;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   ANIMATIONEN
+═══════════════════════════════════════════════════════════════ */
+
 @keyframes scroll {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
 }
 
 @keyframes scroll-reverse {
-  from {
-    transform: translateX(-50%);
-  }
-  to {
-    transform: translateX(0);
-  }
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
 }
 
 .animate-scroll {
@@ -262,67 +176,69 @@ a, button {
   animation-play-state: paused;
 }
 
-/* Fade In Animation */
 @keyframes fadeIn {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 .animate-fadeIn {
   animation: fadeIn 0.3s ease-out;
 }
 
-/* Scale In Animation */
 @keyframes scaleIn {
-  from {
-    opacity: 0;
-    transform: scale(0.95);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1);
-  }
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
 }
 
 .animate-scaleIn {
   animation: scaleIn 0.3s ease-out;
 }
 
-/* Pulse Animation for CTA */
-@keyframes pulse-glow {
-  0%, 100% {
-    box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.4);
-  }
-  50% {
-    box-shadow: 0 0 20px 10px rgba(99, 102, 241, 0);
-  }
+/* Logo „Strom“: Das Zeichen regnet beim Laden einmal herab */
+.logo-rain .seg {
+  opacity: 0;
+  animation: logo-drop 520ms cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
 }
 
-/* Custom scrollbar - theme aware */
+@keyframes logo-drop {
+  0% { opacity: 0; transform: translateY(-18px); }
+  70% { opacity: 1; }
+  100% { opacity: var(--seg-o, 1); transform: translateY(0); }
+}
+
+.logo-static .seg {
+  opacity: var(--seg-o, 1);
+}
+
+/* Theme-Wechsel: Matrix-Regen liegt nur kurz über der Seite */
+.matrix-transition {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  pointer-events: none;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   SCROLLBAR, FOKUS, SKIP-LINK
+═══════════════════════════════════════════════════════════════ */
+
 ::-webkit-scrollbar {
   width: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--scrollbar-track);
-  transition: background var(--theme-transition);
+  background: rgb(var(--bg));
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--scrollbar-thumb);
+  background: rgb(var(--line));
   border-radius: 4px;
-  transition: background var(--theme-transition);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--scrollbar-hover);
+  background: rgb(var(--muted));
 }
 
-/* Hide scrollbar for tech stack section */
 .scrollbar-hide {
   -ms-overflow-style: none;
   scrollbar-width: none;
@@ -332,34 +248,30 @@ a, button {
   display: none;
 }
 
-/* ═══════════════════════════════════════════════════════════════
-   ACCESSIBILITY - Focus States for Keyboard Navigation
-═══════════════════════════════════════════════════════════════ */
+/* Sichtbarer Fokus-Rahmen für Tastatur (2 px) */
 button:focus-visible,
 a:focus-visible,
 input:focus-visible,
 textarea:focus-visible,
 select:focus-visible {
-  outline: 2px solid #06b6d4;
-  outline-offset: 2px;
+  outline: 2px solid rgb(var(--brand));
+  outline-offset: 3px;
 }
 
-/* Remove default focus ring (we use focus-visible instead) */
 button:focus:not(:focus-visible),
 a:focus:not(:focus-visible) {
   outline: none;
 }
 
-/* Skip to main content link (hidden until focused) */
 .skip-link {
   position: absolute;
   top: -100%;
   left: 50%;
   transform: translateX(-50%);
-  background: #06b6d4;
-  color: #030303;
+  background: rgb(var(--brand));
+  color: rgb(var(--on-brand));
   padding: 0.75rem 1.5rem;
-  border-radius: 0 0 0.5rem 0.5rem;
+  border-radius: 0 0 0.75rem 0.75rem;
   font-weight: 600;
   z-index: 9999;
   transition: top 0.3s;
@@ -369,494 +281,85 @@ a:focus:not(:focus-visible) {
   top: 0;
 }
 
-/* ═══════════════════════════════════════════════════════════════
-   LIGHT MODE OVERRIDES - Premium Cyan → Coral Theme
-   "A better dark mode that happens to be light"
-═══════════════════════════════════════════════════════════════ */
-
-/* Subtle invitation pulse for first-time visitors */
-@keyframes invite-pulse {
-  0% {
-    transform: scale(1);
-    opacity: 0.8;
-  }
-  50% {
-    transform: scale(1.4);
-    opacity: 0.4;
-  }
-  100% {
-    transform: scale(1.8);
-    opacity: 0;
-  }
+/* Formularfelder */
+input,
+textarea,
+select {
+  color: rgb(var(--fg));
 }
 
-/* Background overrides */
-.light .bg-\[\#030303\],
-.light .bg-\[\#0a0a0a\],
-.light .bg-\[\#050505\] {
-  background-color: var(--bg-primary) !important;
-}
-
-.light .bg-gradient-to-b {
-  background: linear-gradient(
-    to bottom, 
-    var(--bg-primary) 0%,
-    var(--bg-secondary) 50%,
-    var(--bg-primary) 100%
-  ) !important;
-}
-
-/* Surface backgrounds with subtle shadows */
-.light .bg-white\/5 {
-  background-color: var(--bg-surface) !important;
-  box-shadow: 
-    0 1px 3px rgba(0, 0, 0, 0.06),
-    0 1px 2px rgba(0, 0, 0, 0.04),
-    inset 0 1px 0 rgba(255, 255, 255, 0.8) !important;
-}
-
-.light .bg-white\/10 {
-  background-color: var(--bg-elevated) !important;
-  box-shadow: 
-    0 4px 6px rgba(0, 0, 0, 0.05),
-    0 2px 4px rgba(0, 0, 0, 0.03),
-    inset 0 1px 0 rgba(255, 255, 255, 0.9) !important;
-}
-
-/* Header - crisp white with subtle bottom glow */
-.light header {
-  background: linear-gradient(
-    to bottom,
-    rgba(255, 255, 255, 0.98) 0%,
-    rgba(255, 255, 255, 0.95) 100%
-  ) !important;
-  backdrop-filter: blur(20px) saturate(180%);
-  border-bottom-color: var(--border-subtle) !important;
-}
-
-/* The signature gradient line under header - Cyan → Coral */
-.light header::after,
-.light .bg-gradient-to-r.from-transparent.via-cyan-500\/50.to-transparent {
-  background: linear-gradient(
-    90deg,
-    transparent 0%,
-    var(--gradient-cyan) 20%,
-    var(--gradient-coral) 80%,
-    transparent 100%
-  ) !important;
-  filter: drop-shadow(0 0 8px var(--glow-cyan)) drop-shadow(0 0 8px var(--glow-coral));
-}
-
-/* Footer */
-.light footer {
-  background-color: var(--bg-surface) !important;
-  border-top-color: var(--border-subtle) !important;
-}
-
-/* Border colors */
-.light .border-white\/5,
-.light .border-white\/10 {
-  border-color: var(--border-subtle) !important;
-}
-
-.light .border-white\/20 {
-  border-color: var(--border-default) !important;
-}
-
-/* Text - high contrast #171717 */
-.light .text-white {
-  color: var(--text-primary) !important;
-}
-
-.light .text-gray-300 {
-  color: var(--text-secondary) !important;
-}
-
-.light .text-gray-400 {
-  color: var(--text-secondary) !important;
-}
-
-.light .text-gray-500 {
-  color: var(--text-muted) !important;
-}
-
-.light .text-gray-600 {
-  color: var(--text-muted) !important;
-}
-
-/* Accent colors - Cyan stays cyan, Violet becomes Coral */
-.light .text-cyan-400 {
-  color: var(--accent-cyan) !important;
-}
-
-.light .text-violet-400,
-.light .text-fuchsia-400 {
-  color: var(--accent-coral) !important;
-}
-
-/* Gradient text - the hero headline */
-.light .text-transparent.bg-clip-text.bg-gradient-to-r {
-  background: linear-gradient(
-    135deg,
-    var(--gradient-cyan) 0%,
-    var(--gradient-coral) 100%
-  ) !important;
-  -webkit-background-clip: text !important;
-  background-clip: text !important;
-}
-
-/* Cards and surfaces - premium feel */
-.light .rounded-2xl,
-.light .rounded-3xl,
-.light .rounded-xl {
-  transition: box-shadow 300ms ease, transform 300ms ease;
-}
-
-.light .rounded-2xl.border,
-.light .rounded-3xl.border,
-.light .rounded-xl.border {
-  border-color: var(--border-subtle) !important;
-  background-color: var(--bg-surface) !important;
-  box-shadow: 
-    0 1px 3px rgba(0, 0, 0, 0.04),
-    0 4px 12px rgba(0, 0, 0, 0.03),
-    inset 0 1px 0 rgba(255, 255, 255, 0.8) !important;
-}
-
-.light .rounded-2xl.border:hover,
-.light .rounded-3xl.border:hover,
-.light .rounded-xl.border:hover {
-  border-color: var(--border-default) !important;
-  box-shadow: 
-    0 4px 12px rgba(0, 0, 0, 0.08),
-    0 8px 24px rgba(0, 0, 0, 0.04),
-    inset 0 1px 0 rgba(255, 255, 255, 0.9) !important;
-  transform: translateY(-1px);
-}
-
-/* CTA Buttons - Cyan → Coral gradient */
-.light .bg-gradient-to-r.from-cyan-500.to-violet-500,
-.light .bg-gradient-to-r.from-cyan-500.to-violet-600 {
-  background: linear-gradient(
-    135deg,
-    #06B6D4 0%,
-    #FF6B6B 100%
-  ) !important;
-  color: white !important;
-  box-shadow: 
-    0 4px 14px rgba(6, 182, 212, 0.25),
-    0 2px 6px rgba(255, 107, 107, 0.2) !important;
-}
-
-.light .bg-gradient-to-r.from-cyan-500.to-violet-500:hover,
-.light .bg-gradient-to-r.from-cyan-500.to-violet-600:hover {
-  box-shadow: 
-    0 6px 20px rgba(6, 182, 212, 0.35),
-    0 4px 10px rgba(255, 107, 107, 0.25) !important;
-  filter: brightness(1.05);
-}
-
-/* Quote block - soft coral wash */
-.light blockquote,
-.light .italic.text-gray-400 {
-  background: linear-gradient(
-    135deg,
-    rgba(255, 255, 255, 0.9) 0%,
-    rgba(255, 107, 107, 0.05) 100%
-  );
-  border-radius: 1rem;
-  padding: 1.5rem;
-  box-shadow: 
-    0 2px 8px rgba(255, 107, 107, 0.08),
-    inset 0 1px 0 rgba(255, 255, 255, 0.9);
-}
-
-/* Glows and blurs - warmer in light mode */
-.light .blur-3xl {
-  opacity: 0.15 !important;
-}
-
-.light .bg-cyan-500\/10 {
-  background-color: rgba(6, 182, 212, 0.08) !important;
-}
-
-.light .bg-violet-500\/10 {
-  background-color: rgba(255, 107, 107, 0.08) !important;
-}
-
-.light .bg-cyan-500\/5 {
-  background-color: rgba(6, 182, 212, 0.04) !important;
-}
-
-.light .bg-violet-500\/5 {
-  background-color: rgba(255, 107, 107, 0.04) !important;
-}
-
-/* Modal backgrounds */
-.light .bg-black\/80,
-.light .bg-black\/90 {
-  background-color: rgba(0, 0, 0, 0.4) !important;
-  backdrop-filter: blur(8px);
-}
-
-/* Form inputs - clean and crisp */
-.light input,
-.light textarea,
-.light select {
-  background-color: var(--bg-surface) !important;
-  border-color: var(--border-default) !important;
-  color: var(--text-primary) !important;
-  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.04) !important;
-}
-
-.light input:focus,
-.light textarea:focus,
-.light select:focus {
-  border-color: #06B6D4 !important;
-  box-shadow: 
-    inset 0 1px 2px rgba(0, 0, 0, 0.04),
-    0 0 0 3px rgba(6, 182, 212, 0.15) !important;
-}
-
-.light input::placeholder,
-.light textarea::placeholder {
-  color: var(--text-muted) !important;
-}
-
-/* Logo - keep original colors */
-.light .brightness-0.invert {
-  filter: none !important;
-}
-
-/* Hover states */
-.light .hover\:bg-white\/5:hover,
-.light .hover\:bg-white\/10:hover {
-  background-color: var(--bg-elevated) !important;
-}
-
-.light .hover\:border-white\/20:hover,
-.light .hover\:border-white\/40:hover {
-  border-color: var(--border-default) !important;
-}
-
-/* Tech logos - visible with hover glow */
-.light .grayscale {
-  filter: grayscale(100%) brightness(0.4) contrast(1.1) !important;
-  opacity: 0.7;
-  transition: all 300ms ease !important;
-}
-
-.light .grayscale:hover {
-  filter: grayscale(0%) brightness(1) contrast(1) !important;
+input::placeholder,
+textarea::placeholder {
+  color: rgb(var(--muted));
   opacity: 1;
-  box-shadow: 0 0 20px rgba(6, 182, 212, 0.2);
 }
 
-/* Icon gradients in cards */
-.light .bg-gradient-to-br.from-cyan-500,
-.light .bg-gradient-to-br.from-cyan-600 {
-  background: linear-gradient(135deg, #06B6D4 0%, #0891B2 100%) !important;
+/* Partner-Logos (weiß eingefärbt) im Light Mode dunkel zeigen */
+.light .brightness-0.invert {
+  filter: brightness(0) !important;
 }
 
-.light .bg-gradient-to-br.from-violet-500,
-.light .bg-gradient-to-br.from-violet-600,
-.light .bg-gradient-to-br.from-fuchsia-500 {
-  background: linear-gradient(135deg, #FF6B6B 0%, #F97316 100%) !important;
-}
-
-.light .bg-gradient-to-br.from-emerald-500,
-.light .bg-gradient-to-br.from-emerald-600 {
-  background: linear-gradient(135deg, #10B981 0%, #059669 100%) !important;
-}
-
-/* Emerald accents */
-.light .text-emerald-400 {
-  color: #059669 !important;
-}
-
-/* Badge/pill styles */
-.light .bg-cyan-500\/5,
-.light .border-cyan-500\/20 {
-  background-color: rgba(6, 182, 212, 0.06) !important;
-  border-color: rgba(6, 182, 212, 0.2) !important;
-}
-
-/* Stats numbers glow */
-.light .text-5xl.font-bold,
-.light .text-4xl.font-bold {
-  text-shadow: 0 0 30px rgba(6, 182, 212, 0.15);
-}
-
-/* ═══════════════════════════════════════════════════════════════
-   CAROUSEL FADE EDGES - Theme Aware
-═══════════════════════════════════════════════════════════════ */
+/* Karussell: weiche Kanten in Hintergrundfarbe */
 .carousel-fade-left {
-  background: linear-gradient(to right, #030303 0%, transparent 100%);
+  background: linear-gradient(to right, rgb(var(--bg)) 0%, transparent 100%);
 }
 
 .carousel-fade-right {
-  background: linear-gradient(to left, #030303 0%, transparent 100%);
-}
-
-/* Light mode - fade to cream/white */
-.light .carousel-fade-left {
-  background: linear-gradient(to right, var(--bg-primary) 0%, transparent 100%);
-}
-
-.light .carousel-fade-right {
-  background: linear-gradient(to left, var(--bg-primary) 0%, transparent 100%);
+  background: linear-gradient(to left, rgb(var(--bg)) 0%, transparent 100%);
 }
 
 /* ═══════════════════════════════════════════════════════════════
-   MOBILE MENU - Light Mode Fixes
-═══════════════════════════════════════════════════════════════ */
-
-/* Burger menu button - dark in light mode */
-.light button[aria-label="Menü öffnen"] {
-  background-color: rgba(0, 0, 0, 0.05) !important;
-  border-color: var(--border-default) !important;
-}
-
-/* Burger lines - dark in light mode */
-.light button[aria-label="Menü öffnen"] .bg-white {
-  background-color: var(--text-primary) !important;
-}
-
-/* Mobile menu panel - light background */
-.light .md\:hidden[class*="bg-[#0a0a0a]"],
-.light nav.flex.flex-col {
-  background-color: var(--bg-surface) !important;
-}
-
-/* Mobile menu items - dark text */
-.light nav.flex.flex-col a,
-.light nav.flex.flex-col .text-white {
-  color: var(--text-primary) !important;
-}
-
-.light nav.flex.flex-col a:hover {
-  color: var(--accent-cyan) !important;
-  background-color: var(--bg-elevated) !important;
-}
-
-/* Mobile menu border */
-.light nav.flex.flex-col .border-white\/10 {
-  border-color: var(--border-subtle) !important;
-}
-
-/* ═══════════════════════════════════════════════════════════════
-   LANGUAGE TOGGLE - Light Mode Fixes
-═══════════════════════════════════════════════════════════════ */
-
-/* Globe container in light mode */
-.light .light-mode-globe {
-  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%) !important;
-  border-color: rgba(6, 182, 212, 0.3) !important;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.9) !important;
-}
-
-/* Globe icon in light mode - make it visible */
-.light .globe-icon {
-  color: #0891B2 !important;
-}
-
-.light .globe-icon.text-violet-400 {
-  color: #7C3AED !important;
-}
-
-/* ═══════════════════════════════════════════════════════════════
-   SERVICE CARDS - Premium Layout
-═══════════════════════════════════════════════════════════════ */
-
-.service-card {
-  /* Ensure minimum touch target on mobile */
-  min-height: 140px;
-}
-
-/* Light mode service cards */
-.light .service-card {
-  background: var(--bg-surface) !important;
-  border-color: var(--border-subtle) !important;
-  box-shadow: 
-    0 1px 3px rgba(0, 0, 0, 0.04),
-    0 4px 12px rgba(0, 0, 0, 0.02),
-    inset 0 1px 0 rgba(255, 255, 255, 0.8);
-}
-
-.light .service-card:hover {
-  border-color: var(--border-default) !important;
-  box-shadow: 
-    0 4px 16px rgba(0, 0, 0, 0.08),
-    0 8px 24px rgba(0, 0, 0, 0.04),
-    inset 0 1px 0 rgba(255, 255, 255, 0.9);
-}
-
-/* ═══════════════════════════════════════════════════════════════
-   MOBILE OPTIMIZATIONS - Touch targets, spacing, typography
+   HANDY
 ═══════════════════════════════════════════════════════════════ */
 
 @media (max-width: 640px) {
-  /* Minimum touch target size (44x44px per Apple HIG) */
   button, a, [role="button"] {
     min-height: 44px;
     min-width: 44px;
   }
-  
-  /* Better line height for readability */
+
   p, .text-sm, .text-base {
     line-height: 1.6;
   }
-  
-  /* Reduce section padding on mobile */
+
   .py-32 {
-    padding-top: 4rem !important;
-    padding-bottom: 4rem !important;
+    padding-top: 4.5rem !important;
+    padding-bottom: 4.5rem !important;
   }
-  
+
   .py-20 {
     padding-top: 3rem !important;
     padding-bottom: 3rem !important;
   }
-  
-  /* Increase gap between cards on mobile for easier scanning */
+
   .grid.gap-6 {
     gap: 1rem;
   }
-  
-  /* Mobile typography scale */
-  .text-3xl {
-    font-size: 1.75rem !important;
-  }
-  
-  .text-4xl {
-    font-size: 2rem !important;
-  }
-  
-  .text-5xl {
-    font-size: 2.25rem !important;
-  }
+
+  /* Schriftgrößen Handy laut CI: 40 / 34 / 28 / 20 */
+  .text-3xl { font-size: 1.75rem !important; }
+  .text-4xl { font-size: 2.125rem !important; }
+  .text-5xl { font-size: 2.125rem !important; }
+  .text-6xl, .text-7xl { font-size: 2.5rem !important; }
 }
 
 /* ═══════════════════════════════════════════════════════════════
-   PERFORMANCE - Reduce paint/composite operations
+   BEWEGUNG REDUZIEREN
 ═══════════════════════════════════════════════════════════════ */
 
-/* GPU acceleration for animated elements */
-.animate-scroll,
-.animate-scroll-reverse,
-[class*="hover:-translate"],
-[class*="transition"] {
-  will-change: transform;
-  backface-visibility: hidden;
-}
-
-/* Reduce blur intensity on mobile for performance */
-@media (max-width: 768px) {
-  .blur-3xl {
-    filter: blur(40px) !important;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
   }
-  
-  .backdrop-blur-xl {
-    backdrop-filter: blur(12px) !important;
+
+  .animate-scroll,
+  .animate-scroll-reverse,
+  .animate-bounce {
+    animation: none !important;
+  }
+
+  .logo-rain .seg {
+    animation: none !important;
+    opacity: var(--seg-o, 1);
   }
 }

@@ -1,25 +1,25 @@
 import { Link } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
-import logo from '../assets/logo.png';
+import Logo from '../components/Logo';
 
 /**
  * Impressum Page
- * Standard German Impressum for small businesses
- * Replace placeholders with actual data
+ * Impressum nach § 5 DDG (Einzelunternehmen Julius Schulze)
+ * Stand 09.12.2026. Vor Änderungen: Generator (z. B. IHK/eRecht24) oder Anwalt prüfen.
  */
 export default function Impressum() {
   return (
-    <div className="min-h-screen bg-[#030303] text-white">
+    <div className="min-h-screen bg-ink text-fg">
       {/* Header */}
-      <header className="fixed top-0 left-0 right-0 z-50 bg-[#030303]/80 backdrop-blur-xl border-b border-white/5">
+      <header className="fixed top-0 left-0 right-0 z-50 bg-ink/80 backdrop-blur-xl border-b border-line">
         <div className="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
           <Link 
             to="/" 
-            className="flex items-center gap-3 group"
+            className="flex items-center rounded-md"
+            aria-label="Adaptify Labs, Startseite"
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
           >
-            <img src={logo} alt="Adaptify" className="h-10 w-auto" />
-            <span className="text-xl font-bold tracking-tight">Adaptify</span>
+            <Logo className="h-7 sm:h-9 w-auto shrink-0" />
           </Link>
           <Link 
             to="/" 
@@ -37,12 +37,12 @@ export default function Impressum() {
           <h1 className="text-4xl md:text-5xl font-bold mb-12">Impressum</h1>
           
           <div className="space-y-8 text-gray-300 leading-relaxed">
-            {/* Angaben gemäß § 5 TMG */}
+            {/* Angaben gemäß § 5 DDG */}
             <section>
-              <h2 className="text-xl font-semibold text-white mb-4">Angaben gemäß § 5 TMG</h2>
+              <h2 className="text-xl font-semibold text-white mb-4">Angaben gemäß § 5 DDG</h2>
               <p>
-                <strong className="text-white">Adaptify Labs</strong><br />
-                Julius Schulze<br />
+                <strong className="text-white">Julius Schulze</strong><br />
+                Adaptify Labs<br />
                 Hamburger Str. 24a<br />
                 21423 Winsen (Luhe)<br />
                 Deutschland
@@ -54,55 +54,17 @@ export default function Impressum() {
               <h2 className="text-xl font-semibold text-white mb-4">Kontakt</h2>
               <p>
                 E-Mail: info@adaptify-labs.de<br />
-                Telefon: 0151 5630 3193
-              </p>
-            </section>
-
-            {/* Umsatzsteuer-ID */}
-            <section>
-              <h2 className="text-xl font-semibold text-white mb-4">Umsatzsteuer-ID</h2>
-              <p>
-                Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:<br />
-                [USt-IdNr. falls vorhanden, ansonsten diese Section entfernen]
-              </p>
-            </section>
-
-            {/* Berufsbezeichnung und berufsrechtliche Regelungen */}
-            <section>
-              <h2 className="text-xl font-semibold text-white mb-4">Berufsbezeichnung</h2>
-              <p>
-                Berufsbezeichnung: IT-Dienstleister / Digitalisierungsberater<br />
-                Zuständige Kammer: [falls zutreffend]<br />
-                Verliehen in: Deutschland
+                Kontaktformular: über „Gespräch buchen“ auf der <Link to="/" className="text-brand hover:text-brand-hover underline underline-offset-2">Startseite</Link>
               </p>
             </section>
 
             {/* Verantwortlich für den Inhalt */}
             <section>
-              <h2 className="text-xl font-semibold text-white mb-4">Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV</h2>
+              <h2 className="text-xl font-semibold text-white mb-4">Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
               <p>
                 Julius Schulze<br />
                 Hamburger Str. 24a<br />
                 21423 Winsen (Luhe)
-              </p>
-            </section>
-
-            {/* EU-Streitschlichtung */}
-            <section>
-              <h2 className="text-xl font-semibold text-white mb-4">EU-Streitschlichtung</h2>
-              <p>
-                Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:{' '}
-                <a 
-                  href="https://ec.europa.eu/consumers/odr" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="text-cyan-400 hover:text-cyan-300 underline underline-offset-2"
-                >
-                  https://ec.europa.eu/consumers/odr
-                </a>
-              </p>
-              <p className="mt-4">
-                Unsere E-Mail-Adresse finden Sie oben im Impressum.
               </p>
             </section>
 
@@ -119,9 +81,8 @@ export default function Impressum() {
             <section>
               <h2 className="text-xl font-semibold text-white mb-4">Haftung für Inhalte</h2>
               <p>
-                Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten 
-                nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als 
-                Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde 
+                Für eigene Inhalte auf diesen Seiten sind wir nach den allgemeinen Gesetzen verantwortlich. 
+                Als Diensteanbieter sind wir jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde 
                 Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige 
                 Tätigkeit hinweisen.
               </p>
@@ -173,13 +134,12 @@ export default function Impressum() {
       </main>
 
       {/* Footer */}
-      <footer className="py-8 px-6 border-t border-white/10">
+      <footer className="py-8 px-6 border-t border-line">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-gray-600">© 2025 Adaptify. Alle Rechte vorbehalten.</p>
           <div className="flex gap-6 text-sm text-gray-500">
             <Link to="/impressum" className="hover:text-white transition-colors">Impressum</Link>
             <Link to="/datenschutz" className="hover:text-white transition-colors">Datenschutz</Link>
-            <Link to="/agb" className="hover:text-white transition-colors">AGB</Link>
           </div>
         </div>
       </footer>

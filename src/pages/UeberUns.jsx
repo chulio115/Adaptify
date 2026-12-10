@@ -17,7 +17,8 @@ import {
   Ship,
   Hammer
 } from 'lucide-react';
-import logo from '../assets/logo.png';
+import Logo from '../components/Logo';
+import Divider from '../components/Divider';
 import ThemeToggle from '../components/ThemeToggle';
 import LanguageToggle from '../components/LanguageToggle';
 import { useTranslation } from 'react-i18next';
@@ -86,20 +87,18 @@ export default function UeberUns() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-[#030303] via-[#0a0a0a] to-[#030303] text-white">
+    <div className="min-h-screen bg-ink text-fg">
       
       {/* HEADER */}
-      <header className="fixed top-0 left-0 right-0 z-50 bg-[#0a0a0a]/90 backdrop-blur-xl border-b border-white/5">
+      <header className="fixed top-0 left-0 right-0 z-50 bg-ink/90 backdrop-blur-xl border-b border-line">
         <div className="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
           <Link 
             to="/" 
-            className="flex items-center gap-3 group"
+            className="flex items-center rounded-md"
+            aria-label="Adaptify Labs, Startseite"
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
           >
-            <div className="p-2 rounded-lg border border-white/20 bg-white/5 group-hover:border-white/40 transition-all">
-              <img src={logo} alt="Adaptify" className="h-7 w-auto brightness-0 invert" />
-            </div>
-            <span className="text-xl font-bold tracking-tight">Adaptify</span>
+            <Logo className="h-7 sm:h-9 w-auto shrink-0" />
           </Link>
           <div className="flex items-center gap-2 sm:gap-3">
             <ThemeToggle />
@@ -120,22 +119,21 @@ export default function UeberUns() {
       {/* HERO */}
       <section 
         ref={heroFade.ref}
-        className={`pt-32 pb-20 md:pt-40 md:pb-28 px-6 relative transition-all duration-1000 ${
+        className={`pt-32 pb-12 md:pt-40 md:pb-16 px-6 relative transition-all duration-1000 ${
           heroFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
-        <div className="absolute top-1/4 left-1/4 w-[400px] h-[400px] bg-cyan-500/10 rounded-full blur-3xl" />
-        <div className="absolute top-1/3 right-1/4 w-[300px] h-[300px] bg-violet-500/10 rounded-full blur-3xl" />
         
-        <div className="max-w-4xl mx-auto text-center relative z-10">
-          <div className="inline-flex items-center gap-2 text-sm text-cyan-400 mb-6 border border-cyan-500/20 rounded-full px-4 py-2 bg-cyan-500/5">
+        <div className="max-w-4xl xl:max-w-6xl mx-auto text-center relative z-10">
+          <div className="inline-flex items-center gap-2 text-sm text-brand mb-6 border border-line rounded-full px-4 py-2 bg-surface">
             <Heart className="w-4 h-4" />
             <span>{t('about.badge')}</span>
           </div>
           
-          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold leading-tight mb-6 xl:mb-8 hyphens-manual">
             {t('about.hero.title')}{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-violet-400">
+            <br className="hidden md:inline" />
+            <span className="text-gradient">
               {t('about.hero.titleHighlight')}
             </span>
           </h1>
@@ -149,20 +147,20 @@ export default function UeberUns() {
       {/* STORY - Easy Living */}
       <section 
         ref={storyFade.ref}
-        className={`py-20 md:py-28 px-6 bg-gradient-to-b from-cyan-500/5 to-transparent transition-all duration-1000 delay-200 ${
+        className={`pt-8 pb-10 md:pt-12 md:pb-16 px-6 transition-all duration-1000 delay-200 ${
           storyFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
-            <span className="text-xs uppercase tracking-[0.3em] text-cyan-400 mb-4 block">{t('about.story.badge')}</span>
+            <span className="kicker mb-4 block">{t('about.story.badge')}</span>
             <h2 className="text-2xl md:text-4xl font-bold mb-4">
               {t('about.story.title')}
             </h2>
           </div>
           
           {/* Die große Story */}
-          <div className="bg-gradient-to-br from-cyan-500/10 to-violet-500/10 border border-white/10 rounded-3xl p-8 md:p-12 mb-12">
+          <div className="bg-surface border border-line rounded-3xl p-8 md:p-12 mb-12">
             <div className="grid lg:grid-cols-5 gap-10">
               <div className="lg:col-span-3 space-y-6 text-gray-300 leading-relaxed">
                 <div className="flex items-center gap-3 mb-6">
@@ -192,10 +190,10 @@ export default function UeberUns() {
               </div>
               
               <div className="lg:col-span-2">
-                <div className="bg-[#0a0a0a] border border-white/10 rounded-2xl p-6 sticky top-28">
+                <div className="bg-ink border border-line rounded-3xl p-6 sticky top-28">
                   <div className="flex items-center gap-3 mb-4">
-                    <Hammer className="w-6 h-6 text-amber-400" />
-                    <span className="text-sm font-medium text-amber-400">{t('about.story.card.yearsWork')}</span>
+                    <Hammer className="w-6 h-6 text-brand-2" />
+                    <span className="text-sm font-medium text-brand-2">{t('about.story.card.yearsWork')}</span>
                   </div>
                   
                   <Anchor className="w-16 h-16 text-cyan-400 mb-4" />
@@ -223,7 +221,7 @@ export default function UeberUns() {
           
           {/* Problem + Lösung */}
           <div className="grid md:grid-cols-2 gap-8 mb-12">
-            <div className="bg-white/5 border border-white/10 rounded-2xl p-8">
+            <div className="bg-surface border border-line rounded-3xl p-8">
               <h4 className="text-lg font-semibold mb-4 text-white flex items-center gap-2">
                 <span className="text-2xl">🤔</span> {t('about.story.problem.title')}
               </h4>
@@ -236,7 +234,7 @@ export default function UeberUns() {
               </p>
             </div>
             
-            <div className="bg-gradient-to-br from-cyan-500/20 to-violet-500/20 border border-cyan-500/30 rounded-2xl p-8">
+            <div className="bg-surface border border-brand/40 rounded-3xl p-8">
               <h4 className="text-lg font-semibold mb-4 text-white flex items-center gap-2">
                 <span className="text-2xl">💡</span> {t('about.story.solution.title')}
               </h4>
@@ -250,8 +248,8 @@ export default function UeberUns() {
           </div>
           
           {/* Erkenntnis */}
-          <div className="bg-gradient-to-r from-violet-500/20 to-fuchsia-500/20 border border-violet-500/30 rounded-2xl p-8 md:p-10 text-center">
-            <Sparkles className="w-10 h-10 text-violet-400 mx-auto mb-6" />
+          <div className="bg-surface border border-line rounded-3xl p-8 md:p-10 text-center">
+            <Sparkles className="w-10 h-10 text-brand-2 mx-auto mb-6" />
             <h3 className="text-xl md:text-2xl font-bold mb-4">{t('about.story.realization.title')}</h3>
             <p className="text-lg text-gray-300 max-w-3xl mx-auto leading-relaxed">
               {t('about.story.realization.text1')} <strong className="text-white">{t('about.story.realization.text1Bold')}</strong> {t('about.story.realization.text1End')}
@@ -266,16 +264,18 @@ export default function UeberUns() {
         </div>
       </section>
 
+      <Divider />
+
       {/* MISSION */}
       <section 
         ref={missionFade.ref}
-        className={`py-20 px-6 transition-all duration-1000 delay-200 ${
+        className={`py-10 md:py-16 px-6 transition-all duration-1000 delay-200 ${
           missionFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
-            <span className="text-xs uppercase tracking-[0.3em] text-violet-400 mb-4 block">{t('about.mission.badge')}</span>
+            <span className="kicker mb-4 block">{t('about.mission.badge')}</span>
             <h2 className="text-2xl md:text-4xl font-bold mb-6">{t('about.mission.title')}</h2>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto">
               {t('about.mission.subtitle')}
@@ -284,16 +284,13 @@ export default function UeberUns() {
           
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { icon: Target, titleKey: 'about.mission.values.custom.title', descKey: 'about.mission.values.custom.desc', gradientClass: 'bg-gradient-to-br from-cyan-500 to-cyan-600' },
-              { icon: Shield, titleKey: 'about.mission.values.honest.title', descKey: 'about.mission.values.honest.desc', gradientClass: 'bg-gradient-to-br from-violet-500 to-violet-600' },
-              { icon: Zap, titleKey: 'about.mission.values.fast.title', descKey: 'about.mission.values.fast.desc', gradientClass: 'bg-gradient-to-br from-fuchsia-500 to-fuchsia-600' },
-              { icon: Heart, titleKey: 'about.mission.values.partner.title', descKey: 'about.mission.values.partner.desc', gradientClass: 'bg-gradient-to-br from-emerald-500 to-emerald-600' }
+              { icon: Target, titleKey: 'about.mission.values.custom.title', descKey: 'about.mission.values.custom.desc' },
+              { icon: Shield, titleKey: 'about.mission.values.honest.title', descKey: 'about.mission.values.honest.desc' },
+              { icon: Zap, titleKey: 'about.mission.values.fast.title', descKey: 'about.mission.values.fast.desc' },
+              { icon: Heart, titleKey: 'about.mission.values.partner.title', descKey: 'about.mission.values.partner.desc' }
             ].map((value, i) => (
-              <div key={i} className="service-card group bg-white/5 border border-white/10 rounded-2xl p-8 hover:border-white/20 transition-all duration-300 hover:-translate-y-1 flex flex-col">
-                {/* Clean vertical layout */}
-                <div className={`w-14 h-14 rounded-2xl ${value.gradientClass} flex items-center justify-center group-hover:scale-110 transition-transform duration-300 mb-6`}>
-                  <value.icon className="w-7 h-7 text-white" />
-                </div>
+              <div key={i} className="service-card bg-surface border border-line rounded-3xl p-8 transition-colors duration-300 hover:border-brand/40 flex flex-col">
+                <value.icon className="w-8 h-8 text-brand mb-6" />
                 <h3 className="text-xl font-semibold mb-3 leading-tight">{t(value.titleKey)}</h3>
                 <p className="text-gray-400 text-sm leading-relaxed flex-1">{t(value.descKey)}</p>
               </div>
@@ -302,23 +299,25 @@ export default function UeberUns() {
         </div>
       </section>
 
+      <Divider />
+
       {/* TEAM */}
       <section 
         ref={teamFade.ref}
-        className={`py-20 px-6 bg-gradient-to-b from-violet-500/5 to-transparent transition-all duration-1000 delay-200 ${
+        className={`py-10 md:py-16 px-6 transition-all duration-1000 delay-200 ${
           teamFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
-            <span className="text-xs uppercase tracking-[0.3em] text-violet-400 mb-4 block">{t('about.team.badge')}</span>
+            <span className="kicker mb-4 block">{t('about.team.badge')}</span>
             <h2 className="text-2xl md:text-4xl font-bold mb-4">{t('about.team.title')}</h2>
             <p className="text-gray-500 max-w-xl mx-auto">{t('about.team.subtitle')}</p>
           </div>
           
           <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-            <div className="bg-white/5 border border-white/10 rounded-2xl p-8">
-              <div className="w-20 h-20 rounded-full bg-gradient-to-br from-cyan-500 to-violet-500 flex items-center justify-center mb-6 text-2xl font-bold">JS</div>
+            <div className="bg-surface border border-line rounded-3xl p-8">
+              <div className="w-20 h-20 rounded-full bg-brand text-brand-on flex items-center justify-center mb-6 text-2xl font-bold">JS</div>
               <h3 className="text-xl font-bold mb-1">Julius Schulze</h3>
               <p className="text-cyan-400 text-sm mb-4">{t('about.team.julius.role')}</p>
               <p className="text-gray-400 italic mb-6">
@@ -326,13 +325,13 @@ export default function UeberUns() {
               </p>
               <div className="flex flex-wrap gap-2">
                 {[t('about.team.julius.skills.react'), t('about.team.julius.skills.node'), t('about.team.julius.skills.automation'), t('about.team.julius.skills.atlassian')].map((skill, j) => (
-                  <span key={j} className="text-xs px-3 py-1 rounded-full bg-white/5 border border-white/10 text-gray-400">{skill}</span>
+                  <span key={j} className="text-xs px-3 py-1 rounded-full bg-white/5 border border-line text-gray-400">{skill}</span>
                 ))}
               </div>
             </div>
             
-            <div className="bg-white/5 border border-white/10 rounded-2xl p-8">
-              <div className="w-20 h-20 rounded-full bg-gradient-to-br from-cyan-600 to-violet-600 flex items-center justify-center mb-6 text-2xl font-bold">+1</div>
+            <div className="bg-surface border border-line rounded-3xl p-8">
+              <div className="w-20 h-20 rounded-full border border-dashed border-brand-2 text-brand-2 flex items-center justify-center mb-6 text-2xl font-bold">+1</div>
               <h3 className="text-xl font-bold mb-1">{t('about.team.hiring.title')}</h3>
               <p className="text-cyan-400 text-sm mb-4">{t('about.team.hiring.badge')}</p>
               <p className="text-gray-400 italic mb-6">
@@ -349,15 +348,17 @@ export default function UeberUns() {
         </div>
       </section>
 
+      <Divider />
+
       {/* ZITAT */}
       <section 
         ref={quoteFade.ref}
-        className={`py-20 px-6 transition-all duration-1000 delay-200 ${
+        className={`py-10 md:py-16 px-6 transition-all duration-1000 delay-200 ${
           quoteFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
         <div className="max-w-4xl mx-auto text-center">
-          <Quote className="w-12 h-12 text-violet-400 mx-auto mb-8 opacity-50" />
+          <Quote className="w-12 h-12 text-brand-2 mx-auto mb-8 opacity-60" />
           <blockquote className="text-2xl md:text-3xl font-medium text-white leading-relaxed mb-8">
             {t('about.quote.text')}
           </blockquote>
@@ -365,15 +366,15 @@ export default function UeberUns() {
         </div>
       </section>
 
+      <Divider />
+
       {/* CTA */}
       <section 
         ref={ctaFade.ref}
-        className={`py-20 md:py-28 px-6 relative transition-all duration-1000 delay-200 ${
+        className={`py-16 md:py-24 px-6 relative transition-all duration-1000 delay-200 ${
           ctaFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
-        <div className="absolute inset-0 bg-gradient-to-t from-cyan-500/10 via-violet-500/5 to-transparent" />
-        
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <TrendingUp className="w-12 h-12 text-cyan-400 mx-auto mb-6" />
           <h2 className="text-3xl md:text-5xl font-bold mb-6">{t('about.cta.title')}</h2>
@@ -383,7 +384,7 @@ export default function UeberUns() {
           
           <button 
             onClick={() => setContactModalOpen(true)}
-            className="group inline-flex items-center justify-center gap-3 bg-gradient-to-r from-cyan-500 to-violet-500 hover:from-cyan-400 hover:to-violet-400 px-8 py-4 rounded-full text-lg font-semibold transition-all duration-300 hover:shadow-xl hover:shadow-violet-500/25 hover:scale-105"
+            className="group inline-flex items-center justify-center gap-3 btn-primary px-6 sm:px-8 py-4 text-base sm:text-lg"
           >
             {t('about.cta.button')}
             <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -401,14 +402,11 @@ export default function UeberUns() {
           className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 animate-fadeIn" 
           onClick={() => setContactModalOpen(false)}
         >
-          <div className="absolute inset-0 bg-black/90 backdrop-blur-md" />
+          <div className="absolute inset-0 bg-ink/80 backdrop-blur-sm" />
           <div 
-            className="relative bg-gradient-to-b from-[#0a0a0a] to-[#050505] border border-white/10 rounded-2xl sm:rounded-3xl w-full max-w-lg p-5 sm:p-8 shadow-2xl max-h-[90vh] overflow-y-auto"
+            className="relative bg-surface border border-line rounded-2xl sm:rounded-3xl w-full max-w-lg p-5 sm:p-8 max-h-[90vh] overflow-y-auto"
             onClick={e => e.stopPropagation()}
           >
-            {/* Glow */}
-            <div className="absolute -top-20 left-1/2 -translate-x-1/2 w-40 h-40 bg-gradient-to-r from-cyan-500/20 to-violet-500/20 rounded-full blur-3xl" />
-            
             <button 
               onClick={() => setContactModalOpen(false)} 
               className="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/5 hover:bg-white/10 flex items-center justify-center transition-colors"
@@ -417,23 +415,23 @@ export default function UeberUns() {
             </button>
             
             <div className="text-center mb-8 relative z-10">
-              <Sparkles className="w-8 h-8 text-cyan-400 mx-auto mb-4" />
+              <Sparkles className="w-8 h-8 text-brand mx-auto mb-4" />
               <h3 className="text-2xl font-bold mb-2">{t('contact.title')}</h3>
               <p className="text-gray-400">{t('contact.subtitle')}</p>
             </div>
             
             {/* Success Message */}
             {submitStatus === 'success' && (
-              <div className="relative z-10 p-4 rounded-xl bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 text-center mb-4">
+              <div className="relative z-10 p-4 rounded-xl bg-brand/10 border border-brand/30 text-brand text-center mb-4">
                 <CheckCircle2 className="w-6 h-6 mx-auto mb-2" />
                 <p className="font-medium">{t('contact.success.title')}</p>
-                <p className="text-sm text-emerald-400/80">{t('contact.success.message')}</p>
+                <p className="text-sm text-fg-2">{t('contact.success.message')}</p>
               </div>
             )}
             
             {/* Error Message */}
             {submitStatus === 'error' && (
-              <div className="relative z-10 p-4 rounded-xl bg-red-500/20 border border-red-500/30 text-red-400 text-center mb-4">
+              <div className="relative z-10 p-4 rounded-xl bg-danger/10 border border-danger/30 text-danger text-center mb-4">
                 <p className="font-medium">{t('contact.error.title')}</p>
                 <p className="text-sm">{t('contact.error.message')}</p>
               </div>
@@ -460,7 +458,7 @@ export default function UeberUns() {
                     required
                     value={form.name}
                     onChange={e => setForm({...form, name: e.target.value})}
-                    className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 transition-all"
+                    className="w-full bg-white/5 border border-line rounded-xl px-4 py-3.5 focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition-all"
                     placeholder={t('contact.form.namePlaceholder')}
                     disabled={isSubmitting}
                   />
@@ -473,7 +471,7 @@ export default function UeberUns() {
                     required
                     value={form.email}
                     onChange={e => setForm({...form, email: e.target.value})}
-                    className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 transition-all"
+                    className="w-full bg-white/5 border border-line rounded-xl px-4 py-3.5 focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition-all"
                     placeholder={t('contact.form.emailPlaceholder')}
                     disabled={isSubmitting}
                   />
@@ -485,7 +483,7 @@ export default function UeberUns() {
                     name="phone"
                     value={form.phone}
                     onChange={e => setForm({...form, phone: e.target.value})}
-                    className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 transition-all"
+                    className="w-full bg-white/5 border border-line rounded-xl px-4 py-3.5 focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition-all"
                     placeholder={t('contact.form.phonePlaceholder')}
                     disabled={isSubmitting}
                   />
@@ -498,7 +496,7 @@ export default function UeberUns() {
                     rows={3}
                     value={form.message}
                     onChange={e => setForm({...form, message: e.target.value})}
-                    className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 transition-all resize-none"
+                    className="w-full bg-white/5 border border-line rounded-xl px-4 py-3.5 focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition-all resize-none"
                     placeholder={t('contact.form.messagePlaceholder')}
                     disabled={isSubmitting}
                   />
@@ -524,7 +522,7 @@ export default function UeberUns() {
                 <button 
                   type="submit" 
                   disabled={isSubmitting}
-                  className="w-full bg-gradient-to-r from-cyan-500 to-violet-500 hover:from-cyan-400 hover:to-violet-400 py-4 rounded-xl font-semibold transition-all duration-300 hover:shadow-lg hover:shadow-violet-500/25 disabled:opacity-50 disabled:cursor-not-allowed"
+                  className="w-full btn-primary py-4 disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                   {isSubmitting ? (
                     <span className="flex items-center justify-center gap-2">
@@ -549,8 +547,8 @@ export default function UeberUns() {
 
       {/* BEWERBUNG MODAL */}
       {jobModalOpen && (
-        <div className="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex items-center justify-center p-4">
-          <div className="bg-[#0a0a0a] border border-white/10 rounded-3xl p-8 max-w-lg w-full max-h-[90vh] overflow-y-auto">
+        <div className="fixed inset-0 bg-ink/80 backdrop-blur-sm z-50 flex items-center justify-center p-4">
+          <div className="bg-surface border border-line rounded-3xl p-8 max-w-lg w-full max-h-[90vh] overflow-y-auto">
             <div className="flex justify-between items-center mb-6">
               <h3 className="text-2xl font-bold">Bei Adaptify bewerben</h3>
               <button onClick={() => { setJobModalOpen(false); setJobFormSubmitted(false); }} className="text-gray-500 hover:text-white">✕</button>
@@ -586,23 +584,23 @@ export default function UeberUns() {
                 
                 <div>
                   <label className="block text-sm text-gray-400 mb-2">Name *</label>
-                  <input type="text" name="name" required className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:border-cyan-500 focus:outline-none" />
+                  <input type="text" name="name" required className="w-full bg-white/5 border border-line rounded-xl px-4 py-3 focus:border-brand focus:outline-none" />
                 </div>
                 <div>
                   <label className="block text-sm text-gray-400 mb-2">E-Mail *</label>
-                  <input type="email" name="email" required className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:border-cyan-500 focus:outline-none" />
+                  <input type="email" name="email" required className="w-full bg-white/5 border border-line rounded-xl px-4 py-3 focus:border-brand focus:outline-none" />
                 </div>
                 <div>
                   <label className="block text-sm text-gray-400 mb-2">Telefon</label>
-                  <input type="tel" name="phone" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:border-cyan-500 focus:outline-none" />
+                  <input type="tel" name="phone" className="w-full bg-white/5 border border-line rounded-xl px-4 py-3 focus:border-brand focus:outline-none" />
                 </div>
                 <div>
                   <label className="block text-sm text-gray-400 mb-2">Erfahrung / Skills</label>
-                  <input type="text" name="experience" placeholder="z.B. React, Node.js, Design..." className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:border-cyan-500 focus:outline-none" />
+                  <input type="text" name="experience" placeholder="z.B. React, Node.js, Design..." className="w-full bg-white/5 border border-line rounded-xl px-4 py-3 focus:border-brand focus:outline-none" />
                 </div>
                 <div>
                   <label className="block text-sm text-gray-400 mb-2">Erzähl was über dich *</label>
-                  <textarea name="about" rows={5} required placeholder="Was treibt dich an? Warum Mittelstand? Was kannst du gut?" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:border-cyan-500 focus:outline-none resize-none" />
+                  <textarea name="about" rows={5} required placeholder="Was treibt dich an? Warum Mittelstand? Was kannst du gut?" className="w-full bg-white/5 border border-line rounded-xl px-4 py-3 focus:border-brand focus:outline-none resize-none" />
                 </div>
                 <div className="flex items-start gap-2 text-xs text-gray-500">
                   <input
@@ -621,7 +619,7 @@ export default function UeberUns() {
                     </Link>
                   </span>
                 </div>
-                <button type="submit" className="w-full bg-gradient-to-r from-cyan-500 to-violet-500 hover:from-cyan-400 hover:to-violet-400 py-4 rounded-xl font-semibold transition-all">
+                <button type="submit" className="w-full btn-primary py-4">
                   Bewerbung abschicken
                 </button>
               </form>
@@ -631,18 +629,14 @@ export default function UeberUns() {
       )}
 
       {/* FOOTER */}
-      <footer className="py-12 px-6 border-t border-white/10 bg-[#030303]">
+      <footer className="py-12 px-6 border-t border-line bg-ink">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
-          <div className="flex items-center gap-3">
-            <img src={logo} alt="Adaptify" className="h-8 w-auto brightness-0 invert" />
-            <span className="font-bold">Adaptify Labs</span>
-          </div>
+          <Logo className="h-8 w-auto" animate={false} />
           
           <div className="flex flex-wrap justify-center gap-6 text-sm text-gray-500">
             <Link to="/" className="hover:text-white transition-colors">{t('about.footer.home')}</Link>
             <Link to="/impressum" className="hover:text-white transition-colors">{t('footer.legal.imprint')}</Link>
             <Link to="/datenschutz" className="hover:text-white transition-colors">{t('footer.legal.privacy')}</Link>
-            <Link to="/agb" className="hover:text-white transition-colors">{t('footer.legal.terms')}</Link>
           </div>
           
           <p className="text-sm text-gray-600">{t('footer.madeWith')}</p>
