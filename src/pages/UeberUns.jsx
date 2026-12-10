@@ -18,6 +18,7 @@ import {
   Hammer
 } from 'lucide-react';
 import Logo from '../components/Logo';
+import Divider from '../components/Divider';
 import ThemeToggle from '../components/ThemeToggle';
 import LanguageToggle from '../components/LanguageToggle';
 import { useTranslation } from 'react-i18next';
@@ -146,7 +147,7 @@ export default function UeberUns() {
       {/* STORY - Easy Living */}
       <section 
         ref={storyFade.ref}
-        className={`pt-8 pb-20 md:pt-12 md:pb-28 px-6 transition-all duration-1000 delay-200 ${
+        className={`pt-8 pb-10 md:pt-12 md:pb-16 px-6 transition-all duration-1000 delay-200 ${
           storyFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
@@ -263,10 +264,12 @@ export default function UeberUns() {
         </div>
       </section>
 
+      <Divider />
+
       {/* MISSION */}
       <section 
         ref={missionFade.ref}
-        className={`py-20 px-6 transition-all duration-1000 delay-200 ${
+        className={`py-10 md:py-16 px-6 transition-all duration-1000 delay-200 ${
           missionFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
@@ -296,10 +299,12 @@ export default function UeberUns() {
         </div>
       </section>
 
+      <Divider />
+
       {/* TEAM */}
       <section 
         ref={teamFade.ref}
-        className={`py-20 px-6 transition-all duration-1000 delay-200 ${
+        className={`py-10 md:py-16 px-6 transition-all duration-1000 delay-200 ${
           teamFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
@@ -343,10 +348,12 @@ export default function UeberUns() {
         </div>
       </section>
 
+      <Divider />
+
       {/* ZITAT */}
       <section 
         ref={quoteFade.ref}
-        className={`py-20 px-6 transition-all duration-1000 delay-200 ${
+        className={`py-10 md:py-16 px-6 transition-all duration-1000 delay-200 ${
           quoteFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
@@ -359,10 +366,12 @@ export default function UeberUns() {
         </div>
       </section>
 
+      <Divider />
+
       {/* CTA */}
       <section 
         ref={ctaFade.ref}
-        className={`py-20 md:py-28 px-6 relative transition-all duration-1000 delay-200 ${
+        className={`py-16 md:py-24 px-6 relative transition-all duration-1000 delay-200 ${
           ctaFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >

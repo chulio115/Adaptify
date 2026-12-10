@@ -22,6 +22,7 @@ import {
   Globe2
 } from 'lucide-react';
 import Logo from './Logo';
+import Divider from './Divider';
 import ThemeToggle from './ThemeToggle';
 import LanguageToggle from './LanguageToggle';
 import { useTranslation } from 'react-i18next';
@@ -363,13 +364,15 @@ export default function LandingPage() {
         </div>
       </section>
 
+      <Divider />
+
       {/* ═══════════════════════════════════════════════════════════════
           PAIN POINTS - First after Hero (Problem → Solution flow)
       ═══════════════════════════════════════════════════════════════ */}
       <section 
         id="problem"
         ref={painFade.ref}
-        className={`py-20 md:py-28 px-6 transition-all duration-1000 delay-200 ${
+        className={`py-10 md:py-16 px-6 transition-all duration-1000 delay-200 ${
           painFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
@@ -415,10 +418,12 @@ export default function LandingPage() {
         </div>
       </section>
 
+      <Divider />
+
       {/* ═══════════════════════════════════════════════════════════════
           TECH STACK SECTION - Solution with tools (after Problem)
       ═══════════════════════════════════════════════════════════════ */}
-      <section className="py-20 overflow-hidden">
+      <section className="py-10 md:py-16 overflow-hidden">
         <div className="text-center mb-10">
           {/* Badge */}
           <span className="kicker mb-4 block">
@@ -494,13 +499,15 @@ export default function LandingPage() {
         </div>
       </section>
 
+      <Divider />
+
       {/* ═══════════════════════════════════════════════════════════════
           SERVICES - What we do (NEW!)
       ═══════════════════════════════════════════════════════════════ */}
       <section 
         id="leistungen"
         ref={servicesFade.ref}
-        className={`py-32 px-6 transition-all duration-1000 delay-200 ${
+        className={`py-10 md:py-16 px-6 transition-all duration-1000 delay-200 ${
           servicesFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
@@ -561,12 +568,14 @@ export default function LandingPage() {
         </div>
       </section>
 
+      <Divider />
+
       {/* ═══════════════════════════════════════════════════════════════
           STATS - Animated counters
       ═══════════════════════════════════════════════════════════════ */}
       <section 
         ref={statsFade.ref}
-        className={`py-32 px-6 transition-all duration-1000 delay-200 ${
+        className={`py-10 md:py-16 px-6 transition-all duration-1000 delay-200 ${
           statsFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
@@ -594,13 +603,15 @@ export default function LandingPage() {
         </div>
       </section>
 
+      <Divider />
+
       {/* ═══════════════════════════════════════════════════════════════
           TECH STACK - The showstopper (NEW!)
       ═══════════════════════════════════════════════════════════════ */}
       <section 
         id="technologie"
         ref={techFade.ref}
-        className={`py-32 px-6 transition-all duration-1000 delay-200 ${
+        className={`py-10 md:py-16 px-6 transition-all duration-1000 delay-200 ${
           techFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
@@ -663,9 +674,11 @@ export default function LandingPage() {
         </div>
       </section>
 
+      <Divider />
+
       <section
         ref={projectsFade.ref}
-        className={`py-24 px-6 transition-all duration-1000 delay-200 ${
+        className={`py-10 md:py-16 px-6 transition-all duration-1000 delay-200 ${
           projectsFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
@@ -824,12 +837,14 @@ export default function LandingPage() {
         </div>
       </section>
 
+      <Divider />
+
       {/* ═══════════════════════════════════════════════════════════════
           FINAL CTA - Bold with gradient
       ═══════════════════════════════════════════════════════════════ */}
       <section 
         ref={ctaFade.ref}
-        className={`py-32 px-6 relative transition-all duration-1000 delay-200 ${
+        className={`py-16 md:py-24 px-6 relative transition-all duration-1000 delay-200 ${
           ctaFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
