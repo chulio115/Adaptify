@@ -45,7 +45,7 @@ Alte Tailwind-Farbnamen (`cyan-*`, `violet-*`, `gray-*` …) sind auf diese Toke
 
 ## 4. Logo „Strom“
 
-Drei Zeichenströme wie Matrix-Regen, violettes Leitzeichen, Wortmarke „adaptify labs“ (Manrope 600/400). Im Code: `src/components/Logo.jsx` (färbt sich über die Tokens selbst um). Beim ersten Laden regnet das Zeichen einmal herab; bei „Bewegung reduzieren“ steht es still. Dateien für Druck, Mail und Social Media liegen im Logo-Paket (Projektdateien `logo/final`).
+Drei Zeichenströme wie Matrix-Regen, violettes Leitzeichen, Wortmarke „adaptify labs“ (Manrope 600/400). Im Code: `src/components/Logo.jsx` (färbt sich über die Tokens selbst um). Beim ersten Laden regnet das Zeichen einmal herab; bei „Bewegung reduzieren“ steht es still. Dateien für Druck, Mail und Social Media liegen im Ordner `brand/logo` (Übersicht in `brand/README.md`).
 
 ## 5. Bewegung
 
