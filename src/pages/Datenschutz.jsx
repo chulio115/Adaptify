@@ -67,6 +67,7 @@ export default function Datenschutz() {
                 <li>Inhaltsdaten (z.B. Eingaben in Formularen)</li>
                 <li>Nutzungsdaten (z.B. besuchte Seiten, Interesse an Inhalten)</li>
                 <li>Meta-/Kommunikationsdaten (z.B. Geräte-Informationen, IP-Adressen)</li>
+                <li>Bild- und Tondaten (nur bei Videogesprächen)</li>
               </ul>
             </section>
 
@@ -170,9 +171,56 @@ export default function Datenschutz() {
             <section>
               <h2 className="text-2xl font-semibold text-white mb-4">Schriftarten und Grafiken</h2>
               <p>
-                Schriftarten (Inter) und Logos werden direkt von unserem Server ausgeliefert. 
+                Schriftarten (Manrope) und Logos werden direkt von unserem Server ausgeliefert. 
                 Beim Besuch dieser Website werden dafür keine Verbindungen zu Servern Dritter 
                 (z.B. Google Fonts oder Icon-CDNs) aufgebaut.
+              </p>
+            </section>
+
+            {/* 5b. Videogespräche */}
+            <section>
+              <h2 className="text-2xl font-semibold text-white mb-4">Videogespräche mit Google Meet</h2>
+              <p>
+                Für das Erstgespräch und weitere Termine biete ich neben Telefonaten auch Videogespräche
+                über Google Meet an. Anbieter ist die Google Ireland Limited, Gordon House, Barrow Street,
+                Dublin 4, Irland.
+              </p>
+              <p className="mt-4">
+                Wenn Sie an einem Videogespräch teilnehmen, verarbeitet Google insbesondere Ihren angezeigten
+                Namen, gegebenenfalls Ihre E-Mail-Adresse, Bild und Ton während des Gesprächs, Ihre IP-Adresse
+                sowie technische Daten zu Gerät und Verbindung. Ich zeichne Gespräche nicht auf.
+              </p>
+              <p className="mt-4">
+                Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, soweit das Gespräch der Anbahnung oder
+                Durchführung eines Vertrags dient, im Übrigen Art. 6 Abs. 1 lit. f DSGVO. Mein berechtigtes
+                Interesse liegt in einer einfachen Kommunikation ohne Anfahrt. Die Teilnahme per Video ist
+                freiwillig. Wir können jederzeit stattdessen telefonieren.
+              </p>
+              <p className="mt-4">
+                Google verarbeitet diese Daten auch in eigener Verantwortung. Dabei können Daten in die USA
+                übermittelt werden. Die Google LLC ist nach eigenen Angaben unter dem EU-US Data Privacy
+                Framework zertifiziert. Für die USA besteht insoweit ein Angemessenheitsbeschluss der
+                EU-Kommission (Art. 45 DSGVO).
+              </p>
+              <p className="mt-4">
+                Weitere Informationen finden Sie in der 
+                <a
+                  href="https://policies.google.com/privacy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-cyan-400 hover:text-cyan-300 underline underline-offset-2"
+                >
+                  Datenschutzerklärung von Google
+                </a>
+                 und in den 
+                <a
+                  href="https://support.google.com/meet/answer/9852160?hl=de"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-cyan-400 hover:text-cyan-300 underline underline-offset-2"
+                >
+                  Hinweisen zu Sicherheit und Datenschutz bei Google Meet
+                </a>.
               </p>
             </section>
 
@@ -233,7 +281,7 @@ export default function Datenschutz() {
             <section>
               <h2 className="text-2xl font-semibold text-white mb-4">8. Aktualität und Änderung dieser Datenschutzerklärung</h2>
               <p>
-                Diese Datenschutzerklärung ist aktuell gültig und hat den Stand 09.12.2026.
+                Diese Datenschutzerklärung ist aktuell gültig und hat den Stand 11.12.2026.
               </p>
               <p className="mt-4">
                 Durch die Weiterentwicklung unserer Website oder aufgrund geänderter gesetzlicher 
