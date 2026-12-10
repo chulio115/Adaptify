@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
-import logo from '../assets/logo.png';
+import Logo from '../components/Logo';
 
 /**
  * AGB Page
@@ -10,17 +10,17 @@ import logo from '../assets/logo.png';
  */
 export default function AGB() {
   return (
-    <div className="min-h-screen bg-[#030303] text-white">
+    <div className="min-h-screen bg-ink text-fg">
       {/* Header */}
-      <header className="fixed top-0 left-0 right-0 z-50 bg-[#030303]/80 backdrop-blur-xl border-b border-white/5">
+      <header className="fixed top-0 left-0 right-0 z-50 bg-ink/80 backdrop-blur-xl border-b border-line">
         <div className="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
           <Link 
             to="/" 
-            className="flex items-center gap-3 group"
+            className="flex items-center rounded-md"
+            aria-label="Adaptify Labs, Startseite"
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
           >
-            <img src={logo} alt="Adaptify" className="h-10 w-auto" />
-            <span className="text-xl font-bold tracking-tight">Adaptify</span>
+            <Logo className="h-7 sm:h-9 w-auto shrink-0" />
           </Link>
           <Link 
             to="/" 
@@ -272,7 +272,7 @@ export default function AGB() {
       </main>
 
       {/* Footer */}
-      <footer className="py-8 px-6 border-t border-white/10">
+      <footer className="py-8 px-6 border-t border-line">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-gray-600">© 2025 Adaptify. Alle Rechte vorbehalten.</p>
           <div className="flex gap-6 text-sm text-gray-500">

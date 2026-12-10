@@ -1,52 +1,83 @@
 /** @type {import('tailwindcss').Config} */
+
+// Adaptify CI (Dezember 2026): Alle Farben kommen aus CSS-Variablen in src/index.css.
+// So wechseln hell und dunkel ohne Sonderregeln. Die alten Tailwind-Farbnamen im Code
+// (cyan, violet, gray, white ...) zeigen auf die Marken-Tokens, damit keine
+// Tailwind-Standardfarben mehr auf der Seite landen.
+const v = (name) => `rgb(var(--${name}) / <alpha-value>)`;
+
+const steps = [50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950];
+const scale = (pick) => Object.fromEntries(steps.map((s) => [s, pick(s)]));
+
+// Cyan (Marke): 200/300 = Hover-Ton, alles andere = Markenfarbe
+const brand = scale((s) => (s === 200 || s === 300 ? v('brand-hover') : v('brand')));
+// Violett (Zweitfarbe, sparsam)
+const brand2 = scale(() => v('brand-2'));
+// Neutrale Töne
+const neutral = scale((s) => {
+  if (s <= 200) return v('fg');
+  if (s === 300) return v('fg-2');
+  if (s <= 600) return v('muted');
+  if (s === 700) return v('line');
+  if (s === 800) return v('surface');
+  return v('bg');
+});
+const danger = scale(() => v('danger'));
+
 module.exports = {
-  content: [
-    "./src/**/*.{js,jsx,ts,tsx}",
-  ],
+  content: ['./src/**/*.{js,jsx,ts,tsx}'],
   darkMode: 'class',
   theme: {
     extend: {
       fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
+        sans: ['"Manrope Variable"', 'Manrope', 'system-ui', 'sans-serif'],
       },
       colors: {
-        // Light mode premium palette
-        light: {
-          bg: '#FAFBFC',
-          surface: '#FFFFFF',
-          'surface-elevated': '#F8F9FA',
-          text: '#1A1D21',
-          'text-secondary': '#5C6370',
-          border: '#E5E7EB',
-          accent: {
-            cyan: '#0891B2',
-            violet: '#7C3AED',
-            teal: '#0D9488',
-            coral: '#F97316',
-          }
-        }
+        // Tokens
+        ink: v('bg'),
+        surface: v('surface'),
+        line: v('line'),
+        fg: v('fg'),
+        'fg-2': v('fg-2'),
+        muted: v('muted'),
+        brand: {
+          DEFAULT: v('brand'),
+          hover: v('brand-hover'),
+          on: v('on-brand'),
+          2: v('brand-2'),
+        },
+        danger: v('danger'),
+
+        // Alte Namen auf Tokens umgebogen
+        white: v('fg'),
+        gray: neutral,
+        slate: neutral,
+        cyan: brand,
+        teal: brand,
+        sky: brand,
+        blue: brand,
+        emerald: brand,
+        green: brand,
+        violet: brand2,
+        purple: brand2,
+        fuchsia: brand2,
+        pink: brand2,
+        indigo: brand2,
+        orange: brand2,
+        amber: brand2,
+        yellow: brand2,
+        red: danger,
       },
-      animation: {
-        'glow-pulse': 'glow-pulse 2s ease-in-out infinite',
-        'shimmer': 'shimmer 2s linear infinite',
-        'confetti-fall': 'confetti-fall 3s ease-out forwards',
+      letterSpacing: {
+        kicker: '0.3em',
       },
       keyframes: {
-        'glow-pulse': {
-          '0%, 100%': { opacity: '0.4', transform: 'scale(1)' },
-          '50%': { opacity: '0.8', transform: 'scale(1.05)' },
+        'logo-drop': {
+          '0%': { opacity: '0', transform: 'translateY(-28px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
         },
-        'shimmer': {
-          '0%': { backgroundPosition: '-200% 0' },
-          '100%': { backgroundPosition: '200% 0' },
-        },
-        'confetti-fall': {
-          '0%': { transform: 'translateY(-100%) rotate(0deg)', opacity: '1' },
-          '100%': { transform: 'translateY(100vh) rotate(720deg)', opacity: '0' },
-        }
-      }
+      },
     },
   },
   plugins: [],
-}
-
+};

@@ -21,7 +21,7 @@ import {
   Cpu,
   Globe2
 } from 'lucide-react';
-import logo from '../assets/logo.png';
+import Logo from './Logo';
 import ThemeToggle from './ThemeToggle';
 import LanguageToggle from './LanguageToggle';
 import { useTranslation } from 'react-i18next';
@@ -183,7 +183,7 @@ export default function LandingPage() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-[#030303] via-[#0a0a0a] to-[#030303] text-white overflow-x-hidden">
+    <div className="min-h-screen bg-ink text-fg overflow-x-hidden">
       {/* Skip to main content - Accessibility */}
       <a href="#main-content" className="skip-link">
         Zum Hauptinhalt springen
@@ -194,34 +194,23 @@ export default function LandingPage() {
       ═══════════════════════════════════════════════════════════════ */}
       <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         scrolled 
-          ? 'bg-[#0c0c0c]/95 backdrop-blur-xl shadow-lg shadow-black/50' 
-          : 'bg-[#0a0a0a]/80 backdrop-blur-md'
+          ? 'bg-ink/95 backdrop-blur-xl' 
+          : 'bg-ink/80 backdrop-blur-md'
       }`}>
-        {/* Gradient border glow at bottom */}
-        <div className="absolute bottom-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-cyan-500/50 to-transparent" />
+        <div className="absolute bottom-0 left-0 right-0 h-px bg-line" />
         <div className="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
-          {/* Logo with border and hover glow */}
-          <div 
-            className="flex items-center gap-3 group cursor-pointer"
+          {/* Logo */}
+          <button
+            type="button"
+            className="flex items-center rounded-md"
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+            aria-label="Adaptify Labs, nach oben"
           >
-            <div className="relative">
-              <div className="absolute inset-0 bg-gradient-to-r from-cyan-400/50 to-violet-400/50 blur-xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-              <div className="relative z-10 p-2 rounded-lg border border-white/20 bg-white/5 group-hover:border-white/40 group-hover:bg-white/10 transition-all duration-300">
-                <img 
-                  src={logo} 
-                  alt="Adaptify" 
-                  className="h-7 w-auto brightness-0 invert" 
-                />
-              </div>
-            </div>
-            <span className="text-xl font-bold tracking-tight text-white">
-              Adaptify
-            </span>
-          </div>
+            <Logo className="h-7 sm:h-9 w-auto shrink-0" />
+          </button>
           
           {/* Navigation Links */}
-          <div className="flex items-center gap-8">
+          <div className="flex items-center gap-2 sm:gap-3 md:gap-8">
             <nav className="hidden md:flex items-center gap-6">
               <a href="#problem" className="text-sm text-gray-300 hover:text-white transition-colors">
                 {t('nav.problem')}
@@ -243,9 +232,9 @@ export default function LandingPage() {
             {/* Desktop CTA */}
             <button 
               onClick={() => setModalOpen(true)}
-              className="hidden md:block relative group bg-gradient-to-r from-cyan-500 to-violet-500 hover:from-cyan-400 hover:to-violet-400 px-6 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 hover:shadow-lg hover:shadow-violet-500/25"
+              className="hidden md:block btn-primary px-6 py-2.5 text-sm"
             >
-              <span className="relative z-10">{t('nav.bookCall')}</span>
+              {t('nav.bookCall')}
             </button>
             
             {/* Language Toggle - subtle, after CTA (desktop) */}
@@ -261,20 +250,20 @@ export default function LandingPage() {
             {/* Mobile Menu Button */}
             <button 
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="md:hidden w-10 h-10 flex items-center justify-center rounded-lg bg-white/5 border border-white/10"
+              className="md:hidden w-10 h-10 flex items-center justify-center rounded-full bg-surface border border-line"
               aria-label="Menü öffnen"
             >
               <div className="space-y-1.5">
-                <div className={`w-5 h-0.5 bg-white transition-all duration-300 ${mobileMenuOpen ? 'rotate-45 translate-y-2' : ''}`} />
-                <div className={`w-5 h-0.5 bg-white transition-all duration-300 ${mobileMenuOpen ? 'opacity-0' : ''}`} />
-                <div className={`w-5 h-0.5 bg-white transition-all duration-300 ${mobileMenuOpen ? '-rotate-45 -translate-y-2' : ''}`} />
+                <div className={`w-4 h-px bg-fg transition-all duration-300 ${mobileMenuOpen ? 'rotate-45 translate-y-[7px]' : ''}`} />
+                <div className={`w-4 h-px bg-fg transition-all duration-300 ${mobileMenuOpen ? 'opacity-0' : ''}`} />
+                <div className={`w-4 h-px bg-fg transition-all duration-300 ${mobileMenuOpen ? '-rotate-45 -translate-y-[7px]' : ''}`} />
               </div>
             </button>
           </div>
         </div>
         
         {/* Mobile Menu Panel */}
-        <div className={`md:hidden absolute top-full left-0 right-0 bg-[#0a0a0a] border-b border-white/10 shadow-2xl transition-all duration-300 ${
+        <div className={`md:hidden absolute top-full left-0 right-0 bg-surface border-b border-line transition-all duration-300 ${
           mobileMenuOpen ? 'opacity-100 visible' : 'opacity-0 invisible'
         }`}>
           <nav className="flex flex-col p-6 gap-2">
@@ -306,10 +295,10 @@ export default function LandingPage() {
             >
               {t('nav.about')}
             </Link>
-            <div className="mt-4 pt-4 border-t border-white/10">
+            <div className="mt-4 pt-4 border-t border-line">
               <button 
                 onClick={() => { setModalOpen(true); setMobileMenuOpen(false); }}
-                className="w-full bg-gradient-to-r from-cyan-500 to-violet-500 hover:from-cyan-400 hover:to-violet-400 px-6 py-4 rounded-xl text-base font-semibold shadow-lg shadow-violet-500/20"
+                className="w-full btn-primary px-6 py-4 rounded-full text-base font-semibold"
               >
                 {t('nav.bookCall')}
               </button>
@@ -330,13 +319,9 @@ export default function LandingPage() {
           heroFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
-        {/* Background Gradient Orbs - More colorful */}
-        <div className="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-cyan-500/10 rounded-full blur-3xl" />
-        <div className="absolute top-1/3 right-1/4 w-[400px] h-[400px] bg-violet-500/10 rounded-full blur-3xl" />
-        <div className="absolute bottom-1/4 right-1/3 w-[300px] h-[300px] bg-fuchsia-500/10 rounded-full blur-3xl" />
         
         <div className="max-w-5xl text-center relative z-10">
-          <div className="mb-8 inline-flex items-center gap-3 text-sm text-gray-300 border border-white/10 rounded-full px-5 py-2.5 bg-white/5 backdrop-blur-sm">
+          <div className="mb-8 inline-flex items-center gap-3 text-sm text-gray-300 border border-line rounded-full px-5 py-2.5 bg-white/5 backdrop-blur-sm">
             <Sparkles className="w-4 h-4 text-cyan-400" />
             <span>{t('hero.badge')}</span>
           </div>
@@ -344,7 +329,7 @@ export default function LandingPage() {
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-[1.1] mb-6 md:mb-8 tracking-tight">
             {t('hero.title')}{' '}
             <span className="relative inline-block">
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-violet-400 to-fuchsia-400">
+              <span className="text-gradient">
                 {t('hero.titleHighlight')}
               </span>
             </span>
@@ -361,7 +346,7 @@ export default function LandingPage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button 
               onClick={() => setModalOpen(true)}
-              className="group inline-flex items-center justify-center gap-3 bg-gradient-to-r from-cyan-500 to-violet-500 hover:from-cyan-400 hover:to-violet-400 px-8 py-4 rounded-full text-lg font-semibold transition-all duration-300 hover:shadow-xl hover:shadow-violet-500/25 hover:scale-105"
+              className="group inline-flex items-center justify-center gap-3 btn-primary px-8 py-4 text-lg"
             >
               {t('hero.cta')}
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -390,7 +375,7 @@ export default function LandingPage() {
       >
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
-            <span className="text-xs uppercase tracking-[0.3em] text-red-400 mb-4 block">{t('problem.badge')}</span>
+            <span className="kicker mb-4 block">{t('problem.badge')}</span>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
               {t('problem.title')}
             </h2>
@@ -404,29 +389,24 @@ export default function LandingPage() {
               { 
                 icon: Globe, 
                 titleKey: 'problem.cards.website.title', 
-                descKey: 'problem.cards.website.desc',
-                gradient: 'from-red-500/20 to-orange-500/20'
+                descKey: 'problem.cards.website.desc'
               },
               { 
                 icon: FileSpreadsheet, 
                 titleKey: 'problem.cards.manual.title', 
-                descKey: 'problem.cards.manual.desc',
-                gradient: 'from-orange-500/20 to-yellow-500/20'
+                descKey: 'problem.cards.manual.desc'
               },
               { 
                 icon: Workflow, 
                 titleKey: 'problem.cards.automation.title', 
-                descKey: 'problem.cards.automation.desc',
-                gradient: 'from-yellow-500/20 to-red-500/20'
+                descKey: 'problem.cards.automation.desc'
               }
             ].map((item, i) => (
               <div 
                 key={i} 
-                className="group relative bg-gradient-to-b from-white/5 to-transparent border border-red-500/20 rounded-2xl p-8 hover:border-red-500/40 transition-all duration-300 hover:-translate-y-1"
+                className="bg-surface border border-line rounded-3xl p-8 transition-colors duration-300 hover:border-brand/40"
               >
-                <div className={`w-14 h-14 rounded-xl flex items-center justify-center mb-6 bg-gradient-to-br ${item.gradient} border border-red-500/20`}>
-                  <item.icon className="w-7 h-7 text-red-400" />
-                </div>
+                <item.icon className="w-8 h-8 text-brand mb-6" strokeWidth={1.5} />
                 <h3 className="text-xl font-semibold mb-3">{t(item.titleKey)}</h3>
                 <p className="text-gray-400 leading-relaxed">{t(item.descKey)}</p>
               </div>
@@ -441,7 +421,7 @@ export default function LandingPage() {
       <section className="py-20 overflow-hidden">
         <div className="text-center mb-10">
           {/* Badge */}
-          <span className="text-xs uppercase tracking-[0.3em] text-cyan-400 mb-4 block">
+          <span className="kicker mb-4 block">
             {t('tools.badge')}
           </span>
           
@@ -520,13 +500,13 @@ export default function LandingPage() {
       <section 
         id="leistungen"
         ref={servicesFade.ref}
-        className={`py-32 px-6 bg-gradient-to-b from-violet-500/5 to-transparent transition-all duration-1000 delay-200 ${
+        className={`py-32 px-6 transition-all duration-1000 delay-200 ${
           servicesFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-20">
-            <span className="text-xs uppercase tracking-[0.3em] text-cyan-400 mb-4 block">{t('services.badge')}</span>
+            <span className="kicker mb-4 block">{t('services.badge')}</span>
             <h2 className="text-3xl md:text-5xl font-bold mb-6">
               {t('services.title')}
             </h2>
@@ -540,60 +520,39 @@ export default function LandingPage() {
               { 
                 icon: Globe2, 
                 titleKey: 'services.items.web.title', 
-                descKey: 'services.items.web.desc',
-                iconBg: 'bg-cyan-500/10',
-                iconBorder: 'border-cyan-500/20',
-                iconColor: 'text-cyan-400'
+                descKey: 'services.items.web.desc'
               },
               { 
                 icon: Bot, 
                 titleKey: 'services.items.automation.title', 
-                descKey: 'services.items.automation.desc',
-                iconBg: 'bg-violet-500/10',
-                iconBorder: 'border-violet-500/20',
-                iconColor: 'text-violet-400'
+                descKey: 'services.items.automation.desc'
               },
               { 
                 icon: Code2, 
                 titleKey: 'services.items.apps.title', 
-                descKey: 'services.items.apps.desc',
-                iconBg: 'bg-fuchsia-500/10',
-                iconBorder: 'border-fuchsia-500/20',
-                iconColor: 'text-fuchsia-400'
+                descKey: 'services.items.apps.desc'
               },
               { 
                 icon: Palette, 
                 titleKey: 'services.items.design.title', 
-                descKey: 'services.items.design.desc',
-                iconBg: 'bg-pink-500/10',
-                iconBorder: 'border-pink-500/20',
-                iconColor: 'text-pink-400'
+                descKey: 'services.items.design.desc'
               },
               { 
                 icon: Layers, 
                 titleKey: 'services.items.process.title', 
-                descKey: 'services.items.process.desc',
-                iconBg: 'bg-indigo-500/10',
-                iconBorder: 'border-indigo-500/20',
-                iconColor: 'text-indigo-400'
+                descKey: 'services.items.process.desc'
               },
               { 
                 icon: Headphones, 
                 titleKey: 'services.items.support.title', 
-                descKey: 'services.items.support.desc',
-                iconBg: 'bg-emerald-500/10',
-                iconBorder: 'border-emerald-500/20',
-                iconColor: 'text-emerald-400'
+                descKey: 'services.items.support.desc'
               }
             ].map((item, i) => (
               <div 
                 key={i} 
-                className="service-card group relative bg-white/5 border border-white/10 rounded-2xl p-8 hover:border-white/20 hover:bg-white/[0.08] transition-all duration-300 hover:-translate-y-1 flex flex-col"
+                className="service-card bg-surface border border-line rounded-3xl p-8 transition-colors duration-300 hover:border-brand/40 flex flex-col"
               >
-                {/* Clean vertical layout - Icon, Title, Description all centered */}
-                <div className={`w-14 h-14 rounded-2xl flex items-center justify-center ${item.iconBg} border ${item.iconBorder} group-hover:scale-110 transition-transform duration-300 mb-6`}>
-                  <item.icon className={`w-7 h-7 ${item.iconColor}`} />
-                </div>
+                <item.icon className="w-8 h-8 text-brand mb-6" strokeWidth={1.5} />
                 <h3 className="text-xl font-semibold mb-3 leading-tight">{t(item.titleKey)}</h3>
                 <p className="text-gray-400 text-sm leading-relaxed flex-1">{t(item.descKey)}</p>
               </div>
@@ -624,10 +583,8 @@ export default function LandingPage() {
                 ref={stat.ref}
                 className="text-center group"
               >
-                <div className="w-16 h-16 mx-auto mb-4 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center group-hover:border-indigo-500/50 group-hover:bg-indigo-500/10 transition-all duration-300">
-                  <stat.icon className="w-8 h-8 text-indigo-400" />
-                </div>
-                <div className="text-4xl md:text-5xl font-bold mb-2 text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-300">
+                <stat.icon className="w-8 h-8 mx-auto mb-4 text-brand" strokeWidth={1.5} />
+                <div className="text-4xl md:text-5xl font-bold mb-2 text-fg">
                   {stat.prefix}{stat.value}{stat.suffix}
                 </div>
                 <div className="text-gray-500 text-sm uppercase tracking-wider">{t(stat.labelKey)}</div>
@@ -649,7 +606,7 @@ export default function LandingPage() {
       >
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
-            <span className="text-xs uppercase tracking-[0.3em] text-violet-400 mb-4 block">{t('tech.badge')}</span>
+            <span className="kicker mb-4 block">{t('tech.badge')}</span>
             <h2 className="text-3xl md:text-5xl font-bold mb-6">
               {t('tech.title')}
             </h2>
@@ -664,52 +621,37 @@ export default function LandingPage() {
                 icon: Layers, 
                 name: 'Atlassian Suite', 
                 taglineKey: 'tech.items.atlassian.tagline',
-                descKey: 'tech.items.atlassian.desc',
-                gradient: 'from-blue-500 to-blue-600',
-                bgGradient: 'from-blue-500/10 to-blue-600/5'
+                descKey: 'tech.items.atlassian.desc'
               },
               { 
                 icon: Sparkles, 
                 name: 'AI-Accelerated Dev', 
                 taglineKey: 'tech.items.ai.tagline',
-                descKey: 'tech.items.ai.desc',
-                gradient: 'from-cyan-400 to-teal-500',
-                bgGradient: 'from-cyan-500/10 to-teal-500/5'
+                descKey: 'tech.items.ai.desc'
               },
               { 
                 icon: Cpu, 
                 name: 'Automation & AI Hub', 
                 taglineKey: 'tech.items.automation.tagline',
-                descKey: 'tech.items.automation.desc',
-                gradient: 'from-violet-500 to-purple-600',
-                bgGradient: 'from-violet-500/10 to-purple-600/5'
+                descKey: 'tech.items.automation.desc'
               },
               { 
                 icon: Globe2, 
                 name: 'Web & App Builder', 
                 taglineKey: 'tech.items.web.tagline',
-                descKey: 'tech.items.web.desc',
-                gradient: 'from-fuchsia-500 to-pink-600',
-                bgGradient: 'from-fuchsia-500/10 to-pink-600/5'
+                descKey: 'tech.items.web.desc'
               }
             ].map((tech, i) => (
               <div 
                 key={i}
-                className={`group relative overflow-hidden bg-gradient-to-br ${tech.bgGradient} border border-white/10 rounded-3xl p-8 hover:border-white/20 transition-all duration-500 hover:scale-[1.02]`}
+                className="bg-surface border border-line rounded-3xl p-8 transition-colors duration-300 hover:border-brand/40"
               >
-                {/* Glow effect */}
-                <div className={`absolute -top-20 -right-20 w-40 h-40 bg-gradient-to-br ${tech.gradient} rounded-full blur-3xl opacity-20 group-hover:opacity-40 transition-opacity duration-500`} />
-                
-                <div className="relative z-10">
-                  <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${tech.gradient} flex items-center justify-center mb-6 shadow-lg`}>
-                    <tech.icon className="w-7 h-7 text-white" />
-                  </div>
+                <div>
+                  <tech.icon className="w-8 h-8 text-brand mb-6" strokeWidth={1.5} />
                   
-                  <div className="flex items-center gap-3 mb-3">
-                    <h3 className="text-2xl font-bold">{tech.name}</h3>
-                  </div>
+                  <h3 className="text-2xl font-bold mb-3">{tech.name}</h3>
                   
-                  <p className={`text-sm font-medium mb-4 bg-gradient-to-r ${tech.gradient} bg-clip-text text-transparent`}>
+                  <p className="text-sm font-medium mb-4 text-brand">
                     {t(tech.taglineKey)}
                   </p>
                   
@@ -729,7 +671,7 @@ export default function LandingPage() {
       >
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
-            <span className="text-xs uppercase tracking-[0.3em] text-cyan-400 mb-4 block">{t('about.cases.badge')}</span>
+            <span className="kicker mb-4 block">{t('about.cases.badge')}</span>
             <h2 className="text-3xl md:text-5xl font-bold mb-6">{t('about.cases.title')}</h2>
             <p className="text-gray-400 text-lg max-w-2xl mx-auto">{t('about.cases.subtitle')}</p>
           </div>
@@ -750,10 +692,8 @@ export default function LandingPage() {
                   'about.cases.easyLiving.metrics.gallery',
                   'about.cases.easyLiving.metrics.seo'
                 ],
-                borderClass: 'border-cyan-500/30',
-                backgroundClass: 'from-cyan-500/20 to-amber-500/5',
-                logoWrapperClass: 'w-20 h-20 rounded-full bg-[#102126] border-cyan-400/20',
-                logoInnerClass: 'w-16 h-16 rounded-full overflow-hidden ring-1 ring-amber-300/20 bg-amber-400/15 flex items-center justify-center',
+                logoWrapperClass: 'w-20 h-20 rounded-full bg-ink border-line',
+                logoInnerClass: 'w-16 h-16 rounded-full overflow-hidden ring-1 ring-line bg-white/5 flex items-center justify-center',
                 logoImageClass: 'w-[3.75rem] h-[3.75rem] object-contain'
               },
               {
@@ -769,9 +709,7 @@ export default function LandingPage() {
                   'about.cases.biss.metrics.offline',
                   'about.cases.biss.metrics.waters'
                 ],
-                borderClass: 'border-sky-500/30',
-                backgroundClass: 'from-sky-500/20 to-emerald-500/5',
-                logoWrapperClass: 'w-20 h-20 rounded-full bg-[#0f1f24] border-sky-400/20',
+                logoWrapperClass: 'w-20 h-20 rounded-full bg-ink border-line',
                 logoInnerClass: 'w-16 h-16 rounded-full overflow-hidden ring-1 ring-white/10 bg-[#2db7e6]',
                 logoImageClass: 'w-full h-full object-cover scale-[1.18]'
               },
@@ -788,10 +726,8 @@ export default function LandingPage() {
                   'about.cases.spotmap.metrics.darkmode',
                   'about.cases.spotmap.metrics.auth'
                 ],
-                borderClass: 'border-violet-500/30',
-                backgroundClass: 'from-violet-500/20 to-pink-500/5',
-                logoWrapperClass: 'w-20 h-20 rounded-full bg-[#1a1026] border-violet-400/20',
-                logoInnerClass: 'w-16 h-16 rounded-full overflow-hidden ring-1 ring-violet-300/20 bg-violet-400/15 flex items-center justify-center',
+                logoWrapperClass: 'w-20 h-20 rounded-full bg-ink border-line',
+                logoInnerClass: 'w-16 h-16 rounded-full overflow-hidden ring-1 ring-line bg-white/5 flex items-center justify-center',
                 logoImageClass: 'w-10 h-10 object-contain'
               },
               {
@@ -807,10 +743,8 @@ export default function LandingPage() {
                   'about.cases.haushalt.metrics.fuel',
                   'about.cases.haushalt.metrics.photo'
                 ],
-                borderClass: 'border-emerald-500/30',
-                backgroundClass: 'from-emerald-500/20 to-teal-500/5',
-                logoWrapperClass: 'w-20 h-20 rounded-full bg-[#0d1f18] border-emerald-400/20',
-                logoInnerClass: 'w-16 h-16 rounded-full overflow-hidden ring-1 ring-emerald-300/20 bg-emerald-400/15 flex items-center justify-center',
+                logoWrapperClass: 'w-20 h-20 rounded-full bg-ink border-line',
+                logoInnerClass: 'w-16 h-16 rounded-full overflow-hidden ring-1 ring-line bg-white/5 flex items-center justify-center',
                 logoImageClass: 'w-10 h-10 object-contain'
               },
               {
@@ -826,23 +760,21 @@ export default function LandingPage() {
                   'about.cases.congress.metrics.prisma',
                   'about.cases.congress.metrics.charts'
                 ],
-                borderClass: 'border-orange-500/30',
-                backgroundClass: 'from-orange-500/20 to-amber-500/5',
-                logoWrapperClass: 'w-20 h-20 rounded-full bg-[#1a150d] border-orange-400/20',
-                logoInnerClass: 'w-16 h-16 rounded-full overflow-hidden ring-1 ring-orange-300/20 bg-orange-400/15 flex items-center justify-center',
+                logoWrapperClass: 'w-20 h-20 rounded-full bg-ink border-line',
+                logoInnerClass: 'w-16 h-16 rounded-full overflow-hidden ring-1 ring-line bg-white/5 flex items-center justify-center',
                 logoImageClass: 'w-10 h-10 object-contain'
               }
             ].map((project, i) => (
               <div
                 key={i}
-                className={`relative rounded-3xl p-8 border bg-gradient-to-br ${project.backgroundClass} ${project.borderClass}`}
+                className="relative rounded-3xl p-8 border border-line bg-surface"
               >
                 <div className="absolute -top-3 left-6 flex gap-2">
-                  <div className="px-3 py-1 bg-cyan-500 text-xs font-semibold rounded-full">
+                  <div className="px-3 py-1 bg-brand text-brand-on text-xs font-semibold rounded-full">
                     {t(project.badgeKey)}
                   </div>
                   {project.customerBadgeKey && (
-                    <div className="px-3 py-1 bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs font-semibold rounded-full">
+                    <div className="px-3 py-1 bg-surface border border-brand-2/50 text-brand-2 text-xs font-semibold rounded-full">
                       {t(project.customerBadgeKey)}
                     </div>
                   )}
@@ -857,7 +789,7 @@ export default function LandingPage() {
                     href={project.url} 
                     target="_blank" 
                     rel="noopener noreferrer"
-                    className={`shrink-0 ${project.logoWrapperClass} border flex items-center justify-center shadow-inner shadow-black/30 hover:scale-105 transition-transform duration-200`}
+                    className={`shrink-0 ${project.logoWrapperClass} border flex items-center justify-center transition-colors duration-200 hover:border-brand`}
                   >
                     <div className={project.logoInnerClass}>
                       <img src={project.logoSrc} alt={t(project.titleKey)} className={project.logoImageClass} />
@@ -876,13 +808,13 @@ export default function LandingPage() {
               </div>
             ))}
 
-            <div className="relative rounded-3xl p-8 bg-white/5 border border-dashed border-white/20 flex flex-col items-center justify-center text-center xl:col-span-1 md:col-span-2 xl:col-span-1">
-              <Sparkles className="w-10 h-10 text-violet-400 mb-4" />
+            <div className="relative rounded-3xl p-8 border border-dashed border-line flex flex-col items-center justify-center text-center xl:col-span-1 md:col-span-2 xl:col-span-1">
+              <Sparkles className="w-10 h-10 text-brand-2 mb-4" strokeWidth={1.5} />
               <h3 className="text-xl font-bold mb-3">{t('about.cases.yourProject.title')}</h3>
               <p className="text-gray-400 text-sm mb-6 max-w-xs">{t('about.cases.yourProject.desc')}</p>
               <button
                 onClick={() => setModalOpen(true)}
-                className="inline-flex items-center gap-2 bg-gradient-to-r from-cyan-500 to-violet-500 hover:from-cyan-400 hover:to-violet-400 px-6 py-3 rounded-full text-sm font-semibold transition-all duration-300 hover:shadow-lg hover:shadow-violet-500/25"
+                className="inline-flex items-center gap-2 btn-primary px-6 py-3 text-sm"
               >
                 {t('cta.button')}
                 <ArrowRight className="w-4 h-4" />
@@ -901,19 +833,14 @@ export default function LandingPage() {
           ctaFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
-        {/* Background Gradient - More colorful */}
-        <div className="absolute inset-0 bg-gradient-to-t from-violet-500/10 via-cyan-500/5 to-transparent" />
-        <div className="absolute top-0 left-1/4 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl" />
-        <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-violet-500/10 rounded-full blur-3xl" />
-        
         <div className="max-w-4xl mx-auto text-center relative z-10">
-          <span className="inline-flex items-center gap-2 text-sm uppercase tracking-[0.2em] text-cyan-400 mb-6">
-            <Sparkles className="w-4 h-4" />
+          <span className="kicker inline-flex items-center gap-2 mb-6">
+            <Sparkles className="w-4 h-4" strokeWidth={1.5} />
             {t('cta.badge')}
           </span>
           <h2 className="text-4xl md:text-6xl font-bold mb-6">
             {t('cta.title')}{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-violet-400">
+            <span className="text-gradient">
               {t('cta.titleHighlight')}
             </span>
           </h2>
@@ -924,7 +851,7 @@ export default function LandingPage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <button 
               onClick={() => setModalOpen(true)}
-              className="group inline-flex items-center justify-center gap-3 bg-gradient-to-r from-cyan-500 to-violet-500 hover:from-cyan-400 hover:to-violet-400 px-10 py-5 rounded-full text-lg font-semibold transition-all duration-300 hover:shadow-2xl hover:shadow-violet-500/25 hover:scale-105"
+              className="group inline-flex items-center justify-center gap-3 btn-primary px-10 py-5 text-lg"
             >
               {t('cta.button')}
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -942,17 +869,14 @@ export default function LandingPage() {
       {/* ═══════════════════════════════════════════════════════════════
           FOOTER
       ═══════════════════════════════════════════════════════════════ */}
-      <footer className="py-12 sm:py-16 px-6 border-t border-white/10 bg-[#030303]">
+      <footer className="py-12 sm:py-16 px-6 border-t border-line bg-ink">
         <div className="max-w-6xl mx-auto">
           {/* Main Footer Grid - 3 columns */}
           <div className="grid grid-cols-2 md:grid-cols-3 gap-8 md:gap-12 mb-10">
             {/* Brand - spans 2 cols on mobile, 1 on desktop */}
             <div className="col-span-2 md:col-span-1">
-              <div className="flex items-center gap-3 mb-4">
-                <div className="p-2 rounded-lg border border-white/20 bg-white/5">
-                  <img src={logo} alt="Adaptify" className="h-6 sm:h-7 w-auto brightness-0 invert" />
-                </div>
-                <span className="text-lg sm:text-xl font-bold">Adaptify</span>
+              <div className="mb-4">
+                <Logo className="h-8 w-auto" animate={false} />
               </div>
               <p className="text-gray-500 text-sm mb-5 max-w-xs">
                 {t('footer.tagline')}
@@ -963,7 +887,7 @@ export default function LandingPage() {
                   target="_blank" 
                   rel="noopener noreferrer"
                   aria-label="LinkedIn"
-                  className="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-violet-500/20 hover:border-violet-500/50 transition-colors"
+                  className="w-9 h-9 rounded-full bg-white/5 border border-line flex items-center justify-center hover:bg-violet-500/20 hover:border-violet-500/50 transition-colors"
                 >
                   <Linkedin className="w-4 h-4" />
                 </a>
@@ -972,14 +896,14 @@ export default function LandingPage() {
                   target="_blank" 
                   rel="noopener noreferrer"
                   aria-label="Twitter"
-                  className="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-violet-500/20 hover:border-violet-500/50 transition-colors"
+                  className="w-9 h-9 rounded-full bg-white/5 border border-line flex items-center justify-center hover:bg-violet-500/20 hover:border-violet-500/50 transition-colors"
                 >
                   <Twitter className="w-4 h-4" />
                 </a>
                 <a 
                   href={`mailto:${email}`} 
                   aria-label="E-Mail"
-                  className="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-violet-500/20 hover:border-violet-500/50 transition-colors"
+                  className="w-9 h-9 rounded-full bg-white/5 border border-line flex items-center justify-center hover:bg-violet-500/20 hover:border-violet-500/50 transition-colors"
                 >
                   <Mail className="w-4 h-4" />
                 </a>
@@ -1009,7 +933,7 @@ export default function LandingPage() {
           </div>
           
           {/* Copyright Bar - same 3-col grid so Made with starts at same position as UNTERNEHMEN */}
-          <div className="pt-6 border-t border-white/5">
+          <div className="pt-6 border-t border-line">
             <div className="grid grid-cols-2 md:grid-cols-3 gap-8 md:gap-12">
               <p className="text-xs text-gray-600 col-span-1 md:col-span-2">
                 {t('footer.copyright')}
@@ -1030,14 +954,11 @@ export default function LandingPage() {
           className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 animate-fadeIn" 
           onClick={() => setModalOpen(false)}
         >
-          <div className="absolute inset-0 bg-black/90 backdrop-blur-md" />
+          <div className="absolute inset-0 bg-ink/80 backdrop-blur-sm" />
           <div 
-            className="relative bg-gradient-to-b from-[#0a0a0a] to-[#050505] border border-white/10 rounded-2xl sm:rounded-3xl w-full max-w-lg p-5 sm:p-8 shadow-2xl animate-scaleIn max-h-[90vh] overflow-y-auto"
+            className="relative bg-surface border border-line rounded-2xl sm:rounded-3xl w-full max-w-lg p-5 sm:p-8 animate-scaleIn max-h-[90vh] overflow-y-auto"
             onClick={e => e.stopPropagation()}
           >
-            {/* Glow */}
-            <div className="absolute -top-20 left-1/2 -translate-x-1/2 w-40 h-40 bg-gradient-to-r from-cyan-500/20 to-violet-500/20 rounded-full blur-3xl" />
-            
             <button 
               onClick={() => setModalOpen(false)} 
               className="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/5 hover:bg-white/10 flex items-center justify-center transition-colors"
@@ -1046,23 +967,23 @@ export default function LandingPage() {
             </button>
             
             <div className="text-center mb-8 relative z-10">
-              <Sparkles className="w-8 h-8 text-cyan-400 mx-auto mb-4" />
+              <Sparkles className="w-8 h-8 text-brand mx-auto mb-4" />
               <h3 className="text-2xl font-bold mb-2">{t('contact.title')}</h3>
               <p className="text-gray-400">{t('contact.subtitle')}</p>
             </div>
             
             {/* Success Message */}
             {submitStatus === 'success' && (
-              <div className="relative z-10 p-4 rounded-xl bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 text-center mb-4">
+              <div className="relative z-10 p-4 rounded-xl bg-brand/10 border border-brand/30 text-brand text-center mb-4">
                 <CheckCircle2 className="w-6 h-6 mx-auto mb-2" />
                 <p className="font-medium">{t('contact.success.title')}</p>
-                <p className="text-sm text-emerald-400/80">{t('contact.success.message')}</p>
+                <p className="text-sm text-fg-2">{t('contact.success.message')}</p>
               </div>
             )}
             
             {/* Error Message */}
             {submitStatus === 'error' && (
-              <div className="relative z-10 p-4 rounded-xl bg-red-500/20 border border-red-500/30 text-red-400 text-center mb-4">
+              <div className="relative z-10 p-4 rounded-xl bg-danger/10 border border-danger/30 text-danger text-center mb-4">
                 <p className="font-medium">{t('contact.error.title')}</p>
                 <p className="text-sm">{t('contact.error.message')}</p>
               </div>
@@ -1090,7 +1011,7 @@ export default function LandingPage() {
                     required
                     value={form.name}
                     onChange={e => setForm({...form, name: e.target.value})}
-                    className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 transition-all"
+                    className="w-full bg-white/5 border border-line rounded-xl px-4 py-3.5 focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition-all"
                     placeholder={t('contact.form.namePlaceholder')}
                     disabled={isSubmitting}
                   />
@@ -1103,7 +1024,7 @@ export default function LandingPage() {
                     required
                     value={form.email}
                     onChange={e => setForm({...form, email: e.target.value})}
-                    className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 transition-all"
+                    className="w-full bg-white/5 border border-line rounded-xl px-4 py-3.5 focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition-all"
                     placeholder={t('contact.form.emailPlaceholder')}
                     disabled={isSubmitting}
                   />
@@ -1115,7 +1036,7 @@ export default function LandingPage() {
                     name="phone"
                     value={form.phone}
                     onChange={e => setForm({...form, phone: e.target.value})}
-                    className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 transition-all"
+                    className="w-full bg-white/5 border border-line rounded-xl px-4 py-3.5 focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition-all"
                     placeholder={t('contact.form.phonePlaceholder')}
                     disabled={isSubmitting}
                   />
@@ -1128,7 +1049,7 @@ export default function LandingPage() {
                     rows={3}
                     value={form.message}
                     onChange={e => setForm({...form, message: e.target.value})}
-                    className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 transition-all resize-none"
+                    className="w-full bg-white/5 border border-line rounded-xl px-4 py-3.5 focus:outline-none focus:border-brand focus:ring-1 focus:ring-brand transition-all resize-none"
                     placeholder={t('contact.form.messagePlaceholder')}
                     disabled={isSubmitting}
                   />
@@ -1154,7 +1075,7 @@ export default function LandingPage() {
                 <button 
                   type="submit" 
                   disabled={isSubmitting}
-                  className="w-full bg-gradient-to-r from-cyan-500 to-violet-500 hover:from-cyan-400 hover:to-violet-400 py-4 rounded-xl font-semibold transition-all duration-300 hover:shadow-lg hover:shadow-violet-500/25 disabled:opacity-50 disabled:cursor-not-allowed"
+                  className="w-full btn-primary py-4 disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                   {isSubmitting ? (
                     <span className="flex items-center justify-center gap-2">
