@@ -3,116 +3,120 @@
     "problem": "Problem",
     "reality": "Realität",
     "services": "Leistungen",
-    "technology": "Technologie",
-    "about": "Über uns",
-    "bookCall": "Gespräch buchen",
+    "technology": "Arbeitsweise",
+    "about": "Über mich",
+    "bookCall": "Erstgespräch",
     "backToHome": "Zurück zur Startseite",
     "back": "Zurück"
   },
   "hero": {
-    "badge": "Digitalagentur für den Mittelstand",
-    "title": "Wir bauen, was euer Business",
-    "titleHighlight": "digital nach vorne bringt",
-    "subtitle": "Webseiten, Apps, Automatisierung und KI-Workflows – schneller, günstiger und besser als klassische Agenturen.",
-    "subtitle2": "alles aus einer Hand",
-    "cta": "In 30 Min. zeigen, was möglich ist",
+    "badge": "Für kleine Betriebe und Selbstständige",
+    "title": "Ich mache deinen Betrieb",
+    "titleHighlight": "digital fit.",
+    "subtitle": "Website, Online-Termine, weniger Papierkram. Ich berate ehrlich, setze fair um, und du weißt vorher, was es kostet.",
+    "subtitle2": "Alles aus einer Hand.",
+    "cta": "Kostenloses Erstgespräch",
     "learnMore": "Mehr erfahren"
   },
   "stats": {
-    "faster": "weniger manuelle Arbeit",
-    "projects": "Live-Projekte",
-    "setup": "Wochen bis zum Launch",
-    "custom": "persönlicher Ansprechpartner"
+    "faster": "Ansprechpartner für alles",
+    "projects": "Projekte gebaut",
+    "setup": "Wochen bis zum Start",
+    "custom": "für das Erstgespräch"
   },
   "problem": {
-    "badge": "Das Problem",
-    "title": "Kommt euch das bekannt vor?",
-    "subtitle": "Die meisten KMUs verlieren täglich Zeit und Geld – weil niemand Technik, Design und Prozesse zusammenbringt.",
+    "badge": "Kennst du das?",
+    "title": "Kommt dir das bekannt vor?",
+    "subtitle": "Viele kleine Betriebe verlieren jede Woche Stunden. Nicht, weil sie schlecht arbeiten, sondern weil Website, Programme und Abläufe nicht zusammenpassen.",
     "cards": {
       "website": {
-        "title": "Eure Website kostet euch Kunden",
-        "desc": "Während die Konkurrenz mit modernen Seiten überzeugt, verliert ihr Interessenten – bevor sie euch überhaupt kennenlernen."
+        "title": "Deine Website schreckt eher ab",
+        "desc": "Veraltet, auf dem Handy kaum lesbar, kein schneller Weg zum Kontakt. Interessenten springen ab, bevor sie dich kennenlernen."
       },
       "manual": {
-        "title": "Euer Team verschwendet Stunden pro Woche",
-        "desc": "Excel-Listen, Copy-Paste, E-Mail-Chaos. Jede Routine-Aufgabe frisst Zeit, die ins Kerngeschäft gehört."
+        "title": "Du tippst alles doppelt ab",
+        "desc": "Excel-Listen, Zettel, Copy-Paste zwischen Programmen. Jede Stunde davon fehlt dir bei deinen Kunden."
       },
       "automation": {
-        "title": "Die Konkurrenz automatisiert – ihr nicht",
-        "desc": "Andere Unternehmen nutzen KI und Automatisierung. Wer manuell arbeitet, verliert den Anschluss."
+        "title": "Du bist ständig erreichbar",
+        "desc": "Termine per Telefon, Rückfragen per WhatsApp, Rechnungen am Wochenende. Vieles davon kann ein Programm für dich erledigen."
       }
     }
   },
   "tools": {
-    "badge": "Unsere Lösung",
-    "title": "Technologie, die für euch arbeitet",
-    "subtitle": "Wir nutzen den gleichen Stack wie führende Tech-Unternehmen – konfiguriert für euer Business."
+    "badge": "Werkzeuge",
+    "title": "Bewährte Werkzeuge, für dich eingerichtet",
+    "subtitle": "Ich arbeite mit Programmen, die sich in der Praxis bewährt haben. Ich richte sie ein, du musst dich um keins davon selbst kümmern."
   },
   "services": {
-    "badge": "Unsere Leistungen",
-    "title": "Ein Partner für euer gesamtes Digital-Projekt",
-    "subtitle": "Kein Flickwerk aus fünf Freelancern – sondern ein durchdachtes System, das zusammen funktioniert.",
+    "badge": "Leistungen",
+    "title": "Was ich für dich mache",
+    "subtitle": "Kein Flickwerk aus fünf Anbietern. Ein Ansprechpartner, und alles passt zusammen.",
     "items": {
       "web": {
-        "title": "Websites, die verkaufen",
-        "desc": "Performant, mobil-optimiert und konversionsoptimiert. Euer digitales Schaufenster – modern und professionell."
+        "title": "Websites, die Anfragen bringen",
+        "desc": "Schnell, gut lesbar auf dem Handy und bei Google zu finden. Damit Kunden dich finden und sich direkt melden."
       },
       "automation": {
-        "title": "Prozesse, die sich selbst erledigen",
-        "desc": "Wiederkehrende Aufgaben automatisiert. Mehr Zeit für euer Kerngeschäft, weniger Routinearbeit."
+        "title": "Abläufe, die von allein laufen",
+        "desc": "Termine, Rechnungen, Erinnerungen: Was sich jede Woche wiederholt, erledigt ein Programm. Mit KI, wo sie wirklich hilft."
       },
       "apps": {
-        "title": "Software, die genau passt",
-        "desc": "Interne Tools, Kundenportale und Individuallösungen – gebaut für eure Anforderungen, nicht von der Stange."
+        "title": "Software, die zu dir passt",
+        "desc": "Kundenportal, internes Werkzeug oder eigene App. Gebaut für deinen Ablauf, nicht von der Stange."
       },
       "design": {
-        "title": "Markenauftritt mit Wiedererkennungswert",
-        "desc": "Logo, Corporate Identity und Design-System – damit euer Unternehmen professionell und einheitlich auftritt."
+        "title": "Ein Auftritt, den man wiedererkennt",
+        "desc": "Logo, Farben, Schrift. Damit dein Betrieb überall gleich und professionell aussieht."
       },
       "process": {
-        "title": "Strukturierte Zusammenarbeit",
-        "desc": "Klare Abläufe, transparente Kommunikation und digitale Werkzeuge – für euer Team und für die Zusammenarbeit mit uns."
+        "title": "Ordnung statt Excel-Chaos",
+        "desc": "Ich schaue mir an, wie du heute arbeitest, und finde die passenden Werkzeuge. Einfach, günstig und so, dass du sie wirklich nutzt."
       },
       "support": {
-        "title": "Langfristiger Partner, kein Dienstleister",
-        "desc": "Nach dem Go-Live bleiben wir dran. Updates, Optimierung und ein fester Ansprechpartner – immer."
+        "title": "Auch nach dem Start da",
+        "desc": "Pflege, Updates und Hosting. Ich bleibe dein Ansprechpartner, auch wenn alles längst läuft."
       }
     }
   },
   "tech": {
-    "badge": "Technologie",
-    "title": "Unser Tech-Stack – euer Vorsprung",
-    "subtitle": "Moderne Werkzeuge, perfekt kombiniert und KI-beschleunigt. So liefern wir schneller und besser.",
+    "badge": "Arbeitsweise",
+    "title": "So arbeite ich",
+    "subtitle": "Moderne Werkzeuge und KI nehmen mir Routinearbeit ab. So bin ich schneller fertig, und du zahlst nicht für Fleißarbeit.",
     "items": {
       "atlassian": {
-        "tagline": "Projektmanagement & Transparenz",
-        "desc": "Strukturierte Prozesse, Echtzeit-Einblicke und nahtlose Zusammenarbeit – ihr wisst immer, wo euer Projekt steht."
+        "tagline": "Du siehst jederzeit, wo dein Projekt steht",
+        "desc": "Jeder Kunde bekommt einen eigenen Projektbereich. Dort stehen Plan, Aufgaben und aktueller Stand. Du musst nicht nachfragen.",
+        "name": "Dein Projektbereich"
       },
       "ai": {
-        "tagline": "KI-beschleunigte Entwicklung",
-        "desc": "Modernste KI-Tools beschleunigen unseren Entwicklungsprozess. Was bei klassischen Agenturen Monate dauert, liefern wir in Wochen."
+        "tagline": "Schneller fertig, ohne Abstriche",
+        "desc": "KI hilft mir beim Bauen und Prüfen. Ich kontrolliere jedes Ergebnis selbst, bevor es zu dir geht.",
+        "name": "Mit KI gebaut"
       },
       "automation": {
-        "tagline": "Intelligente Automatisierung",
-        "desc": "Maßgeschneiderte Workflows und KI-Agenten, die eure Geschäftsprozesse rund um die Uhr optimieren."
+        "tagline": "Abläufe, die rund um die Uhr laufen",
+        "desc": "Ich verbinde deine Programme so, dass niemand mehr Daten abtippen muss. Wo KI hilft, setze ich sie ein. Wo nicht, lasse ich es.",
+        "name": "Automatisierung & KI"
       },
       "web": {
-        "tagline": "Performante Web-Technologie",
-        "desc": "Schnelle, sichere und skalierbare Websites und Apps – gebaut mit den Technologien führender Tech-Unternehmen."
+        "tagline": "Schnell, sicher, auf jedem Gerät",
+        "desc": "Ich baue mit denselben modernen Werkzeugen wie große Tech-Firmen, aber in der Größe, die zu deinem Betrieb passt.",
+        "name": "Websites & Apps"
       }
     }
   },
   "cta": {
     "badge": "Nächster Schritt",
-    "title": "Euer nächster Schritt?",
+    "title": "Dein nächster Schritt?",
     "titleHighlight": "Ein Gespräch.",
-    "subtitle": "In 30 Minuten analysieren wir gemeinsam, wo euer größtes Digital-Potenzial liegt – und wie wir es heben.",
-    "button": "Kostenlos beraten lassen",
-    "note": "✓ Unverbindlich · ✓ Keine Kosten · ✓ Innerhalb von 24h Termin"
+    "subtitle": "30 Minuten, kostenlos. Du erzählst, wo es hakt. Ich sage dir ehrlich, was hilft und was nicht.",
+    "button": "Erstgespräch anfragen",
+    "note": "✓ Kostenlos · ✓ Unverbindlich · ✓ Antwort innerhalb von 24 Stunden"
   },
   "contact": {
-    "title": "Kostenloses Strategiegespräch",
-    "subtitle": "30 Minuten, die euer Business verändern können.",
+    "title": "Kostenloses Erstgespräch",
+    "subtitle": "30 Minuten. Ehrlich, konkret, ohne Verkaufsdruck.",
     "form": {
       "name": "Name",
       "namePlaceholder": "Max Mustermann",
@@ -120,48 +124,48 @@
       "emailPlaceholder": "max@firma.de",
       "phone": "Telefon (optional)",
       "phonePlaceholder": "+49 123 456789",
-      "message": "Was ist eure größte Herausforderung?",
-      "messagePlaceholder": "z.B. Wir brauchen eine moderne Webseite + Automatisierung...",
-      "submit": "Gespräch anfragen",
-      "sending": "Wird gesendet...",
-      "note": "Wir melden uns innerhalb von 24 Stunden.",
+      "message": "Wo hakt es gerade?",
+      "messagePlaceholder": "z. B. Ich brauche eine neue Website, und Kunden sollen online Termine buchen können.",
+      "submit": "Erstgespräch anfragen",
+      "sending": "Wird gesendet …",
+      "note": "Ich melde mich innerhalb von 24 Stunden.",
       "consentText": "Ich bin einverstanden, dass Adaptify meine Angaben nutzt, um mich bezüglich meiner Anfrage zu kontaktieren.",
       "consentPrivacy": "Mehr Infos in der Datenschutzerklärung."
     },
     "success": {
       "title": "Danke für deine Nachricht!",
-      "message": "Wir melden uns innerhalb von 24 Stunden."
+      "message": "Ich melde mich innerhalb von 24 Stunden."
     },
     "error": {
-      "title": "Fehler beim Senden",
-      "message": "Bitte versuche es erneut."
+      "title": "Das hat nicht geklappt",
+      "message": "Bitte versuch es noch einmal."
     }
   },
   "footer": {
-    "tagline": "Digitale Lösungen für den Mittelstand. Schnell. Persönlich. Nachhaltig.",
+    "tagline": "Digital fit für kleine Betriebe und Selbstständige. Aus Winsen (Luhe).",
     "services": "Leistungen",
     "servicesItems": {
-      "web": "Webseiten & Shops",
+      "web": "Websites",
       "apps": "Apps & Software",
-      "automation": "Automatisierung",
-      "design": "Design & Branding"
+      "automation": "Automatisierung & KI",
+      "design": "Logo & Design"
     },
-    "company": "Unternehmen",
+    "company": "Adaptify",
     "legal": {
       "title": "Rechtliches",
       "imprint": "Impressum",
       "privacy": "Datenschutz",
       "terms": "AGB"
     },
-    "copyright": "© 2025 Adaptify. Alle Rechte vorbehalten.",
-    "madeWith": "Engineered with AI in Germany"
+    "copyright": "© {{year}} Adaptify Labs. Alle Rechte vorbehalten.",
+    "madeWith": "Mit KI gebaut, von Hand geprüft."
   },
   "about": {
-    "badge": "Unsere Geschichte",
+    "badge": "Über mich",
     "hero": {
-      "title": "Digitalisierung für den Mittelstand –",
-      "titleHighlight": "pragmatisch, persönlich, wirksam",
-      "subtitle": "Wir sind selbst im Mittelstand aufgewachsen und wissen, wie es ist, wenn das Tagesgeschäft keine Zeit für Digitalprojekte lässt. Deshalb übernehmen wir das – ohne Buzzword-Bingo, ohne überteuerte Angebote."
+      "title": "Ich bin Julius.",
+      "titleHighlight": "Ich mache kleine Betriebe digital fit.",
+      "subtitle": "Ich habe bei meinem Vater gesehen, wie es ist, wenn das Tagesgeschäft keine Zeit für Digitales lässt. Deshalb übernehme ich das für dich. Ohne Fachchinesisch, ohne überteuerte Angebote."
     },
     "reality": {
       "badge": "Die Realität",
@@ -195,7 +199,7 @@
       }
     },
     "story": {
-      "badge": "Unsere Geschichte",
+      "badge": "Wie alles anfing",
       "title": "Wie alles mit einem selbstgebauten Katamaran begann",
       "easyLiving": {
         "title": "Easy Living – ein Lebenswerk",
@@ -207,7 +211,7 @@
         "businessGood": "Sein Geschäft? Läuft.",
         "businessDesc": "Die Stammkunden schwärmen. Die Bewertungen sind erstklassig. Wer einmal mit ihm gesegelt ist, kommt wieder.",
         "butWebsite": "Aber die Website? Die war von 2012.",
-        "noSeo": "Kein Responsive Design. Keine Online-Buchung. Kein SEO. Während neue Kunden bei Google nach 'Katamaran Charter Ostsee' suchten, fanden sie die Konkurrenz – nicht meinen Vater."
+        "noSeo": "Nicht fürs Handy gemacht. Keine Online-Buchung. Bei Google kaum zu finden. Wer nach 'Katamaran Charter Ostsee' suchte, fand die Konkurrenz, nicht meinen Vater."
       },
       "card": {
         "yearsWork": "10 Jahre Handarbeit",
@@ -219,72 +223,72 @@
       "problem": {
         "title": "Das Problem",
         "text1": "'Ich bin Segler, kein IT-Mensch', hat mein Vater immer gesagt. Und er hatte völlig recht.",
-        "text1Bold": "Warum sollte jemand, der einen Katamaran von Hand bauen kann, auch noch wissen, wie man React-Apps programmiert?",
-        "text2": "Er hatte schlicht keine Zeit und keine Lust, sich monatelang mit Code, SEO, DSGVO und Zahlungssystemen zu beschäftigen. Er wollte segeln und seine Gäste glücklich machen."
+        "text1Bold": "Warum sollte jemand, der einen Katamaran von Hand bauen kann, auch noch Websites programmieren können?",
+        "text2": "Er hatte schlicht keine Zeit und keine Lust, sich monatelang mit Code, Google, Datenschutz und Zahlungssystemen zu beschäftigen. Er wollte segeln und seine Gäste glücklich machen."
       },
       "solution": {
         "title": "Die Lösung",
-        "text1Bold": "Also haben wir es 2025 für ihn gemacht.",
-        "text1": "Eine komplett neue Plattform: Moderne React-Website, Echtzeit-Buchungskalender, automatisierte E-Mails, 100% mobil-optimiert, SEO-stark.",
+        "text1Bold": "Also habe ich es 2025 für ihn gemacht.",
+        "text1": "Eine komplett neue Website: Buchungskalender in Echtzeit, automatische E-Mails, gut lesbar auf dem Handy und bei Google gut zu finden.",
         "text2": "Alles, was er brauchte – ohne selbst eine Zeile Code anfassen zu müssen."
       },
       "realization": {
-        "title": "Und dann haben wir's kapiert:",
+        "title": "Und dann habe ich's kapiert:",
         "text1": "Wenn mein Vater –",
         "text1Bold": "ein erfolgreicher Unternehmer, der einen Katamaran mit eigenen Händen gebaut hat",
         "text1End": "– bei der Digitalisierung Hilfe braucht...",
         "question": "...wie viele andere Unternehmer da draußen stehen vor dem gleichen Problem?",
-        "answer": "Tausende? Zehntausende? Der gesamte deutsche Mittelstand?"
+        "answer": "Vermutlich eine ganze Menge. Auch bei dir um die Ecke."
       }
     },
     "mission": {
-      "badge": "Unsere Mission",
+      "badge": "Wofür ich stehe",
       "title": "Deshalb gibt es Adaptify",
-      "subtitle": "Maßgeschneiderte digitale Lösungen für KMUs – bezahlbar und menschlich. Keine 08/15-Templates, sondern genau das, was euer Unternehmen braucht.",
+      "subtitle": "Digitale Lösungen für kleine Betriebe, bezahlbar und persönlich. Keine Vorlage von der Stange, sondern genau das, was dein Betrieb braucht.",
       "values": {
         "custom": {
-          "title": "Maßgeschneidert",
-          "desc": "Jedes Unternehmen ist anders. Wir bauen keine Websites von der Stange, sondern Lösungen, die zu eurem Geschäft passen."
+          "title": "Passend für dich",
+          "desc": "Jeder Betrieb ist anders. Ich baue nichts von der Stange, sondern das, was zu deinem Alltag passt."
         },
         "honest": {
-          "title": "Ehrlich & Fair",
-          "desc": "Wir verkaufen euch nichts, was ihr nicht braucht. Und wir sagen euch vorher, was es kostet – ohne böse Überraschungen."
+          "title": "Ehrlich und fair",
+          "desc": "Ich verkaufe dir nichts, was du nicht brauchst. Und du weißt vorher, was es kostet. Ohne böse Überraschungen."
         },
         "fast": {
-          "title": "Schnell & Persönlich",
-          "desc": "Keine Agentur-Bürokratie. Ihr redet direkt mit uns. Und wir liefern in Wochen, nicht Monaten."
+          "title": "Schnell und persönlich",
+          "desc": "Keine Agentur-Bürokratie. Du redest direkt mit mir. Und ich liefere in Wochen, nicht in Monaten."
         },
         "partner": {
-          "title": "An eurer Seite",
-          "desc": "Nach dem Go-Live lassen wir euch nicht allein. Wir betreuen eure Lösungen nachhaltig weiter."
+          "title": "An deiner Seite",
+          "desc": "Nach dem Start lasse ich dich nicht allein. Ich kümmere mich weiter um deine Website und deine Programme."
         }
       }
     },
     "team": {
-      "badge": "Das Team",
-      "title": "Die Menschen hinter Adaptify",
-      "subtitle": "Keine anonyme Agentur – echte Menschen mit echten Geschichten.",
+      "badge": "Wer dahinter steckt",
+      "title": "Der Mensch hinter Adaptify",
+      "subtitle": "Keine anonyme Agentur. Ein Ansprechpartner, der deinen Betrieb kennt.",
       "julius": {
-        "role": "Gründer & Entwicklung",
-        "quote": "Mein Vater hat einen Katamaran mit eigenen Händen gebaut – aber bei seiner Website war er aufgeschmissen. Das darf nicht sein. Genau dafür gibt es Adaptify.",
+        "role": "Gründer, Beratung & Entwicklung",
+        "quote": "Mein Vater hat einen Katamaran mit eigenen Händen gebaut. Aber bei seiner Website war er aufgeschmissen. Das darf nicht sein. Genau dafür gibt es Adaptify.",
         "skills": {
-          "react": "React",
-          "node": "Node.js",
+          "react": "Websites & Apps",
+          "node": "KI",
           "automation": "Automatisierung",
-          "atlassian": "Atlassian"
+          "atlassian": "Projektplanung"
         }
       },
       "hiring": {
-        "badge": "Wir wachsen",
-        "title": "Verstärkung gesucht",
-        "text": "Du hast Bock auf Mittelstand statt Konzern? Auf echte Projekte statt Powerpoint? Dann meld dich - wir suchen Leute mit Macher-Mentalität.",
-        "button": "Jetzt bewerben"
+        "badge": "Mitmachen",
+        "title": "Lust auf echte Projekte?",
+        "text": "Du baust gern Dinge, die kleinen Betrieben wirklich helfen? Schreib mir. Ich freue mich über Leute mit Macher-Mentalität.",
+        "button": "Schreib mir"
       }
     },
     "cases": {
-      "badge": "Unser Portfolio",
-      "title": "Was wir bisher gebaut haben",
-      "subtitle": "Fünf Projekte aus unserem Portfolio – Kundenarbeit und Eigenentwicklungen, an denen ihr unsere Arbeitsweise live seht.",
+      "badge": "Projekte",
+      "title": "Was ich bisher gebaut habe",
+      "subtitle": "Fünf Projekte, Kundenarbeit und eigene Entwicklungen. Hier siehst du, wie ich arbeite.",
       "showcase": "Showcase",
       "customerProject": "Kundenprojekt",
       "easyLiving": {
@@ -292,19 +296,19 @@
         "brandShort": "Easy Living",
         "title": "Easy Living Katamaran",
         "industry": "Charter & Tourismus",
-        "result": "Relaunch für Sichtbarkeit & Vertrauen",
-        "desc": "Eine moderne Website für einen handgebauten Katamaran mit klarer Angebotsstruktur, starker Bildsprache und professioneller Präsenz für Charter und Tourismus.",
+        "result": "Neue Website für mehr Sichtbarkeit und Vertrauen",
+        "desc": "Moderne Website für einen handgebauten Katamaran. Klare Angebote, starke Bilder und ein professioneller Auftritt für Charter und Tourismus.",
         "metrics": {
           "tours": "Angebote & Törns strukturiert",
           "gallery": "Galerie & Storytelling",
-          "seo": "SEO-optimiert"
+          "seo": "Bei Google gut zu finden"
         }
       },
       "biss": {
         "title": "BISS App & Landing Page",
         "industry": "Outdoor & Consumer App",
         "result": "Positionierung für Produkt-Launch",
-        "desc": "App-Konzept und Landing Page für eine Angel-App aus Norddeutschland – mit klarer Zielgruppenansprache, robuster UI und starker Produktbotschaft.",
+        "desc": "App-Konzept und Landingpage für eine Angel-App aus Norddeutschland. Klare Zielgruppe, robuste Oberfläche, starke Produktbotschaft.",
         "metrics": {
           "fangindex": "KI-Fangindex erklärt",
           "offline": "Offline-Modus prominent",
@@ -315,49 +319,49 @@
         "title": "SpotMap",
         "industry": "PWA & Social Mapping",
         "result": "Private Spots mit Freunden teilen",
-        "desc": "Progressive Web App für das Teilen geheimer Spots mit Freunden – mit interaktiver Karte, Kategorien und Magic Link Auth.",
+        "desc": "Web-App fürs Handy, mit der Freunde ihre geheimen Lieblingsorte teilen. Mit interaktiver Karte, Kategorien und Anmeldung per E-Mail-Link.",
         "metrics": {
           "categories": "11 Kategorien mit Emoji-Markern",
-          "darkmode": "Dark Mode Design",
-          "auth": "Magic Link Authentifizierung"
+          "darkmode": "Dunkles Design",
+          "auth": "Anmeldung ohne Passwort"
         }
       },
       "haushalt": {
         "title": "Haushaltsapp",
         "industry": "Personal Finance",
         "result": "Finanzen übersichtlich managen",
-        "desc": "Persönliche Finanz-App als PWA mit Neon PostgreSQL – Monatsübersichten, Donut-Charts und Multi-Device Synchronisation.",
+        "desc": "Persönliche Finanz-App fürs Handy. Monatsübersichten, Diagramme und auf allen Geräten synchron.",
         "metrics": {
-          "charts": "Donut-Charts für Ein-/Ausgaben",
-          "fuel": "Tankpreis-Tracker mit OCR",
-          "photo": "Photo Upload für Quittungen"
+          "charts": "Diagramme für Ein- und Ausgaben",
+          "fuel": "Tankpreise per Foto erfassen",
+          "photo": "Quittungen per Foto"
         }
       },
       "congress": {
         "title": "Market Movers & Congress Tracker",
         "industry": "Data & Analytics",
         "result": "Congress-Tracking & Marktanalyse",
-        "desc": "Next.js App mit Prisma und Supabase für das Tracking von Congressional Votes und Marktanalyse mit Charts.",
+        "desc": "Web-App, die Abstimmungen im US-Kongress verfolgt und mit Marktdaten in Diagrammen verbindet.",
         "metrics": {
-          "nextjs": "Next.js 16 mit App Router",
-          "prisma": "Prisma ORM mit PostgreSQL",
-          "charts": "Recharts für Datenvisualisierung"
+          "nextjs": "Moderne Web-App",
+          "prisma": "Eigene Datenbank",
+          "charts": "Interaktive Diagramme"
         }
       },
       "yourProject": {
-        "title": "Euer Projekt könnte hier stehen",
-        "desc": "Wir dokumentieren jedes Projekt als Erfolgsgeschichte. Lasst uns gemeinsam eure schreiben."
+        "title": "Dein Projekt könnte hier stehen",
+        "desc": "Lass uns in 30 Minuten schauen, was bei dir möglich ist."
       }
     },
     "quote": {
-      "text": "Digitalisierung muss kein Hexenwerk sein. Und sie muss nicht 50.000 Euro kosten. Wir wollen, dass jeder Handwerksbetrieb, jedes Familienunternehmen die gleichen Chancen hat wie die großen Player - nur eben passend zum eigenen Budget.",
-      "author": "– Julius Schulze, Gründer Adaptify"
+      "text": "Digitalisierung muss kein Hexenwerk sein. Und sie muss kein Vermögen kosten. Ich will, dass jeder Handwerksbetrieb und jedes Familienunternehmen die gleichen Chancen hat wie die Großen. Passend zum eigenen Budget.",
+      "author": "Julius Schulze, Gründer von Adaptify Labs"
     },
     "cta": {
-      "title": "Klingt nach dem, was ihr braucht?",
-      "subtitle": "30 Minuten, unverbindlich, kostenlos. Wir schauen gemeinsam, wo euer größtes Digital-Potenzial liegt. Kein Verkaufsgespräch, versprochen.",
-      "button": "Kostenlos beraten lassen",
-      "note": "✓ Unverbindlich · ✓ Keine versteckten Kosten · ✓ Antwort innerhalb 24h"
+      "title": "Klingt nach dem, was du brauchst?",
+      "subtitle": "30 Minuten, kostenlos und unverbindlich. Wir schauen gemeinsam, wo es bei dir hakt. Kein Verkaufsgespräch, versprochen.",
+      "button": "Erstgespräch anfragen",
+      "note": "✓ Kostenlos · ✓ Keine versteckten Kosten · ✓ Antwort innerhalb von 24 Stunden"
     },
     "footer": {
       "home": "Startseite"
