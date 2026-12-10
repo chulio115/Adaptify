@@ -11,12 +11,18 @@
   },
   "hero": {
     "badge": "For small businesses and freelancers",
-    "title": "I get your business",
-    "titleHighlight": "digitally fit.",
-    "subtitle": "Website, online booking, less paperwork. Honest advice, fair work, and you know the price up front.",
-    "subtitle2": "All from one source.",
-    "cta": "Free intro call",
-    "learnMore": "See how"
+    "title": "Less paperwork.",
+    "titleHighlight": "More time for your customers.",
+    "subtitle": "I bring your business up to date digitally: a website that brings enquiries, appointments customers book online, and routines without typing everything twice. One contact for everything, and you know the price up front.",
+    "cta": "Book a free intro call",
+    "learnMore": "See how",
+    "secondary": "See projects",
+    "micro": "30 minutes by phone or video, no obligation. You leave with a clear next step.",
+    "trust": [
+      "One fixed contact",
+      "Clear quote up front, no hourly billing",
+      "Still here after launch"
+    ]
   },
   "stats": {
     "faster": "contact for everything",
@@ -50,32 +56,62 @@
   },
   "services": {
     "badge": "Services",
-    "title": "What I do for you",
-    "subtitle": "No patchwork of five providers. One contact, and everything fits together.",
+    "title": "What changes for you",
+    "subtitle": "One contact instead of five providers. I plan, build and keep looking after things. You don't have to learn any of it yourself.",
     "items": {
       "web": {
-        "title": "Websites that bring enquiries",
-        "desc": "Fast, easy to read on a phone and easy to find on Google. So customers find you and get in touch."
+        "title": "A website customers actually contact you through",
+        "desc": "People who look you up on Google land on a page that looks good on a phone, loads fast and gets them to your contact details in two clicks. We write the copy together so it sounds like you.",
+        "points": [
+          "Easy to read on a phone",
+          "Findable on Google",
+          "Contact form or online booking"
+        ]
       },
       "automation": {
-        "title": "Routines that run by themselves",
-        "desc": "Bookings, invoices, reminders: whatever repeats every week, software takes care of. With AI where it really helps."
-      },
-      "apps": {
-        "title": "Software that fits you",
-        "desc": "Client portal, internal tool or your own app. Built for how you work, not off the shelf."
-      },
-      "design": {
-        "title": "A look people recognise",
-        "desc": "Logo, colours, typeface. So your business looks consistent and professional everywhere."
+        "title": "Routine work handled by software",
+        "desc": "Customers book online and get an automatic reminder beforehand. Quotes and invoices come from a template instead of being typed by hand. I use AI where it really saves time.",
+        "points": [
+          "Online booking",
+          "Automatic reminders",
+          "Templates for quotes and invoices"
+        ]
       },
       "process": {
         "title": "Order instead of spreadsheet chaos",
-        "desc": "I look at how you work today and find the right tools. Simple, affordable and something you'll actually use."
+        "desc": "I look at how you work today: where do you type things twice, where do you hunt for notes? Then I recommend tools that fit your business and budget, set them up and show you how they work.",
+        "points": [
+          "Review of how you work",
+          "Recommendation with honest costs",
+          "Setup and training"
+        ]
       },
       "support": {
-        "title": "Still here after launch",
-        "desc": "Maintenance, updates and hosting. I stay your contact, long after everything is up and running."
+        "title": "One contact, even after launch",
+        "desc": "Updates, security and small changes are covered by a monthly care plan. If something breaks, you don't call a hotline, you message me directly.",
+        "points": [
+          "Technical and security updates",
+          "Small text and image changes",
+          "Your domain and accounts stay yours"
+        ]
+      },
+      "design": {
+        "title": "A look as professional as your work",
+        "desc": "Logo, colours and typeface that belong together. Your website, business cards and social media look consistent, and customers recognise you.",
+        "points": [
+          "Logo in every format",
+          "Colours and typeface defined",
+          "Files for print and social media"
+        ]
+      },
+      "apps": {
+        "title": "Custom software when nothing off the shelf fits",
+        "desc": "Sometimes there is no suitable program. Then I build a client portal, an internal tool or an app for how you work. First I check honestly whether a cheaper ready-made option would do.",
+        "points": [
+          "Client portal or booking system",
+          "Internal tools",
+          "Standard first, custom second"
+        ]
       }
     }
   },
@@ -108,11 +144,11 @@
   },
   "cta": {
     "badge": "Next Step",
-    "title": "Your next step?",
-    "titleHighlight": "A conversation.",
-    "subtitle": "30 minutes, free. You tell me where things get stuck. I'll tell you honestly what helps and what doesn't.",
-    "button": "Request an intro call",
-    "note": "✓ Free · ✓ No obligation · ✓ Reply within 24 hours"
+    "title": "Let's find out",
+    "titleHighlight": "where you can save time.",
+    "subtitle": "In 30 minutes by phone or video, you tell me where things get stuck. I'll tell you honestly what's worth it and what isn't. You leave with a clear next step, even if we don't end up working together.",
+    "button": "Book a free intro call",
+    "note": "✓ Free · ✓ No obligation · ✓ Reply within one business day"
   },
   "contact": {
     "title": "Free intro call",
@@ -126,15 +162,15 @@
       "phonePlaceholder": "+1 234 567890",
       "message": "Where are things stuck right now?",
       "messagePlaceholder": "e.g. I need a new website, and customers should be able to book online.",
-      "submit": "Request an intro call",
+      "submit": "Book an intro call",
       "sending": "Sending …",
-      "note": "I'll get back to you within 24 hours.",
+      "note": "I'll get back to you within one business day.",
       "consentText": "I agree that Adaptify may use my data to contact me regarding my request.",
       "consentPrivacy": "More information in our privacy policy."
     },
     "success": {
       "title": "Thanks for reaching out!",
-      "message": "I'll get back to you within 24 hours."
+      "message": "I'll get back to you within one business day."
     },
     "error": {
       "title": "That didn't work",
@@ -360,8 +396,8 @@
     "cta": {
       "title": "Sounds like what you need?",
       "subtitle": "30 minutes, free and without obligation. Together we'll look at where things get stuck. No sales pitch, promise.",
-      "button": "Request an intro call",
-      "note": "✓ Free · ✓ No hidden costs · ✓ Reply within 24 hours"
+      "button": "Book a free intro call",
+      "note": "✓ Free · ✓ No hidden costs · ✓ Reply within one business day"
     },
     "footer": {
       "home": "Home"
@@ -369,5 +405,32 @@
   },
   "language": {
     "easter": "Yeah, we speak tech too."
+  },
+  "process": {
+    "badge": "Process",
+    "title": "How we work together",
+    "subtitle": "What happens after the first click, step by step.",
+    "steps": [
+      {
+        "title": "Intro call",
+        "desc": "30 minutes, free, by phone or video. You tell me where things get stuck."
+      },
+      {
+        "title": "Joint session",
+        "desc": "If it's a fit, we schedule a video session and go through your workflows in detail."
+      },
+      {
+        "title": "Quote with a clear scope",
+        "desc": "You get a package tailored to what you really need. No hourly billing."
+      },
+      {
+        "title": "Build",
+        "desc": "Your project space shows where things stand at any time. Nothing goes live until you approve it."
+      },
+      {
+        "title": "Care",
+        "desc": "After launch I keep looking after things: updates, small changes, questions."
+      }
+    ]
   }
 }

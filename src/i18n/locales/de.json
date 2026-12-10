@@ -11,12 +11,18 @@
   },
   "hero": {
     "badge": "Für kleine Betriebe und Selbstständige",
-    "title": "Ich mache deinen Betrieb",
-    "titleHighlight": "digital fit.",
-    "subtitle": "Website, Online-Termine, weniger Papierkram. Ich berate ehrlich, setze fair um, und du weißt vorher, was es kostet.",
-    "subtitle2": "Alles aus einer Hand.",
-    "cta": "Kostenloses Erstgespräch",
-    "learnMore": "Mehr erfahren"
+    "title": "Weniger Papierkram.",
+    "titleHighlight": "Mehr Zeit für Ihre Kunden.",
+    "subtitle": "Ich bringe Ihren Betrieb digital auf Stand: eine Website, über die Kunden anfragen, Termine, die sie online buchen, und Abläufe ohne doppeltes Abtippen. Ein Ansprechpartner für alles, und Sie wissen vorher, was es kostet.",
+    "cta": "Kostenloses Erstgespräch vereinbaren",
+    "learnMore": "Mehr erfahren",
+    "secondary": "Projekte ansehen",
+    "micro": "30 Minuten am Telefon oder per Video, unverbindlich. Sie gehen mit einem klaren nächsten Schritt raus.",
+    "trust": [
+      "Fester Ansprechpartner",
+      "Klares Angebot vorab, keine Stundenabrechnung",
+      "Auch nach dem Start da"
+    ]
   },
   "stats": {
     "faster": "Ansprechpartner für alles",
@@ -25,94 +31,124 @@
     "custom": "für das Erstgespräch"
   },
   "problem": {
-    "badge": "Kennst du das?",
-    "title": "Kommt dir das bekannt vor?",
+    "badge": "Das Problem",
+    "title": "Kommt Ihnen das bekannt vor?",
     "subtitle": "Viele kleine Betriebe verlieren jede Woche Stunden. Nicht, weil sie schlecht arbeiten, sondern weil Website, Programme und Abläufe nicht zusammenpassen.",
     "cards": {
       "website": {
-        "title": "Deine Website schreckt eher ab",
-        "desc": "Veraltet, auf dem Handy kaum lesbar, kein schneller Weg zum Kontakt. Interessenten springen ab, bevor sie dich kennenlernen."
+        "title": "Ihre Website schreckt eher ab",
+        "desc": "Veraltet, auf dem Handy kaum lesbar, kein schneller Weg zum Kontakt. Interessenten springen ab, bevor es zum ersten Gespräch kommt."
       },
       "manual": {
-        "title": "Du tippst alles doppelt ab",
-        "desc": "Excel-Listen, Zettel, Copy-Paste zwischen Programmen. Jede Stunde davon fehlt dir bei deinen Kunden."
+        "title": "Sie tippen alles doppelt ab",
+        "desc": "Excel-Listen, Zettel, Copy-Paste zwischen Programmen. Jede Stunde davon fehlt Ihnen bei Ihren Kunden."
       },
       "automation": {
-        "title": "Du bist ständig erreichbar",
-        "desc": "Termine per Telefon, Rückfragen per WhatsApp, Rechnungen am Wochenende. Vieles davon kann ein Programm für dich erledigen."
+        "title": "Sie sind ständig erreichbar",
+        "desc": "Termine per Telefon, Rückfragen per WhatsApp, Rechnungen am Wochenende. Vieles davon kann ein Programm für Sie erledigen."
       }
     }
   },
   "tools": {
     "badge": "Werkzeuge",
-    "title": "Bewährte Werkzeuge, für dich eingerichtet",
-    "subtitle": "Ich arbeite mit Programmen, die sich in der Praxis bewährt haben. Ich richte sie ein, du musst dich um keins davon selbst kümmern."
+    "title": "Bewährte Werkzeuge, für Sie eingerichtet",
+    "subtitle": "Ich arbeite mit Programmen, die sich in der Praxis bewährt haben. Ich richte sie ein, Sie müssen sich um keins davon selbst kümmern."
   },
   "services": {
     "badge": "Leistungen",
-    "title": "Was ich für dich mache",
-    "subtitle": "Kein Flickwerk aus fünf Anbietern. Ein Ansprechpartner, und alles passt zusammen.",
+    "title": "Was sich für Sie ändert",
+    "subtitle": "Ein Ansprechpartner statt fünf Anbieter. Ich plane, baue und kümmere mich danach weiter. Sie müssen sich in nichts selbst einarbeiten.",
     "items": {
       "web": {
-        "title": "Websites, die Anfragen bringen",
-        "desc": "Schnell, gut lesbar auf dem Handy und bei Google zu finden. Damit Kunden dich finden und sich direkt melden."
+        "title": "Eine Website, über die Kunden anfragen",
+        "desc": "Wer Sie bei Google sucht, landet auf einer Seite, die auf dem Handy gut aussieht, schnell lädt und mit zwei Klicks zum Kontakt führt. Die Texte schreiben wir zusammen, damit sie nach Ihnen klingen.",
+        "points": [
+          "Gut lesbar auf dem Handy",
+          "Bei Google auffindbar",
+          "Kontaktformular oder Terminbuchung"
+        ]
       },
       "automation": {
-        "title": "Abläufe, die von allein laufen",
-        "desc": "Termine, Rechnungen, Erinnerungen: Was sich jede Woche wiederholt, erledigt ein Programm. Mit KI, wo sie wirklich hilft."
-      },
-      "apps": {
-        "title": "Software, die zu dir passt",
-        "desc": "Kundenportal, internes Werkzeug oder eigene App. Gebaut für deinen Ablauf, nicht von der Stange."
-      },
-      "design": {
-        "title": "Ein Auftritt, den man wiedererkennt",
-        "desc": "Logo, Farben, Schrift. Damit dein Betrieb überall gleich und professionell aussieht."
+        "title": "Routinearbeit, die ein Programm übernimmt",
+        "desc": "Kunden buchen ihren Termin online und bekommen vorher automatisch eine Erinnerung. Angebote und Rechnungen entstehen aus einer Vorlage, statt dass Sie sie abtippen. KI setze ich dort ein, wo sie wirklich Zeit spart.",
+        "points": [
+          "Online-Terminbuchung",
+          "Automatische Erinnerungen",
+          "Vorlagen für Angebote und Rechnungen"
+        ]
       },
       "process": {
         "title": "Ordnung statt Excel-Chaos",
-        "desc": "Ich schaue mir an, wie du heute arbeitest, und finde die passenden Werkzeuge. Einfach, günstig und so, dass du sie wirklich nutzt."
+        "desc": "Ich schaue mir an, wie Sie heute arbeiten: Wo tippen Sie doppelt, wo suchen Sie Zettel? Dann empfehle ich Werkzeuge, die zu Ihrem Betrieb und Budget passen, richte sie ein und zeige Ihnen, wie sie funktionieren.",
+        "points": [
+          "Bestandsaufnahme im Gespräch",
+          "Empfehlung mit ehrlichen Kosten",
+          "Einrichtung und Einweisung"
+        ]
       },
       "support": {
-        "title": "Auch nach dem Start da",
-        "desc": "Pflege, Updates und Hosting. Ich bleibe dein Ansprechpartner, auch wenn alles längst läuft."
+        "title": "Ein Ansprechpartner, auch nach dem Start",
+        "desc": "Updates, Sicherheit und kleine Änderungen übernehme ich im monatlichen Pflegepaket. Wenn etwas nicht läuft, landen Sie nicht in einer Hotline, sondern schreiben direkt mir.",
+        "points": [
+          "Technik- und Sicherheitsupdates",
+          "Kleine Text- und Bildänderungen",
+          "Domain und Zugänge gehören Ihnen"
+        ]
+      },
+      "design": {
+        "title": "Ein Auftritt, der so professionell wirkt, wie Sie arbeiten",
+        "desc": "Logo, Farben und Schrift, die zusammenpassen. Website, Visitenkarte und Social Media sehen dann überall gleich aus, und Kunden erkennen Sie wieder.",
+        "points": [
+          "Logo in allen Formaten",
+          "Farben und Schrift festgelegt",
+          "Dateien für Druck und Social Media"
+        ]
+      },
+      "apps": {
+        "title": "Eigene Software, wenn nichts Fertiges passt",
+        "desc": "Manchmal gibt es kein passendes Programm. Dann baue ich ein Kundenportal, ein internes Werkzeug oder eine App für Ihren Ablauf. Vorher prüfe ich ehrlich, ob eine günstigere fertige Lösung reicht.",
+        "points": [
+          "Kundenportal oder Buchungssystem",
+          "Interne Werkzeuge",
+          "Erst Standard prüfen, dann bauen"
+        ]
       }
     }
   },
   "tech": {
     "badge": "Arbeitsweise",
     "title": "So arbeite ich",
-    "subtitle": "Moderne Werkzeuge und KI nehmen mir Routinearbeit ab. So bin ich schneller fertig, und du zahlst nicht für Fleißarbeit.",
+    "subtitle": "Moderne Werkzeuge und KI nehmen mir Routinearbeit ab. So bin ich schneller fertig, und Sie zahlen nicht für Fleißarbeit.",
     "items": {
       "atlassian": {
-        "tagline": "Du siehst jederzeit, wo dein Projekt steht",
-        "desc": "Jeder Kunde bekommt einen eigenen Projektbereich. Dort stehen Plan, Aufgaben und aktueller Stand. Du musst nicht nachfragen.",
-        "name": "Dein Projektbereich"
+        "tagline": "Sie sehen jederzeit, wo Ihr Projekt steht",
+        "desc": "Jeder Kunde bekommt einen eigenen Projektbereich. Dort stehen Plan, Aufgaben und aktueller Stand. Sie müssen nicht nachfragen.",
+        "name": "Ihr Projektbereich"
       },
       "ai": {
         "tagline": "Schneller fertig, ohne Abstriche",
-        "desc": "KI hilft mir beim Bauen und Prüfen. Ich kontrolliere jedes Ergebnis selbst, bevor es zu dir geht.",
+        "desc": "KI hilft mir beim Bauen und Prüfen. Ich kontrolliere jedes Ergebnis selbst, bevor es zu Ihnen geht.",
         "name": "Mit KI gebaut"
       },
       "automation": {
         "tagline": "Abläufe, die rund um die Uhr laufen",
-        "desc": "Ich verbinde deine Programme so, dass niemand mehr Daten abtippen muss. Wo KI hilft, setze ich sie ein. Wo nicht, lasse ich es.",
+        "desc": "Ich verbinde Ihre Programme so, dass niemand mehr Daten abtippen muss. Wo KI hilft, setze ich sie ein. Wo nicht, lasse ich es.",
         "name": "Automatisierung & KI"
       },
       "web": {
         "tagline": "Schnell, sicher, auf jedem Gerät",
-        "desc": "Ich baue mit denselben modernen Werkzeugen wie große Tech-Firmen, aber in der Größe, die zu deinem Betrieb passt.",
+        "desc": "Ich baue mit denselben modernen Werkzeugen wie große Tech-Firmen, aber in der Größe, die zu Ihrem Betrieb passt.",
         "name": "Websites & Apps"
       }
     }
   },
   "cta": {
     "badge": "Nächster Schritt",
-    "title": "Dein nächster Schritt?",
-    "titleHighlight": "Ein Gespräch.",
-    "subtitle": "30 Minuten, kostenlos. Du erzählst, wo es hakt. Ich sage dir ehrlich, was hilft und was nicht.",
-    "button": "Erstgespräch anfragen",
-    "note": "✓ Kostenlos · ✓ Unverbindlich · ✓ Antwort innerhalb von 24 Stunden"
+    "title": "Schauen wir gemeinsam,",
+    "titleHighlight": "wo Sie Zeit sparen können.",
+    "subtitle": "In 30 Minuten erzählen Sie mir am Telefon oder per Video, wo es im Alltag hakt. Ich sage Ihnen ehrlich, was sich lohnt und was nicht. Sie gehen mit einem klaren nächsten Schritt raus, auch wenn wir am Ende nicht zusammenarbeiten.",
+    "button": "Kostenloses Erstgespräch vereinbaren",
+    "note": "✓ Kostenlos · ✓ Unverbindlich · ✓ Antwort innerhalb eines Werktags"
   },
   "contact": {
     "title": "Kostenloses Erstgespräch",
@@ -126,19 +162,19 @@
       "phonePlaceholder": "+49 123 456789",
       "message": "Wo hakt es gerade?",
       "messagePlaceholder": "z. B. Ich brauche eine neue Website, und Kunden sollen online Termine buchen können.",
-      "submit": "Erstgespräch anfragen",
+      "submit": "Erstgespräch vereinbaren",
       "sending": "Wird gesendet …",
-      "note": "Ich melde mich innerhalb von 24 Stunden.",
+      "note": "Ich melde mich innerhalb eines Werktags.",
       "consentText": "Ich bin einverstanden, dass Adaptify meine Angaben nutzt, um mich bezüglich meiner Anfrage zu kontaktieren.",
       "consentPrivacy": "Mehr Infos in der Datenschutzerklärung."
     },
     "success": {
-      "title": "Danke für deine Nachricht!",
-      "message": "Ich melde mich innerhalb von 24 Stunden."
+      "title": "Danke für Ihre Nachricht!",
+      "message": "Ich melde mich innerhalb eines Werktags."
     },
     "error": {
       "title": "Das hat nicht geklappt",
-      "message": "Bitte versuch es noch einmal."
+      "message": "Bitte versuchen Sie es noch einmal."
     }
   },
   "footer": {
@@ -165,7 +201,7 @@
     "hero": {
       "title": "Ich bin Julius.",
       "titleHighlight": "Ich mache kleine Betriebe digital fit.",
-      "subtitle": "Ich habe bei meinem Vater gesehen, wie es ist, wenn das Tagesgeschäft keine Zeit für Digitales lässt. Deshalb übernehme ich das für dich. Ohne Fachchinesisch, ohne überteuerte Angebote."
+      "subtitle": "Ich habe bei meinem Vater gesehen, wie es ist, wenn das Tagesgeschäft keine Zeit für Digitales lässt. Deshalb übernehme ich das für Sie. Ohne Fachchinesisch, ohne überteuerte Angebote."
     },
     "reality": {
       "badge": "Die Realität",
@@ -238,36 +274,36 @@
         "text1Bold": "ein erfolgreicher Unternehmer, der einen Katamaran mit eigenen Händen gebaut hat",
         "text1End": "– bei der Digitalisierung Hilfe braucht...",
         "question": "...wie viele andere Unternehmer da draußen stehen vor dem gleichen Problem?",
-        "answer": "Vermutlich eine ganze Menge. Auch bei dir um die Ecke."
+        "answer": "Vermutlich eine ganze Menge. Auch bei Ihnen um die Ecke."
       }
     },
     "mission": {
       "badge": "Wofür ich stehe",
       "title": "Deshalb gibt es Adaptify",
-      "subtitle": "Digitale Lösungen für kleine Betriebe, bezahlbar und persönlich. Keine Vorlage von der Stange, sondern genau das, was dein Betrieb braucht.",
+      "subtitle": "Digitale Lösungen für kleine Betriebe, bezahlbar und persönlich. Keine Vorlage von der Stange, sondern genau das, was Ihr Betrieb braucht.",
       "values": {
         "custom": {
-          "title": "Passend für dich",
-          "desc": "Jeder Betrieb ist anders. Ich baue nichts von der Stange, sondern das, was zu deinem Alltag passt."
+          "title": "Passend für Sie",
+          "desc": "Jeder Betrieb ist anders. Ich baue nichts von der Stange, sondern das, was zu Ihrem Alltag passt."
         },
         "honest": {
           "title": "Ehrlich und fair",
-          "desc": "Ich verkaufe dir nichts, was du nicht brauchst. Und du weißt vorher, was es kostet. Ohne böse Überraschungen."
+          "desc": "Ich verkaufe Ihnen nichts, was Sie nicht brauchen. Und Sie wissen vorher, was es kostet. Ohne böse Überraschungen."
         },
         "fast": {
           "title": "Schnell und persönlich",
-          "desc": "Keine Agentur-Bürokratie. Du redest direkt mit mir. Und ich liefere in Wochen, nicht in Monaten."
+          "desc": "Keine Agentur-Bürokratie. Sie sprechen direkt mit mir. Und ich liefere in Wochen, nicht in Monaten."
         },
         "partner": {
-          "title": "An deiner Seite",
-          "desc": "Nach dem Start lasse ich dich nicht allein. Ich kümmere mich weiter um deine Website und deine Programme."
+          "title": "An Ihrer Seite",
+          "desc": "Nach dem Start lasse ich Sie nicht allein. Ich kümmere mich weiter um Ihre Website und Ihre Programme."
         }
       }
     },
     "team": {
       "badge": "Wer dahinter steckt",
       "title": "Der Mensch hinter Adaptify",
-      "subtitle": "Keine anonyme Agentur. Ein Ansprechpartner, der deinen Betrieb kennt.",
+      "subtitle": "Keine anonyme Agentur. Ein Ansprechpartner, der Ihren Betrieb kennt.",
       "julius": {
         "role": "Gründer, Beratung & Entwicklung",
         "quote": "Mein Vater hat einen Katamaran mit eigenen Händen gebaut. Aber bei seiner Website war er aufgeschmissen. Das darf nicht sein. Genau dafür gibt es Adaptify.",
@@ -288,7 +324,7 @@
     "cases": {
       "badge": "Projekte",
       "title": "Was ich bisher gebaut habe",
-      "subtitle": "Fünf Projekte, Kundenarbeit und eigene Entwicklungen. Hier siehst du, wie ich arbeite.",
+      "subtitle": "Fünf Projekte, Kundenarbeit und eigene Entwicklungen. Hier sehen Sie, wie ich arbeite.",
       "showcase": "Showcase",
       "customerProject": "Kundenprojekt",
       "easyLiving": {
@@ -349,8 +385,8 @@
         }
       },
       "yourProject": {
-        "title": "Dein Projekt könnte hier stehen",
-        "desc": "Lass uns in 30 Minuten schauen, was bei dir möglich ist."
+        "title": "Ihr Projekt könnte hier stehen",
+        "desc": "Schauen wir in 30 Minuten, was bei Ihnen möglich ist."
       }
     },
     "quote": {
@@ -358,10 +394,10 @@
       "author": "Julius Schulze, Gründer von Adaptify Labs"
     },
     "cta": {
-      "title": "Klingt nach dem, was du brauchst?",
-      "subtitle": "30 Minuten, kostenlos und unverbindlich. Wir schauen gemeinsam, wo es bei dir hakt. Kein Verkaufsgespräch, versprochen.",
-      "button": "Erstgespräch anfragen",
-      "note": "✓ Kostenlos · ✓ Keine versteckten Kosten · ✓ Antwort innerhalb von 24 Stunden"
+      "title": "Klingt nach dem, was Sie brauchen?",
+      "subtitle": "30 Minuten, kostenlos und unverbindlich. Wir schauen gemeinsam, wo es bei Ihnen hakt. Kein Verkaufsgespräch, versprochen.",
+      "button": "Kostenloses Erstgespräch vereinbaren",
+      "note": "✓ Kostenlos · ✓ Keine versteckten Kosten · ✓ Antwort innerhalb eines Werktags"
     },
     "footer": {
       "home": "Startseite"
@@ -369,5 +405,32 @@
   },
   "language": {
     "easter": "Yeah, we speak tech too."
+  },
+  "process": {
+    "badge": "Ablauf",
+    "title": "So läuft die Zusammenarbeit",
+    "subtitle": "Was nach dem ersten Klick passiert, Schritt für Schritt.",
+    "steps": [
+      {
+        "title": "Erstgespräch",
+        "desc": "30 Minuten, kostenlos, am Telefon oder per Video. Sie erzählen, wo es hakt."
+      },
+      {
+        "title": "Gemeinsame Session",
+        "desc": "Wenn es passt, vereinbaren wir einen festen Termin per Video und gehen Ihre Abläufe im Detail durch."
+      },
+      {
+        "title": "Angebot mit klarem Umfang",
+        "desc": "Sie bekommen ein Paket, abgestimmt auf das, was Sie wirklich brauchen. Keine Abrechnung nach Stunden."
+      },
+      {
+        "title": "Umsetzung",
+        "desc": "In Ihrem Projektbereich sehen Sie jederzeit, wo wir stehen. Nichts geht live, bevor Sie es freigeben."
+      },
+      {
+        "title": "Pflege",
+        "desc": "Nach dem Start kümmere ich mich weiter: Updates, kleine Änderungen, Fragen."
+      }
+    ]
   }
 }
