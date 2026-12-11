@@ -15,7 +15,12 @@ import {
   Calendar,
   Compass,
   Ship,
-  Hammer
+  Hammer,
+  Workflow,
+  MessagesSquare,
+  Linkedin,
+  ExternalLink,
+  Route
 } from 'lucide-react';
 import Logo from '../components/Logo';
 import Divider from '../components/Divider';
@@ -52,6 +57,7 @@ function useFadeIn() {
 export default function UeberUns() {
   const { t } = useTranslation();
   const heroFade = useFadeIn();
+  const expertiseFade = useFadeIn();
   const storyFade = useFadeIn();
   const missionFade = useFadeIn();
   const teamFade = useFadeIn();
@@ -143,6 +149,66 @@ export default function UeberUns() {
           </p>
         </div>
       </section>
+
+      <Divider />
+
+      {/* ERFAHRUNG */}
+      <section 
+        ref={expertiseFade.ref}
+        className={`py-10 md:py-16 px-6 transition-all duration-1000 delay-200 ${
+          expertiseFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
+        }`}
+      >
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-12 md:mb-16">
+            <span className="kicker mb-4 block">{t('about.expertise.badge')}</span>
+            <h2 className="text-2xl md:text-4xl font-bold mb-6">{t('about.expertise.title')}</h2>
+            <p className="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
+              {t('about.expertise.subtitle')}
+            </p>
+          </div>
+
+          <div className="grid lg:grid-cols-5 gap-6 lg:gap-8">
+            <div className="lg:col-span-3 grid sm:grid-cols-2 gap-6">
+              {[
+                { icon: Compass, key: 'process' },
+                { icon: Workflow, key: 'automation' },
+                { icon: MessagesSquare, key: 'explain' },
+                { icon: Hammer, key: 'practice' }
+              ].map((card) => (
+                <div key={card.key} className="bg-surface border border-line rounded-3xl p-7 transition-colors duration-300 hover:border-brand/40 flex flex-col">
+                  <card.icon className="w-7 h-7 text-brand mb-5" strokeWidth={1.75} />
+                  <h3 className="text-lg font-semibold mb-3 leading-tight">{t(`about.expertise.cards.${card.key}.title`)}</h3>
+                  <p className="text-gray-400 text-sm leading-relaxed flex-1">{t(`about.expertise.cards.${card.key}.desc`)}</p>
+                </div>
+              ))}
+            </div>
+
+            <div className="lg:col-span-2 bg-surface border border-line rounded-3xl p-7 md:p-8 flex flex-col">
+              <Route className="w-7 h-7 text-brand-2 mb-5" strokeWidth={1.75} />
+              <h3 className="text-lg font-semibold mb-4">{t('about.expertise.journey.title')}</h3>
+              <p className="text-gray-300 leading-relaxed flex-1">
+                {t('about.expertise.journey.text')}
+              </p>
+              <p className="mt-6 pt-6 border-t border-line text-sm text-gray-400 leading-relaxed">
+                {t('about.expertise.ai')}
+              </p>
+              <a
+                href="https://www.linkedin.com/in/julius-schulze-946789262/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-6 inline-flex items-center gap-2 text-sm text-cyan-400 hover:text-cyan-300 transition-colors"
+              >
+                <Linkedin className="w-4 h-4" />
+                {t('about.expertise.journey.linkedin')}
+                <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <Divider />
 
       {/* STORY - Easy Living */}
       <section 
@@ -328,6 +394,15 @@ export default function UeberUns() {
                   <span key={j} className="text-xs px-3 py-1 rounded-full bg-white/5 border border-line text-gray-400">{skill}</span>
                 ))}
               </div>
+              <a
+                href="https://www.linkedin.com/in/julius-schulze-946789262/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-6 inline-flex items-center gap-2 text-sm text-cyan-400 hover:text-cyan-300 transition-colors"
+              >
+                <Linkedin className="w-4 h-4" />
+                {t('about.team.julius.linkedin')}
+              </a>
             </div>
             
             <div className="bg-surface border border-line rounded-3xl p-8">

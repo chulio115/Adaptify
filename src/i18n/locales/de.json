@@ -201,7 +201,36 @@
     "hero": {
       "title": "Ich bin Julius.",
       "titleHighlight": "Ich mache kleine Betriebe digital fit.",
-      "subtitle": "Ich habe bei meinem Vater gesehen, wie es ist, wenn das Tagesgeschäft keine Zeit für Digitales lässt. Deshalb übernehme ich das für Sie. Ohne Fachchinesisch, ohne überteuerte Angebote."
+      "subtitle": "Im Hauptberuf mache ich Digitalisierung, in einem Hamburger Software-Unternehmen. Bei meinem Vater habe ich gesehen, wie sehr kleine Betriebe genau das brauchen und wie wenig Zeit ihnen dafür bleibt. Deshalb übernehme ich das für Sie. Ohne Fachchinesisch und mit klarem Preis vorher."
+    },
+    "expertise": {
+      "badge": "Was ich mitbringe",
+      "title": "Digitalisierung ist mein Beruf.",
+      "subtitle": "Im Hauptjob sorge ich bei einem Software-Unternehmen für die Wohnungswirtschaft dafür, dass Teams gut zusammenarbeiten und Abläufe digital rund laufen. Dieses Wissen bringe ich zu Ihnen, in der Größe, die zu Ihrem Betrieb passt.",
+      "cards": {
+        "process": {
+          "title": "Erst verstehen, dann bauen",
+          "desc": "Als Scrum Master und heute Agile Master begleite ich Teams, die Software entwickeln. Ich weiß, wie aus einer vagen Idee klare Schritte werden, mit Ergebnissen, die Sie früh sehen."
+        },
+        "automation": {
+          "title": "Automatisierung ist mein Alltag",
+          "desc": "Als Atlassian-Admin betreue ich Jira und Confluence im ganzen Unternehmen und automatisiere Workflows und Prozesse. Das mache ich auch für Sie, mit Werkzeugen, die zu einem kleinen Betrieb passen."
+        },
+        "explain": {
+          "title": "Technik verständlich erklären",
+          "desc": "Aus dem technischen Kundensupport und der Arbeit mit Communities weiß ich, wie man Technik so erklärt, dass sie jeder versteht. Ohne Fachchinesisch, auch beim dritten Nachfragen."
+        },
+        "practice": {
+          "title": "Ich kenne echte Arbeit",
+          "desc": "Ob im Vertrieb, in der Profiküche, beim Anpacken oder im Kundenservice: Ich habe dort gearbeitet, wo Zeitdruck Alltag ist und nur Ergebnisse zählen. Was ich baue, muss im echten Betrieb funktionieren, nicht nur auf dem Bildschirm."
+        }
+      },
+      "ai": "Ich baue mit modernen KI-Werkzeugen. Das macht mich schnell und hält Ihre Kosten klein. Was gebaut wird und ob es im Alltag taugt, entscheidet meine Erfahrung.",
+      "journey": {
+        "title": "Mein Weg",
+        "text": "Mein Wissen habe ich nicht aus dem Hörsaal, sondern aus der Praxis: aus dem Vertrieb, aus der Profiküche, aus harter körperlicher Arbeit, aus dem technischen Support und aus einem Verein, den ich selbst gegründet habe. Nach meiner Umschulung bin ich in kurzer Zeit zum Agile Master aufgestiegen und gestalte heute die Zusammenarbeit eines ganzen Software-Unternehmens mit. Deshalb schaue ich mir Ihren Betrieb als Ganzes an, von Vertrieb über Abläufe bis zu den Werkzeugen, und mache ihn fit für die nächsten Jahre.",
+        "linkedin": "Mein Profil auf LinkedIn"
+      }
     },
     "reality": {
       "badge": "Die Realität",
@@ -264,8 +293,8 @@
       },
       "solution": {
         "title": "Die Lösung",
-        "text1Bold": "Also habe ich es 2025 für ihn gemacht.",
-        "text1": "Eine komplett neue Website: Buchungskalender in Echtzeit, automatische E-Mails, gut lesbar auf dem Handy und bei Google gut zu finden.",
+        "text1Bold": "Also habe ich 2025 angefangen, sie für ihn neu zu bauen.",
+        "text1": "Eine komplett neue Website: Törns mit Online-Anfrage, automatische E-Mails, ein Admin, in dem er Termine selbst pflegt, und gut lesbar auf dem Handy.",
         "text2": "Alles, was er brauchte – ohne selbst eine Zeile Code anfassen zu müssen."
       },
       "realization": {
@@ -305,14 +334,15 @@
       "title": "Der Mensch hinter Adaptify",
       "subtitle": "Keine anonyme Agentur. Ein Ansprechpartner, der Ihren Betrieb kennt.",
       "julius": {
-        "role": "Gründer, Beratung & Entwicklung",
-        "quote": "Mein Vater hat einen Katamaran mit eigenen Händen gebaut. Aber bei seiner Website war er aufgeschmissen. Das darf nicht sein. Genau dafür gibt es Adaptify.",
+        "role": "Gründer · Beratung, Entwicklung & Automatisierung",
+        "quote": "Im Job digitalisiere ich Abläufe für ein ganzes Unternehmen. Bei meinem Vater habe ich gesehen, dass kleine Betriebe genau das auch brauchen, nur passend zu ihrer Größe. Dafür gibt es Adaptify.",
         "skills": {
           "react": "Websites & Apps",
-          "node": "KI",
-          "automation": "Automatisierung",
-          "atlassian": "Projektplanung"
-        }
+          "node": "KI im Alltag",
+          "automation": "Prozesse & Automatisierung",
+          "atlassian": "Agiles Projektmanagement"
+        },
+        "linkedin": "LinkedIn-Profil"
       },
       "hiring": {
         "badge": "Mitmachen",
@@ -332,12 +362,12 @@
         "brandShort": "Easy Living",
         "title": "Easy Living Katamaran",
         "industry": "Charter & Tourismus",
-        "result": "Neue Website für mehr Sichtbarkeit und Vertrauen",
-        "desc": "Moderne Website für einen handgebauten Katamaran. Klare Angebote, starke Bilder und ein professioneller Auftritt für Charter und Tourismus.",
+        "result": "Neue Website mit Anfragen und Terminen",
+        "desc": "Neuer Auftritt für einen selbst gebauten Katamaran in Travemünde. Gäste fragen Törns online an, der Skipper bestätigt und pflegt seine Termine selbst. Dazu ein neues Logo und eigene Markenfarben. Der Start ist in Vorbereitung.",
         "metrics": {
-          "tours": "Angebote & Törns strukturiert",
-          "gallery": "Galerie & Storytelling",
-          "seo": "Bei Google gut zu finden"
+          "tours": "Anfrage in drei Schritten",
+          "gallery": "Termine selbst pflegen",
+          "seo": "Neues Logo & Markenfarben"
         }
       },
       "biss": {
