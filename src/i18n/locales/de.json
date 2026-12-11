@@ -52,7 +52,13 @@
   "tools": {
     "badge": "Werkzeuge",
     "title": "Bewährte Werkzeuge, für Sie eingerichtet",
-    "subtitle": "Ich arbeite mit Programmen, die sich in der Praxis bewährt haben. Ich richte sie ein, Sie müssen sich um keins davon selbst kümmern."
+    "subtitle": "Ich arbeite mit Programmen, die sich in der Praxis bewährt haben. Ich richte sie ein, Sie müssen sich um keins davon selbst kümmern.",
+    "groups": {
+      "collab": "Zusammenarbeit & Planung",
+      "build": "Websites & Apps",
+      "data": "Daten, Code & Hosting",
+      "flow": "Zahlungen & Automatisierung"
+    }
   },
   "services": {
     "badge": "Leistungen",

@@ -23,6 +23,7 @@ import {
 } from 'lucide-react';
 import Logo from './Logo';
 import Divider from './Divider';
+import { toolGroups } from '../data/toolIcons';
 import ThemeToggle from './ThemeToggle';
 import LanguageToggle from './LanguageToggle';
 import { useTranslation } from 'react-i18next';
@@ -50,26 +51,6 @@ function useFadeIn() {
  * Tech Stack Tools with self-hosted logos (public/logos, from simple-icons, CC0)
  * Self-hosted on purpose: no requests to third-party CDNs (DSGVO)
  */
-const techStackTools = [
-  { name: 'Figma', logo: '/logos/figma.svg' },
-  { name: 'React', logo: '/logos/react.svg' },
-  { name: 'Tailwind CSS', logo: '/logos/tailwind.svg' },
-  { name: 'GitHub', logo: '/logos/github.svg' },
-  { name: 'GitHub Copilot', logo: '/logos/copilot.svg' },
-  { name: 'Supabase', logo: '/logos/supabase.svg' },
-  { name: 'MongoDB', logo: '/logos/mongodb.svg' },
-  { name: 'Netlify', logo: '/logos/netlify.svg' },
-  { name: 'Vercel', logo: '/logos/vercel.svg' },
-  { name: 'Stripe', logo: '/logos/stripe.svg' },
-  { name: 'Zapier', logo: '/logos/zapier.svg' },
-  { name: 'Notion', logo: '/logos/notion.svg' },
-  { name: 'Jira', logo: '/logos/jira.svg' },
-  { name: 'Confluence', logo: '/logos/confluence.svg' },
-  { name: 'Trello', logo: '/logos/trello.svg' },
-  { name: 'Webflow', logo: '/logos/webflow.svg' },
-  { name: 'Zoho', logo: '/logos/zoho.svg' },
-];
-
 export default function LandingPage() {
   const { t } = useTranslation();
   const [scrolled, setScrolled] = useState(false);
@@ -399,7 +380,7 @@ export default function LandingPage() {
       {/* ═══════════════════════════════════════════════════════════════
           TECH STACK SECTION - Solution with tools (after Problem)
       ═══════════════════════════════════════════════════════════════ */}
-      <section className="py-10 md:py-16 overflow-hidden">
+      <section className="py-10 md:py-16">
         <div className="text-center mb-10">
           {/* Badge */}
           <span className="kicker mb-4 block">
@@ -417,61 +398,25 @@ export default function LandingPage() {
           </p>
         </div>
         
-        {/* Dual Row Scrolling Logos - contained width */}
-        <div className="max-w-6xl mx-auto px-6 relative">
-          {/* Gradient Fades - theme aware */}
-          <div className="absolute left-0 top-0 bottom-0 w-24 z-10 pointer-events-none carousel-fade-left" />
-          <div className="absolute right-0 top-0 bottom-0 w-24 z-10 pointer-events-none carousel-fade-right" />
-          
-          {/* Row 1 - scrolls left */}
-          <div className="overflow-hidden mb-4">
-            <div className="animate-scroll hover:[animation-play-state:paused]">
-              {[...techStackTools, ...techStackTools].map((tool, i) => (
-                <div 
-                  key={`row1-${i}`} 
-                  className="inline-flex items-center gap-3 mx-8 group"
-                  title={tool.name}
-                >
-                  <img 
-                    src={tool.logo} 
-                    alt={tool.name}
-                    loading="lazy"
-                    width="32"
-                    height="32"
-                    className="w-8 h-8 object-contain opacity-80 group-hover:opacity-100 transition-opacity duration-300"
-                  />
-                  <span className="text-base text-gray-400 group-hover:text-white transition-colors whitespace-nowrap font-medium">
-                    {tool.name}
-                  </span>
-                </div>
-              ))}
+        {/* Werkzeuge nach Einsatzzweck gruppiert, einfarbig für hell und dunkel */}
+        <div className="max-w-6xl mx-auto px-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {toolGroups.map((group) => (
+            <div key={group.key} className="bg-surface border border-line rounded-3xl p-6">
+              <h3 className="text-xs uppercase tracking-wider text-gray-500 font-semibold mb-5">
+                {t(`tools.groups.${group.key}`)}
+              </h3>
+              <ul className="space-y-3.5">
+                {group.tools.map((tool) => (
+                  <li key={tool.name} className="flex items-center gap-3 text-gray-300">
+                    <svg viewBox="0 0 24 24" className="w-5 h-5 shrink-0 fill-current opacity-80" aria-hidden="true">
+                      <path d={tool.path} />
+                    </svg>
+                    <span className="text-[15px] font-medium">{tool.name}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
-          </div>
-          
-          {/* Row 2 - scrolls right (reverse) */}
-          <div className="overflow-hidden">
-            <div className="animate-scroll-reverse hover:[animation-play-state:paused]">
-              {[...techStackTools.slice().reverse(), ...techStackTools.slice().reverse()].map((tool, i) => (
-                <div 
-                  key={`row2-${i}`} 
-                  className="inline-flex items-center gap-3 mx-8 group"
-                  title={tool.name}
-                >
-                  <img 
-                    src={tool.logo} 
-                    alt={tool.name}
-                    loading="lazy"
-                    width="32"
-                    height="32"
-                    className="w-8 h-8 object-contain opacity-80 group-hover:opacity-100 transition-opacity duration-300"
-                  />
-                  <span className="text-base text-gray-400 group-hover:text-white transition-colors whitespace-nowrap font-medium">
-                    {tool.name}
-                  </span>
-                </div>
-              ))}
-            </div>
-          </div>
+          ))}
         </div>
       </section>
 
