@@ -201,7 +201,7 @@
     "hero": {
       "title": "Ich bin Julius.",
       "titleHighlight": "Ich mache kleine Betriebe digital fit.",
-      "subtitle": "Seit 2023 mache ich im Hauptberuf Digitalisierung, in einem Hamburger Software-Unternehmen. Bei meinem Vater habe ich gesehen, wie sehr kleine Betriebe genau das brauchen und wie wenig Zeit ihnen dafür bleibt. Deshalb übernehme ich das für Sie. Ohne Fachchinesisch und mit klarem Preis vorher."
+      "subtitle": "Im Hauptberuf mache ich Digitalisierung, in einem Hamburger Software-Unternehmen. Bei meinem Vater habe ich gesehen, wie sehr kleine Betriebe genau das brauchen und wie wenig Zeit ihnen dafür bleibt. Deshalb übernehme ich das für Sie. Ohne Fachchinesisch und mit klarem Preis vorher."
     },
     "expertise": {
       "badge": "Was ich mitbringe",
@@ -218,48 +218,17 @@
         },
         "explain": {
           "title": "Technik verständlich erklären",
-          "desc": "Zwei Jahre Senior Customer Support bei Apple, heute Community-Manager: Ich bin es gewohnt, Technik so zu erklären, dass sie jeder versteht."
+          "desc": "Aus dem technischen Kundensupport und der Arbeit mit Communities weiß ich, wie man Technik so erklärt, dass sie jeder versteht. Ohne Fachchinesisch, auch beim dritten Nachfragen."
         },
         "practice": {
           "title": "Ich kenne Betriebe von innen",
-          "desc": "Ich bin gelernter Koch und habe in Lüneburg den E-Sport-Verein Unleashed Gaming gegründet und als Vorsitzender geführt. Ich weiß, wie Arbeit unter Zeitdruck aussieht und was es heißt, etwas aus dem Nichts aufzubauen."
+          "desc": "Ich bin gelernter Koch. Ich weiß, wie Arbeit unter Zeitdruck aussieht und dass im Alltag keine Zeit für Spielereien bleibt. Was ich baue, muss nebenbei funktionieren."
         }
       },
       "ai": "Ich baue mit modernen KI-Werkzeugen. Das macht mich schnell und hält Ihre Kosten klein. Was gebaut wird und ob es im Alltag taugt, entscheidet meine Erfahrung.",
-      "timeline": {
-        "title": "Mein Werdegang",
-        "items": [
-          {
-            "when": "seit 2026",
-            "what": "Agile Master und Community-Manager",
-            "where": "Software-Unternehmen für die Wohnungswirtschaft, Hamburg"
-          },
-          {
-            "when": "seit 2025",
-            "what": "Atlassian-Admin",
-            "where": "ebenda"
-          },
-          {
-            "when": "seit 2023",
-            "what": "Scrum Master",
-            "where": "ebenda"
-          },
-          {
-            "when": "2022 – 2023",
-            "what": "Scrum-Master-Trainee",
-            "where": "karriere tutor"
-          },
-          {
-            "when": "2019 – 2021",
-            "what": "Senior Customer Support",
-            "where": "Apple"
-          },
-          {
-            "when": "davor",
-            "what": "Ausbildung und Arbeit als Koch",
-            "where": ""
-          }
-        ],
+      "journey": {
+        "title": "Mein Weg",
+        "text": "Geradlinig war mein Weg nicht: Ich habe als Koch angefangen, Menschen im technischen Support durch ihre Probleme gelotst und nebenbei einen E-Sport-Verein gegründet. Nach meiner Umschulung zum Scrum Master sorge ich heute in einem Hamburger Software-Unternehmen dafür, dass Teams gut zusammenarbeiten und Abläufe digital rund laufen. Genau diese Mischung bringe ich zu Ihnen: Ich verstehe Technik, und ich weiß, wie Arbeit außerhalb der IT aussieht.",
         "linkedin": "Mein Profil auf LinkedIn"
       }
     },

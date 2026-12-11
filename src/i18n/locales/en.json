@@ -201,7 +201,7 @@
     "hero": {
       "title": "I'm Julius.",
       "titleHighlight": "I get small businesses digitally fit.",
-      "subtitle": "Since 2023, digitalisation has been my day job, at a software company in Hamburg. With my father I saw how much small businesses need exactly that, and how little time they have for it. So I take care of it for you. No jargon, and a clear price up front."
+      "subtitle": "Digitalisation is my day job, at a software company in Hamburg. With my father I saw how much small businesses need exactly that, and how little time they have for it. So I take care of it for you. No jargon, and a clear price up front."
     },
     "expertise": {
       "badge": "What I bring",
@@ -218,48 +218,17 @@
         },
         "explain": {
           "title": "Explaining tech in plain words",
-          "desc": "Two years of senior customer support at Apple, now community manager: I'm used to explaining technology so that anyone can follow."
+          "desc": "From technical customer support and working with communities, I know how to explain technology so that anyone can follow. No jargon, even on the third question."
         },
         "practice": {
           "title": "I know businesses from the inside",
-          "desc": "I'm a trained chef, and I founded and chaired the esports club Unleashed Gaming in Lüneburg. I know what work under time pressure looks like and what it takes to build something from scratch."
+          "desc": "I'm a trained chef. I know what work under time pressure looks like and that there's no time for gimmicks in daily business. What I build has to work on the side."
         }
       },
       "ai": "I build with modern AI tools. That makes me fast and keeps your costs low. What gets built, and whether it holds up in daily work, is decided by my experience.",
-      "timeline": {
-        "title": "My background",
-        "items": [
-          {
-            "when": "since 2026",
-            "what": "Agile Master and Community Manager",
-            "where": "Software company for the housing industry, Hamburg"
-          },
-          {
-            "when": "since 2025",
-            "what": "Atlassian Admin",
-            "where": "same company"
-          },
-          {
-            "when": "since 2023",
-            "what": "Scrum Master",
-            "where": "same company"
-          },
-          {
-            "when": "2022 – 2023",
-            "what": "Scrum Master trainee",
-            "where": "karriere tutor"
-          },
-          {
-            "when": "2019 – 2021",
-            "what": "Senior Customer Support",
-            "where": "Apple"
-          },
-          {
-            "when": "before",
-            "what": "Training and work as a chef",
-            "where": ""
-          }
-        ],
+      "journey": {
+        "title": "My path",
+        "text": "My path wasn't a straight line: I started out as a chef, guided people through their problems in technical support and founded an esports club on the side. After retraining as a Scrum Master, I now make sure teams work well together and processes run smoothly at a software company in Hamburg. That's the mix I bring to you: I understand technology, and I know what work outside IT looks like.",
         "linkedin": "My LinkedIn profile"
       }
     },

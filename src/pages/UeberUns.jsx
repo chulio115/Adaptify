@@ -20,7 +20,8 @@ import {
   MessagesSquare,
   ChefHat,
   Linkedin,
-  ExternalLink
+  ExternalLink,
+  Route
 } from 'lucide-react';
 import Logo from '../components/Logo';
 import Divider from '../components/Divider';
@@ -182,31 +183,25 @@ export default function UeberUns() {
                   <p className="text-gray-400 text-sm leading-relaxed flex-1">{t(`about.expertise.cards.${card.key}.desc`)}</p>
                 </div>
               ))}
-              <p className="sm:col-span-2 text-gray-300 leading-relaxed border-l-2 border-brand-2 pl-5 py-1">
-                {t('about.expertise.ai')}
-              </p>
             </div>
 
             <div className="lg:col-span-2 bg-surface border border-line rounded-3xl p-7 md:p-8 flex flex-col">
-              <h3 className="text-lg font-semibold mb-6">{t('about.expertise.timeline.title')}</h3>
-              <ol className="relative border-l border-line ml-1 space-y-6 flex-1">
-                {t('about.expertise.timeline.items', { returnObjects: true }).map((item, i) => (
-                  <li key={i} className="pl-6 relative">
-                    <span className={`absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full ${i === 0 ? 'bg-brand' : 'bg-line border border-gray-600'}`} />
-                    <p className="text-xs uppercase tracking-wider text-gray-500 mb-1">{item.when}</p>
-                    <p className="font-semibold leading-snug">{item.what}</p>
-                    {item.where && <p className="text-sm text-gray-400">{item.where}</p>}
-                  </li>
-                ))}
-              </ol>
+              <Route className="w-7 h-7 text-brand-2 mb-5" strokeWidth={1.75} />
+              <h3 className="text-lg font-semibold mb-4">{t('about.expertise.journey.title')}</h3>
+              <p className="text-gray-300 leading-relaxed flex-1">
+                {t('about.expertise.journey.text')}
+              </p>
+              <p className="mt-6 pt-6 border-t border-line text-sm text-gray-400 leading-relaxed">
+                {t('about.expertise.ai')}
+              </p>
               <a
                 href="https://www.linkedin.com/in/julius-schulze-946789262/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-8 inline-flex items-center gap-2 text-sm text-cyan-400 hover:text-cyan-300 transition-colors"
+                className="mt-6 inline-flex items-center gap-2 text-sm text-cyan-400 hover:text-cyan-300 transition-colors"
               >
                 <Linkedin className="w-4 h-4" />
-                {t('about.expertise.timeline.linkedin')}
+                {t('about.expertise.journey.linkedin')}
                 <ExternalLink className="w-3.5 h-3.5" />
               </a>
             </div>
