@@ -52,7 +52,13 @@
   "tools": {
     "badge": "Tools",
     "title": "Proven tools, set up for you",
-    "subtitle": "I work with software that has proven itself in practice. I set it up, so you don't have to deal with any of it."
+    "subtitle": "I work with software that has proven itself in practice. I set it up, so you don't have to deal with any of it.",
+    "groups": {
+      "collab": "Collaboration & planning",
+      "build": "Websites & apps",
+      "data": "Data & hosting",
+      "flow": "Automation & payments"
+    }
   },
   "services": {
     "badge": "Services",
