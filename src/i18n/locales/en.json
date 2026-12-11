@@ -1,7 +1,6 @@
 {
   "nav": {
     "problem": "Problem",
-    "reality": "Reality",
     "services": "Services",
     "technology": "How I work",
     "about": "About me",
@@ -13,22 +12,16 @@
     "badge": "For small businesses and freelancers",
     "title": "Less paperwork.",
     "titleHighlight": "More time for your customers.",
-    "subtitle": "I bring your business up to date digitally: a website that brings enquiries, appointments customers book online, and routines without typing everything twice. One contact for everything, and you know the price up front.",
+    "subtitle": "I bring your business up to date digitally: a website that brings enquiries, appointments customers book online, and routines without typing everything twice.",
     "cta": "Book a free intro call",
     "learnMore": "See how",
     "secondary": "See projects",
-    "micro": "30 minutes by phone or video, no obligation. You leave with a clear next step.",
+    "micro": "30 minutes by phone or video, free and with no obligation.",
     "trust": [
       "One fixed contact",
       "Clear quote up front, no hourly billing",
       "Still here after launch"
     ]
-  },
-  "stats": {
-    "faster": "contact for everything",
-    "projects": "projects built",
-    "setup": "weeks to launch",
-    "custom": "for the intro call"
   },
   "problem": {
     "badge": "Sound familiar?",
@@ -93,12 +86,12 @@
         ]
       },
       "support": {
-        "title": "One contact, even after launch",
+        "title": "Care after launch",
         "desc": "Updates, security and small changes are covered by a monthly care plan. If something breaks, you don't call a hotline, you message me directly.",
         "points": [
           "Technical and security updates",
           "Small text and image changes",
-          "Your domain and accounts stay yours"
+          "Fixed monthly cost"
         ]
       },
       "design": {
@@ -124,27 +117,27 @@
   "tech": {
     "badge": "How I work",
     "title": "How I work",
-    "subtitle": "Modern tools and AI take routine work off my plate. So I finish faster, and you don't pay for busywork.",
+    "subtitle": "What you can count on in every project.",
     "items": {
-      "atlassian": {
-        "tagline": "You always know where your project stands",
-        "desc": "Every client gets their own project space with the plan, tasks and current status. No need to chase me for updates.",
-        "name": "Your project space"
+      "price": {
+        "name": "A fixed price before we start",
+        "tagline": "No timesheets, no surprises",
+        "desc": "You get a quote with a clear scope and a fixed price up front. If something gets added later, we talk about it first."
+      },
+      "visibility": {
+        "name": "You see every step",
+        "tagline": "Your own project space",
+        "desc": "Every client gets their own project space with the plan, tasks and current status. You never have to ask where things stand."
+      },
+      "ownership": {
+        "name": "Everything belongs to you",
+        "tagline": "No lock-in",
+        "desc": "Domain, accounts and content are registered in your name. If you ever want to switch, you take everything with you."
       },
       "ai": {
-        "tagline": "Faster, without cutting corners",
-        "desc": "AI helps me build and test. I check every result myself before it reaches you.",
-        "name": "Built with AI"
-      },
-      "automation": {
-        "tagline": "Routines that run around the clock",
-        "desc": "I connect your tools so nobody has to retype data. Where AI helps, I use it. Where it doesn't, I leave it out.",
-        "name": "Automation & AI"
-      },
-      "web": {
-        "tagline": "Fast, secure, on every device",
-        "desc": "I build with the same modern tools as big tech companies, sized to fit your business.",
-        "name": "Websites & apps"
+        "name": "AI helps, experience decides",
+        "tagline": "Fast, but never unchecked",
+        "desc": "Modern tools and AI make me fast. Whether a solution holds up in your day-to-day business is my call, based on real-world experience. I check every result before it reaches you."
       }
     }
   },
@@ -207,7 +200,7 @@
     "hero": {
       "title": "I'm Julius.",
       "titleHighlight": "I get small businesses digitally fit.",
-      "subtitle": "Digitalisation is my day job, at a software company in Hamburg. With my father I saw how much small businesses need exactly that, and how little time they have for it. So I take care of it for you. No jargon, and a clear price up front."
+      "subtitle": "I make sure technology works for your business instead of eating up your time. I bring experience from my profession and a clear eye for what matters day to day."
     },
     "expertise": {
       "badge": "What I bring",
@@ -236,37 +229,6 @@
         "title": "My path",
         "text": "I didn't learn what I know in a lecture hall, but in practice: in sales, in a professional kitchen, in hard physical work, in technical support and in a club I founded myself. After retraining, I rose to Agile Master in a short time and today help shape how an entire software company works together. That's why I look at your business as a whole, from sales to processes to tools, and get it fit for the years ahead.",
         "linkedin": "My LinkedIn profile"
-      }
-    },
-    "reality": {
-      "badge": "Reality Check",
-      "title": "Let's be honest: Here's what SMB looks like",
-      "subtitle": "No fear-mongering – just facts you probably know yourself.",
-      "source": "Source",
-      "stats": {
-        "noStrategy": "have no clear digital strategy",
-        "dontKnow": "don't know where to start",
-        "oldWebsite": "have a website older than 5 years",
-        "fasterGrowth": "faster growth for digital SMBs"
-      },
-      "whyHard": {
-        "title": "Why it's so hard – and why that's totally normal",
-        "business": {
-          "title": "You've got a business to run.",
-          "text": "Clients to serve. Employees to manage. Invoices to write. Who has time to dive into React, SEO, and GDPR?"
-        },
-        "agencies": {
-          "title": "The big agencies?",
-          "text": "Want €50,000 for a website. And then you still don't have a booking system."
-        },
-        "builders": {
-          "title": "The website builders?",
-          "text": "Sure, Wix and Squarespace exist. But after 3 evenings of clicking around, it still looks like 'Website circa 2015'."
-        },
-        "notFailure": {
-          "title": "That's not failure",
-          "text": "– it's just not your job. That's exactly why we exist."
-        }
       }
     },
     "story": {
@@ -304,7 +266,7 @@
         "text2": "Everything he needed – without having to touch a single line of code himself."
       },
       "realization": {
-        "title": "And then it clicked:",
+        "title": "That's when I realised:",
         "text1": "If my father –",
         "text1Bold": "a successful entrepreneur who built a damn catamaran with his own hands",
         "text1End": "– needs help with digitalization...",
@@ -315,7 +277,7 @@
     "mission": {
       "badge": "What I stand for",
       "title": "That's why Adaptify exists",
-      "subtitle": "Digital solutions for small businesses, affordable and personal. No off-the-shelf template, but exactly what your business needs.",
+      "subtitle": "Digital solutions for small businesses, well thought out and personal. No off-the-shelf template, but exactly what your business needs.",
       "values": {
         "custom": {
           "title": "Made for you",
@@ -341,7 +303,7 @@
       "subtitle": "No anonymous agency. One contact who knows your business.",
       "julius": {
         "role": "Founder · consulting, development & automation",
-        "quote": "In my job I digitalise processes for an entire company. With my father I saw that small businesses need exactly that too, just at their size. That's why Adaptify exists.",
+        "quote": "I like it when a process simply runs in the end and nobody has to think about it anymore. That's exactly what I want to achieve for your business.",
         "skills": {
           "react": "Websites & apps",
           "node": "AI in daily work",
@@ -359,8 +321,8 @@
     },
     "cases": {
       "badge": "Projects",
-      "title": "What I've built so far",
-      "subtitle": "Five projects, client work and my own builds. This is how I work.",
+      "title": "What I'm working on",
+      "subtitle": "One client project about to launch and two more in progress. I'll show them here once they're live.",
       "showcase": "Showcase",
       "customerProject": "Client Project",
       "easyLiving": {
@@ -398,35 +360,21 @@
           "auth": "Magic Link authentication"
         }
       },
-      "haushalt": {
-        "title": "Household Budget App",
-        "industry": "Personal Finance",
-        "result": "Manage finances clearly",
-        "desc": "Personal finance app as PWA with Neon PostgreSQL – monthly overviews, donut charts and multi-device sync.",
-        "metrics": {
-          "charts": "Donut charts for income/expenses",
-          "fuel": "Fuel price tracker with OCR",
-          "photo": "Photo upload for receipts"
+      "upcoming": {
+        "badge": "In progress",
+        "title": "Coming soon",
+        "client": {
+          "kicker": "Client project",
+          "desc": "A new website for a local business. I'll show it once it's live and the client has agreed."
+        },
+        "app": {
+          "kicker": "Own app",
+          "desc": "An app I developed myself and am currently reworking. It will appear here once it's ready."
         }
-      },
-      "congress": {
-        "title": "Market Movers & Congress Tracker",
-        "industry": "Data & Analytics",
-        "result": "Congress tracking & market analysis",
-        "desc": "Next.js app with Prisma and Supabase for tracking Congressional Votes and market analysis with charts.",
-        "metrics": {
-          "nextjs": "Next.js 16 with App Router",
-          "prisma": "Prisma ORM with PostgreSQL",
-          "charts": "Recharts for data visualization"
-        }
-      },
-      "yourProject": {
-        "title": "Your project could be here",
-        "desc": "Let's take 30 minutes and see what's possible for you."
       }
     },
     "quote": {
-      "text": "Going digital doesn't have to be rocket science. And it doesn't have to cost a fortune. I want every trade business and every family company to have the same chances as the big players. Fitting their own budget.",
+      "text": "Good digitalisation isn't a privilege of the big players. Every trade business and every family company deserves solutions that are well thought out and fit their own business.",
       "author": "Julius Schulze, founder of Adaptify Labs"
     },
     "cta": {
@@ -453,15 +401,15 @@
       },
       {
         "title": "Joint session",
-        "desc": "If it's a fit, we schedule a video session and go through your workflows in detail."
+        "desc": "If it's a fit, we schedule a session and go through your workflows in detail. Usually by video, and when it's worth it, I come to you."
       },
       {
-        "title": "Quote with a clear scope",
-        "desc": "You get a package tailored to what you really need. No hourly billing."
+        "title": "Quote",
+        "desc": "You get a written package tailored to what you really need. Take your time to decide."
       },
       {
         "title": "Build",
-        "desc": "Your project space shows where things stand at any time. Nothing goes live until you approve it."
+        "desc": "I build, you see and test the work in progress. A website is usually ready in 2 to 4 weeks. Nothing goes live until you approve it."
       },
       {
         "title": "Care",

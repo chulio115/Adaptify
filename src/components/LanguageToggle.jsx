@@ -11,7 +11,9 @@ export default function LanguageToggle() {
   const isGerman = (i18n.language?.substring(0, 2) || 'de') === 'de';
 
   const toggleLanguage = useCallback(() => {
-    i18n.changeLanguage(isGerman ? 'en' : 'de');
+    const next = isGerman ? 'en' : 'de';
+    i18n.changeLanguage(next);
+    try { localStorage.setItem('i18nextLng', next); } catch (e) { /* privater Modus */ }
   }, [i18n, isGerman]);
 
   return (

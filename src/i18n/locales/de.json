@@ -1,7 +1,6 @@
 {
   "nav": {
     "problem": "Problem",
-    "reality": "Realität",
     "services": "Leistungen",
     "technology": "Arbeitsweise",
     "about": "Über mich",
@@ -13,22 +12,16 @@
     "badge": "Für kleine Betriebe und Selbstständige",
     "title": "Weniger Papierkram.",
     "titleHighlight": "Mehr Zeit für Ihre Kunden.",
-    "subtitle": "Ich bringe Ihren Betrieb digital auf Stand: eine Website, über die Kunden anfragen, Termine, die sie online buchen, und Abläufe ohne doppeltes Abtippen. Ein Ansprechpartner für alles, und Sie wissen vorher, was es kostet.",
+    "subtitle": "Ich bringe Ihren Betrieb digital auf Stand: eine Website, über die Kunden anfragen, Termine, die sie online buchen, und Abläufe ohne doppeltes Abtippen.",
     "cta": "Kostenloses Erstgespräch vereinbaren",
     "learnMore": "Mehr erfahren",
     "secondary": "Projekte ansehen",
-    "micro": "30 Minuten am Telefon oder per Video, unverbindlich. Sie gehen mit einem klaren nächsten Schritt raus.",
+    "micro": "30 Minuten am Telefon oder per Video, kostenlos und unverbindlich.",
     "trust": [
       "Fester Ansprechpartner",
       "Klares Angebot vorab, keine Stundenabrechnung",
       "Auch nach dem Start da"
     ]
-  },
-  "stats": {
-    "faster": "Ansprechpartner für alles",
-    "projects": "Projekte gebaut",
-    "setup": "Wochen bis zum Start",
-    "custom": "für das Erstgespräch"
   },
   "problem": {
     "badge": "Das Problem",
@@ -93,12 +86,12 @@
         ]
       },
       "support": {
-        "title": "Ein Ansprechpartner, auch nach dem Start",
+        "title": "Betreuung nach dem Start",
         "desc": "Updates, Sicherheit und kleine Änderungen übernehme ich im monatlichen Pflegepaket. Wenn etwas nicht läuft, landen Sie nicht in einer Hotline, sondern schreiben direkt mir.",
         "points": [
           "Technik- und Sicherheitsupdates",
           "Kleine Text- und Bildänderungen",
-          "Domain und Zugänge gehören Ihnen"
+          "Feste monatliche Kosten"
         ]
       },
       "design": {
@@ -124,27 +117,27 @@
   "tech": {
     "badge": "Arbeitsweise",
     "title": "So arbeite ich",
-    "subtitle": "Moderne Werkzeuge und KI nehmen mir Routinearbeit ab. So bin ich schneller fertig, und Sie zahlen nicht für Fleißarbeit.",
+    "subtitle": "Darauf können Sie sich bei jedem Projekt verlassen.",
     "items": {
-      "atlassian": {
-        "tagline": "Sie sehen jederzeit, wo Ihr Projekt steht",
-        "desc": "Jeder Kunde bekommt einen eigenen Projektbereich. Dort stehen Plan, Aufgaben und aktueller Stand. Sie müssen nicht nachfragen.",
-        "name": "Ihr Projektbereich"
+      "price": {
+        "name": "Fester Preis vor dem Start",
+        "tagline": "Kein Stundenzettel, keine Überraschung",
+        "desc": "Sie bekommen vorher ein Angebot mit klarem Umfang und festem Preis. Kommt später etwas dazu, sprechen wir vorher darüber."
+      },
+      "visibility": {
+        "name": "Sie sehen jeden Schritt",
+        "tagline": "Ihr eigener Projektbereich",
+        "desc": "Jeder Kunde bekommt einen eigenen Projektbereich mit Plan, Aufgaben und aktuellem Stand. Sie müssen nie nachfragen, wo wir gerade stehen."
+      },
+      "ownership": {
+        "name": "Alles gehört Ihnen",
+        "tagline": "Keine Abhängigkeit von mir",
+        "desc": "Domain, Konten und Inhalte laufen auf Ihren Namen. Wenn Sie irgendwann wechseln wollen, nehmen Sie alles mit."
       },
       "ai": {
-        "tagline": "Schneller fertig, ohne Abstriche",
-        "desc": "KI hilft mir beim Bauen und Prüfen. Ich kontrolliere jedes Ergebnis selbst, bevor es zu Ihnen geht.",
-        "name": "Mit KI gebaut"
-      },
-      "automation": {
-        "tagline": "Abläufe, die rund um die Uhr laufen",
-        "desc": "Ich verbinde Ihre Programme so, dass niemand mehr Daten abtippen muss. Wo KI hilft, setze ich sie ein. Wo nicht, lasse ich es.",
-        "name": "Automatisierung & KI"
-      },
-      "web": {
-        "tagline": "Schnell, sicher, auf jedem Gerät",
-        "desc": "Ich baue mit denselben modernen Werkzeugen wie große Tech-Firmen, aber in der Größe, die zu Ihrem Betrieb passt.",
-        "name": "Websites & Apps"
+        "name": "KI hilft, Erfahrung entscheidet",
+        "tagline": "Schnell, aber nie ungeprüft",
+        "desc": "Moderne Werkzeuge und KI machen mich schnell. Ob eine Lösung im Alltag Ihres Betriebs trägt, entscheide ich selbst, mit Erfahrung aus echter Arbeit. Jedes Ergebnis prüfe ich, bevor es zu Ihnen geht."
       }
     }
   },
@@ -207,7 +200,7 @@
     "hero": {
       "title": "Ich bin Julius.",
       "titleHighlight": "Ich mache kleine Betriebe digital fit.",
-      "subtitle": "Im Hauptberuf mache ich Digitalisierung, in einem Hamburger Software-Unternehmen. Bei meinem Vater habe ich gesehen, wie sehr kleine Betriebe genau das brauchen und wie wenig Zeit ihnen dafür bleibt. Deshalb übernehme ich das für Sie. Ohne Fachchinesisch und mit klarem Preis vorher."
+      "subtitle": "Ich sorge dafür, dass Technik in Ihrem Betrieb mitarbeitet, statt Zeit zu kosten. Dafür bringe ich Erfahrung aus meinem Beruf mit und einen klaren Blick für das, was im Alltag zählt."
     },
     "expertise": {
       "badge": "Was ich mitbringe",
@@ -236,37 +229,6 @@
         "title": "Mein Weg",
         "text": "Mein Wissen habe ich nicht aus dem Hörsaal, sondern aus der Praxis: aus dem Vertrieb, aus der Profiküche, aus harter körperlicher Arbeit, aus dem technischen Support und aus einem Verein, den ich selbst gegründet habe. Nach meiner Umschulung bin ich in kurzer Zeit zum Agile Master aufgestiegen und gestalte heute die Zusammenarbeit eines ganzen Software-Unternehmens mit. Deshalb schaue ich mir Ihren Betrieb als Ganzes an, von Vertrieb über Abläufe bis zu den Werkzeugen, und mache ihn fit für die nächsten Jahre.",
         "linkedin": "Mein Profil auf LinkedIn"
-      }
-    },
-    "reality": {
-      "badge": "Die Realität",
-      "title": "Mal ehrlich: So sieht's aus im Mittelstand",
-      "subtitle": "Keine Panikmache – nur Fakten, die ihr wahrscheinlich selbst kennt.",
-      "source": "Quelle",
-      "stats": {
-        "noStrategy": "haben keine klare Digitalstrategie",
-        "dontKnow": "wissen nicht, wo sie anfangen sollen",
-        "oldWebsite": "haben eine Website älter als 5 Jahre",
-        "fasterGrowth": "schneller wachsen digitale KMUs"
-      },
-      "whyHard": {
-        "title": "Warum's so schwer ist – und warum das völlig normal ist",
-        "business": {
-          "title": "Ihr habt ein Geschäft zu führen.",
-          "text": "Kunden zu betreuen. Mitarbeiter zu managen. Rechnungen zu schreiben. Wer hat da noch Zeit, sich in React, SEO und DSGVO einzuarbeiten?"
-        },
-        "agencies": {
-          "title": "Die großen Agenturen?",
-          "text": "Wollen 50.000€ für eine Website. Und dann habt ihr immer noch kein Buchungssystem."
-        },
-        "builders": {
-          "title": "Die Baukästen?",
-          "text": "Klar, Wix und Jimdo gibt's. Aber nach 3 Abenden Rumklicken sieht das immer noch aus wie Webseite Baujahr 2015."
-        },
-        "notFailure": {
-          "title": "Das ist kein Versagen",
-          "text": "– das ist einfach nicht euer Job. Genau dafür gibt's uns."
-        }
       }
     },
     "story": {
@@ -304,7 +266,7 @@
         "text2": "Alles, was er brauchte – ohne selbst eine Zeile Code anfassen zu müssen."
       },
       "realization": {
-        "title": "Und dann habe ich's kapiert:",
+        "title": "Da wurde mir klar:",
         "text1": "Wenn mein Vater –",
         "text1Bold": "ein erfolgreicher Unternehmer, der einen Katamaran mit eigenen Händen gebaut hat",
         "text1End": "– bei der Digitalisierung Hilfe braucht...",
@@ -315,7 +277,7 @@
     "mission": {
       "badge": "Wofür ich stehe",
       "title": "Deshalb gibt es Adaptify",
-      "subtitle": "Digitale Lösungen für kleine Betriebe, bezahlbar und persönlich. Keine Vorlage von der Stange, sondern genau das, was Ihr Betrieb braucht.",
+      "subtitle": "Digitale Lösungen für kleine Betriebe, durchdacht und persönlich. Keine Vorlage von der Stange, sondern genau das, was Ihr Betrieb braucht.",
       "values": {
         "custom": {
           "title": "Passend für Sie",
@@ -341,7 +303,7 @@
       "subtitle": "Keine anonyme Agentur. Ein Ansprechpartner, der Ihren Betrieb kennt.",
       "julius": {
         "role": "Gründer · Beratung, Entwicklung & Automatisierung",
-        "quote": "Im Job digitalisiere ich Abläufe für ein ganzes Unternehmen. Bei meinem Vater habe ich gesehen, dass kleine Betriebe genau das auch brauchen, nur passend zu ihrer Größe. Dafür gibt es Adaptify.",
+        "quote": "Ich mag es, wenn ein Ablauf am Ende einfach läuft und niemand mehr darüber nachdenken muss. Genau das will ich für Ihren Betrieb erreichen.",
         "skills": {
           "react": "Websites & Apps",
           "node": "KI im Alltag",
@@ -359,8 +321,8 @@
     },
     "cases": {
       "badge": "Projekte",
-      "title": "Was ich bisher gebaut habe",
-      "subtitle": "Fünf Projekte, Kundenarbeit und eigene Entwicklungen. Hier sehen Sie, wie ich arbeite.",
+      "title": "Woran ich arbeite",
+      "subtitle": "Ein Kundenprojekt kurz vor dem Start und zwei weitere in Arbeit. Sobald sie live sind, zeige ich sie hier.",
       "showcase": "Showcase",
       "customerProject": "Kundenprojekt",
       "easyLiving": {
@@ -398,35 +360,21 @@
           "auth": "Anmeldung ohne Passwort"
         }
       },
-      "haushalt": {
-        "title": "Haushaltsapp",
-        "industry": "Personal Finance",
-        "result": "Finanzen übersichtlich managen",
-        "desc": "Persönliche Finanz-App fürs Handy. Monatsübersichten, Diagramme und auf allen Geräten synchron.",
-        "metrics": {
-          "charts": "Diagramme für Ein- und Ausgaben",
-          "fuel": "Tankpreise per Foto erfassen",
-          "photo": "Quittungen per Foto"
+      "upcoming": {
+        "badge": "In Arbeit",
+        "title": "Bald hier zu sehen",
+        "client": {
+          "kicker": "Kundenprojekt",
+          "desc": "Eine neue Website für einen Betrieb aus der Region. Ich zeige sie, sobald sie live ist und der Kunde zugestimmt hat."
+        },
+        "app": {
+          "kicker": "Eigene App",
+          "desc": "Eine App aus eigener Entwicklung, die ich gerade überarbeite. Sie kommt hierher, wenn sie fertig ist."
         }
-      },
-      "congress": {
-        "title": "Market Movers & Congress Tracker",
-        "industry": "Data & Analytics",
-        "result": "Congress-Tracking & Marktanalyse",
-        "desc": "Web-App, die Abstimmungen im US-Kongress verfolgt und mit Marktdaten in Diagrammen verbindet.",
-        "metrics": {
-          "nextjs": "Moderne Web-App",
-          "prisma": "Eigene Datenbank",
-          "charts": "Interaktive Diagramme"
-        }
-      },
-      "yourProject": {
-        "title": "Ihr Projekt könnte hier stehen",
-        "desc": "Schauen wir in 30 Minuten, was bei Ihnen möglich ist."
       }
     },
     "quote": {
-      "text": "Digitalisierung muss kein Hexenwerk sein. Und sie muss kein Vermögen kosten. Ich will, dass jeder Handwerksbetrieb und jedes Familienunternehmen die gleichen Chancen hat wie die Großen. Passend zum eigenen Budget.",
+      "text": "Gute Digitalisierung ist kein Privileg der Großen. Jeder Handwerksbetrieb und jedes Familienunternehmen verdient Lösungen, die durchdacht sind und zum eigenen Betrieb passen.",
       "author": "Julius Schulze, Gründer von Adaptify Labs"
     },
     "cta": {
@@ -453,15 +401,15 @@
       },
       {
         "title": "Gemeinsame Session",
-        "desc": "Wenn es passt, vereinbaren wir einen festen Termin per Video und gehen Ihre Abläufe im Detail durch."
+        "desc": "Wenn es passt, vereinbaren wir einen festen Termin und gehen Ihre Abläufe im Detail durch. Meist per Video, und wenn es sich lohnt, komme ich zu Ihnen."
       },
       {
-        "title": "Angebot mit klarem Umfang",
-        "desc": "Sie bekommen ein Paket, abgestimmt auf das, was Sie wirklich brauchen. Keine Abrechnung nach Stunden."
+        "title": "Angebot",
+        "desc": "Sie bekommen ein schriftliches Paket, zugeschnitten auf das, was Sie wirklich brauchen. Sie entscheiden in Ruhe."
       },
       {
         "title": "Umsetzung",
-        "desc": "In Ihrem Projektbereich sehen Sie jederzeit, wo wir stehen. Nichts geht live, bevor Sie es freigeben."
+        "desc": "Ich baue, Sie sehen und testen die Zwischenstände. Eine Website steht meist nach 2 bis 4 Wochen. Nichts geht live, bevor Sie es freigeben."
       },
       {
         "title": "Pflege",

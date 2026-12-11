@@ -2,7 +2,6 @@ import { lazy, Suspense, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { ThemeProvider } from './context/ThemeContext';
 import LandingPage from './components/LandingPage';
-import CookieBanner from './components/CookieBanner';
 import MatrixTransition from './components/MatrixTransition';
 
 // Lazy load legal pages for better initial bundle size
@@ -62,8 +61,6 @@ function App() {
             </Suspense>
           } />
         </Routes>
-        {/* Cookie Banner appears on all pages */}
-        <CookieBanner />
       </Router>
     </ThemeProvider>
   );
