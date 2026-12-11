@@ -18,7 +18,6 @@ import {
   Hammer,
   Workflow,
   MessagesSquare,
-  ChefHat,
   Linkedin,
   ExternalLink,
   Route
@@ -175,7 +174,7 @@ export default function UeberUns() {
                 { icon: Compass, key: 'process' },
                 { icon: Workflow, key: 'automation' },
                 { icon: MessagesSquare, key: 'explain' },
-                { icon: ChefHat, key: 'practice' }
+                { icon: Hammer, key: 'practice' }
               ].map((card) => (
                 <div key={card.key} className="bg-surface border border-line rounded-3xl p-7 transition-colors duration-300 hover:border-brand/40 flex flex-col">
                   <card.icon className="w-7 h-7 text-brand mb-5" strokeWidth={1.75} />
