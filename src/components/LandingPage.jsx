@@ -15,11 +15,13 @@ import {
   X,
   Linkedin,
   Mail,
-  Twitter,
   Code2,
   Layers,
-  Cpu,
-  Globe2
+  Globe2,
+  ReceiptText,
+  Eye,
+  KeyRound,
+  ShieldCheck
 } from 'lucide-react';
 import Logo from './Logo';
 import Divider from './Divider';
@@ -533,46 +535,19 @@ export default function LandingPage() {
           
           <div className="grid md:grid-cols-2 gap-6">
             {[
-              { 
-                icon: Layers, 
-                nameKey: 'tech.items.atlassian.name', 
-                taglineKey: 'tech.items.atlassian.tagline',
-                descKey: 'tech.items.atlassian.desc'
-              },
-              { 
-                icon: Sparkles, 
-                nameKey: 'tech.items.ai.name', 
-                taglineKey: 'tech.items.ai.tagline',
-                descKey: 'tech.items.ai.desc'
-              },
-              { 
-                icon: Cpu, 
-                nameKey: 'tech.items.automation.name', 
-                taglineKey: 'tech.items.automation.tagline',
-                descKey: 'tech.items.automation.desc'
-              },
-              { 
-                icon: Globe2, 
-                nameKey: 'tech.items.web.name', 
-                taglineKey: 'tech.items.web.tagline',
-                descKey: 'tech.items.web.desc'
-              }
-            ].map((tech, i) => (
-              <div 
-                key={i}
+              { icon: ReceiptText, key: 'price' },
+              { icon: Eye, key: 'visibility' },
+              { icon: KeyRound, key: 'ownership' },
+              { icon: ShieldCheck, key: 'ai' }
+            ].map((item) => (
+              <div
+                key={item.key}
                 className="bg-surface border border-line rounded-3xl p-8 transition-colors duration-300 hover:border-brand/40"
               >
-                <div>
-                  <tech.icon className="w-8 h-8 text-brand mb-6" strokeWidth={1.5} />
-                  
-                  <h3 className="text-2xl font-bold mb-3">{t(tech.nameKey)}</h3>
-                  
-                  <p className="text-sm font-medium mb-4 text-brand">
-                    {t(tech.taglineKey)}
-                  </p>
-                  
-                  <p className="text-gray-400 leading-relaxed">{t(tech.descKey)}</p>
-                </div>
+                <item.icon className="w-8 h-8 text-brand mb-6" strokeWidth={1.5} />
+                <h3 className="text-2xl font-bold mb-3">{t(`tech.items.${item.key}.name`)}</h3>
+                <p className="text-sm font-medium mb-4 text-brand">{t(`tech.items.${item.key}.tagline`)}</p>
+                <p className="text-gray-400 leading-relaxed">{t(`tech.items.${item.key}.desc`)}</p>
               </div>
             ))}
           </div>
@@ -840,22 +815,13 @@ export default function LandingPage() {
               </p>
               <div className="flex gap-3">
                 <a 
-                  href="https://linkedin.com" 
+                  href="https://www.linkedin.com/in/julius-schulze-946789262/" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   aria-label="LinkedIn"
                   className="w-9 h-9 rounded-full bg-white/5 border border-line flex items-center justify-center hover:bg-violet-500/20 hover:border-violet-500/50 transition-colors"
                 >
                   <Linkedin className="w-4 h-4" />
-                </a>
-                <a 
-                  href="https://twitter.com" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  aria-label="Twitter"
-                  className="w-9 h-9 rounded-full bg-white/5 border border-line flex items-center justify-center hover:bg-violet-500/20 hover:border-violet-500/50 transition-colors"
-                >
-                  <Twitter className="w-4 h-4" />
                 </a>
                 <a 
                   href={`mailto:${email}`} 
