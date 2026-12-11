@@ -636,6 +636,42 @@ export default function LandingPage() {
 
       <Divider />
 
+      {/* ═══════════════════════════════════════════════════════════════
+          PROCESS - How we work together
+      ═══════════════════════════════════════════════════════════════ */}
+      <section
+        id="ablauf"
+        ref={processFade.ref}
+        className={`py-10 md:py-16 px-6 transition-all duration-1000 delay-200 ${
+          processFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
+        }`}
+      >
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-16">
+            <span className="kicker mb-4 block">{t('process.badge')}</span>
+            <h2 className="text-3xl md:text-5xl font-bold mb-6">{t('process.title')}</h2>
+            <p className="text-gray-400 text-lg max-w-2xl mx-auto">{t('process.subtitle')}</p>
+          </div>
+
+          <ol className="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
+            {t('process.steps', { returnObjects: true }).map((step, i) => (
+              <li
+                key={step.title}
+                className="bg-surface border border-line rounded-3xl p-6"
+              >
+                <span className="inline-flex items-center justify-center w-8 h-8 rounded-full border border-brand/40 text-brand text-sm font-semibold mb-4">
+                  {i + 1}
+                </span>
+                <h3 className="text-lg font-semibold mb-2 leading-tight">{step.title}</h3>
+                <p className="text-gray-400 text-sm leading-relaxed">{step.desc}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      <Divider />
+
       <section
         id="projekte"
         ref={projectsFade.ref}
@@ -795,42 +831,6 @@ export default function LandingPage() {
               </button>
             </div>
           </div>
-        </div>
-      </section>
-
-      <Divider />
-
-      {/* ═══════════════════════════════════════════════════════════════
-          PROCESS - How we work together
-      ═══════════════════════════════════════════════════════════════ */}
-      <section
-        id="ablauf"
-        ref={processFade.ref}
-        className={`py-10 md:py-16 px-6 transition-all duration-1000 delay-200 ${
-          processFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-        }`}
-      >
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-16">
-            <span className="kicker mb-4 block">{t('process.badge')}</span>
-            <h2 className="text-3xl md:text-5xl font-bold mb-6">{t('process.title')}</h2>
-            <p className="text-gray-400 text-lg max-w-2xl mx-auto">{t('process.subtitle')}</p>
-          </div>
-
-          <ol className="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
-            {t('process.steps', { returnObjects: true }).map((step, i) => (
-              <li
-                key={step.title}
-                className="bg-surface border border-line rounded-3xl p-6"
-              >
-                <span className="inline-flex items-center justify-center w-8 h-8 rounded-full border border-brand/40 text-brand text-sm font-semibold mb-4">
-                  {i + 1}
-                </span>
-                <h3 className="text-lg font-semibold mb-2 leading-tight">{step.title}</h3>
-                <p className="text-gray-400 text-sm leading-relaxed">{step.desc}</p>
-              </li>
-            ))}
-          </ol>
         </div>
       </section>
 
