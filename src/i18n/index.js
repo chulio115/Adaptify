@@ -19,7 +19,8 @@ i18n
     },
     detection: {
       order: ['localStorage', 'navigator'],
-      caches: ['localStorage']
+      // Nur speichern, wenn jemand die Sprache selbst umstellt (LanguageToggle)
+      caches: []
     }
   });
 

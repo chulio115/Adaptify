@@ -24,10 +24,8 @@
     ]
   },
   "stats": {
-    "faster": "contact for everything",
     "projects": "projects built",
-    "setup": "weeks to launch",
-    "custom": "for the intro call"
+    "setup": "weeks to your new website"
   },
   "problem": {
     "badge": "Sound familiar?",
@@ -421,7 +419,7 @@
       },
       {
         "title": "Joint session",
-        "desc": "If it's a fit, we schedule a video session and go through your workflows in detail."
+        "desc": "If it's a fit, we schedule a session and go through your workflows in detail. Usually by video, and when it's worth it, I come to you."
       },
       {
         "title": "Quote",

@@ -10,7 +10,6 @@ import {
   Palette,
   Headphones,
   Clock,
-  Zap,
   CheckCircle2,
   X,
   Linkedin,
@@ -486,13 +485,11 @@ export default function LandingPage() {
           statsFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
         }`}
       >
-        <div className="max-w-5xl mx-auto">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div className="max-w-3xl mx-auto">
+          <div className="grid grid-cols-2 gap-8">
             {[
-              { ref: null, value: 1, labelKey: 'stats.faster', icon: Zap },
               { ref: null, value: 5, labelKey: 'stats.projects', icon: Sparkles },
-              { ref: null, value: '2–4', labelKey: 'stats.setup', icon: Clock },
-              { ref: null, value: '0 €', labelKey: 'stats.custom', icon: CheckCircle2 }
+              { ref: null, value: '2–4', labelKey: 'stats.setup', icon: Clock }
             ].map((stat, i) => (
               <div 
                 key={i} 

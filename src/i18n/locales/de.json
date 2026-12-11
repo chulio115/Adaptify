@@ -24,10 +24,8 @@
     ]
   },
   "stats": {
-    "faster": "Ansprechpartner für alles",
     "projects": "Projekte gebaut",
-    "setup": "Wochen bis zum Start",
-    "custom": "für das Erstgespräch"
+    "setup": "Wochen bis zur neuen Website"
   },
   "problem": {
     "badge": "Das Problem",
@@ -421,7 +419,7 @@
       },
       {
         "title": "Gemeinsame Session",
-        "desc": "Wenn es passt, vereinbaren wir einen festen Termin per Video und gehen Ihre Abläufe im Detail durch."
+        "desc": "Wenn es passt, vereinbaren wir einen festen Termin und gehen Ihre Abläufe im Detail durch. Meist per Video, und wenn es sich lohnt, komme ich zu Ihnen."
       },
       {
         "title": "Angebot",

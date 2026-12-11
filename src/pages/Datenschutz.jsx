@@ -99,41 +99,31 @@ export default function Datenschutz() {
               </p>
             </section>
 
-            {/* 4. Cookies */}
+            {/* 4. Cookies und Speicherung im Browser */}
             <section>
-              <h2 className="text-2xl font-semibold text-white mb-4">4. Cookies</h2>
+              <h2 className="text-2xl font-semibold text-white mb-4">4. Cookies und Speicherung im Browser</h2>
               <p>
-                Unsere Website verwendet Cookies und vergleichbare Technologien (z.B. localStorage). 
-                Cookies sind kleine Textdateien, die auf Ihrem Endgerät gespeichert werden und die 
-                Ihr Browser speichert.
+                Diese Website setzt keine Cookies. Wir nutzen keine Tracking- oder Marketing-Dienste
+                und keine Webanalyse (z.B. Google Analytics, Facebook Pixel, Matomo, Plausible).
               </p>
-              <h3 className="text-lg font-semibold text-white mt-6 mb-3">Technisch notwendige Cookies</h3>
+              <h3 className="text-lg font-semibold text-white mt-6 mb-3">Ihre Einstellungen</h3>
               <p>
-                Wir setzen technisch notwendige Cookies ein, um unsere Website nutzerfreundlicher zu 
-                gestalten. Einige Elemente unserer Website erfordern es, dass der aufrufende Browser 
-                auch nach einem Seitenwechsel identifiziert werden kann.
+                Wenn Sie selbst die Sprache (Deutsch/Englisch) oder die Darstellung (hell/dunkel)
+                umstellen, speichern wir diese Wahl im lokalen Speicher Ihres Browsers (localStorage),
+                damit sie beim nächsten Besuch erhalten bleibt. Gespeichert wird nur die gewählte
+                Einstellung, keine personenbezogenen Daten. Die Daten bleiben auf Ihrem Gerät und
+                werden nicht an uns übertragen.
               </p>
-              <ul className="list-disc list-inside space-y-2 ml-4 mt-4">
-                <li>Speicherung Ihrer Cookie-Einwilligung (akzeptiert / abgelehnt)</li>
-                <li>Speicherung Ihrer Spracheinstellung (z.B. Deutsch/Englisch)</li>
-                <li>Speicherung Ihrer Theme-Einstellung (Hell-/Dunkelmodus)</li>
-              </ul>
               <p className="mt-4">
-                Wir setzen keine Tracking- oder Marketing-Cookies ein und nutzen keine Webanalyse-
-                Dienste (z.B. Google Analytics, Facebook Pixel, Matomo, Plausible).
+                Diese Speicherung ist unbedingt erforderlich, um die von Ihnen ausdrücklich gewünschte
+                Einstellung bereitzustellen (§ 25 Abs. 2 Nr. 2 TDDDG). Eine Einwilligung ist dafür
+                nicht erforderlich.
               </p>
-              <h3 className="text-lg font-semibold text-white mt-6 mb-3">Cookie-Einstellungen</h3>
+              <h3 className="text-lg font-semibold text-white mt-6 mb-3">Löschen</h3>
               <p>
-                Wir speichern Ihre Cookie-Präferenz (Zustimmung oder Ablehnung) sowie bestimmte 
-                Komfort-Einstellungen (Sprache und Theme) in Ihrem Browser (localStorage), um Ihnen 
-                bei zukünftigen Besuchen die passenden Einstellungen anzuzeigen und das Cookie-Banner 
-                nicht erneut einblenden zu müssen.
-              </p>
-              <h3 className="text-lg font-semibold text-white mt-6 mb-3">Widerspruch und Opt-Out</h3>
-              <p>
-                Sie können Ihren Browser so einstellen, dass Sie über das Setzen von Cookies 
-                informiert werden und Cookies nur im Einzelfall erlauben. Bei der Deaktivierung 
-                von Cookies kann die Funktionalität unserer Website eingeschränkt sein.
+                Sie können die gespeicherten Einstellungen jederzeit über die Einstellungen Ihres
+                Browsers löschen (Websitedaten bzw. Cookies und andere Websitedaten). Die Website
+                funktioniert danach unverändert, sie zeigt dann wieder die Standard-Einstellungen.
               </p>
             </section>
 
