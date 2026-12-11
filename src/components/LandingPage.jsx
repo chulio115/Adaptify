@@ -73,7 +73,6 @@ export default function LandingPage() {
   const servicesFade = useFadeIn();
   const techFade = useFadeIn();
   const projectsFade = useFadeIn();
-  const statsFade = useFadeIn();
   const processFade = useFadeIn();
   const ctaFade = useFadeIn();
 
@@ -477,39 +476,6 @@ export default function LandingPage() {
       <Divider />
 
       {/* ═══════════════════════════════════════════════════════════════
-          STATS - Animated counters
-      ═══════════════════════════════════════════════════════════════ */}
-      <section 
-        ref={statsFade.ref}
-        className={`py-10 md:py-16 px-6 transition-all duration-1000 delay-200 ${
-          statsFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
-        }`}
-      >
-        <div className="max-w-3xl mx-auto">
-          <div className="grid grid-cols-2 gap-8">
-            {[
-              { ref: null, value: 5, labelKey: 'stats.projects', icon: Sparkles },
-              { ref: null, value: '2–4', labelKey: 'stats.setup', icon: Clock }
-            ].map((stat, i) => (
-              <div 
-                key={i} 
-                ref={stat.ref}
-                className="text-center group"
-              >
-                <stat.icon className="w-8 h-8 mx-auto mb-4 text-brand" strokeWidth={1.5} />
-                <div className="text-4xl md:text-5xl font-bold mb-2 text-fg">
-                  {stat.prefix}{stat.value}{stat.suffix}
-                </div>
-                <div className="text-gray-500 text-sm uppercase tracking-wider">{t(stat.labelKey)}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <Divider />
-
-      {/* ═══════════════════════════════════════════════════════════════
           TECH STACK - The showstopper (NEW!)
       ═══════════════════════════════════════════════════════════════ */}
       <section 
@@ -622,74 +588,6 @@ export default function LandingPage() {
                 logoWrapperClass: 'w-20 h-20 rounded-full bg-ink border-line',
                 logoInnerClass: 'w-16 h-16 rounded-full overflow-hidden ring-1 ring-white/10 bg-[#001D3D]',
                 logoImageClass: 'w-full h-full object-cover'
-              },
-              {
-                badgeKey: 'about.cases.showcase',
-                url: 'https://biss-app.netlify.app',
-                logoSrc: '/project-logos/biss-logo.png',
-                titleKey: 'about.cases.biss.title',
-                industryKey: 'about.cases.biss.industry',
-                resultKey: 'about.cases.biss.result',
-                descKey: 'about.cases.biss.desc',
-                metricsKeys: [
-                  'about.cases.biss.metrics.fangindex',
-                  'about.cases.biss.metrics.offline',
-                  'about.cases.biss.metrics.waters'
-                ],
-                logoWrapperClass: 'w-20 h-20 rounded-full bg-ink border-line',
-                logoInnerClass: 'w-16 h-16 rounded-full overflow-hidden ring-1 ring-white/10 bg-[#2db7e6]',
-                logoImageClass: 'w-full h-full object-cover scale-[1.18]'
-              },
-              {
-                badgeKey: 'about.cases.showcase',
-                url: 'https://spotmap115.netlify.app',
-                logoSrc: '/project-logos/spotmap_app_icon.svg',
-                titleKey: 'about.cases.spotmap.title',
-                industryKey: 'about.cases.spotmap.industry',
-                resultKey: 'about.cases.spotmap.result',
-                descKey: 'about.cases.spotmap.desc',
-                metricsKeys: [
-                  'about.cases.spotmap.metrics.categories',
-                  'about.cases.spotmap.metrics.darkmode',
-                  'about.cases.spotmap.metrics.auth'
-                ],
-                logoWrapperClass: 'w-20 h-20 rounded-full bg-ink border-line',
-                logoInnerClass: 'w-16 h-16 rounded-full overflow-hidden ring-1 ring-line bg-white/5 flex items-center justify-center',
-                logoImageClass: 'w-10 h-10 object-contain'
-              },
-              {
-                badgeKey: 'about.cases.showcase',
-                url: 'https://chuliobanking.netlify.app',
-                logoSrc: '/project-logos/haushalt_app_icon_v3.svg',
-                titleKey: 'about.cases.haushalt.title',
-                industryKey: 'about.cases.haushalt.industry',
-                resultKey: 'about.cases.haushalt.result',
-                descKey: 'about.cases.haushalt.desc',
-                metricsKeys: [
-                  'about.cases.haushalt.metrics.charts',
-                  'about.cases.haushalt.metrics.fuel',
-                  'about.cases.haushalt.metrics.photo'
-                ],
-                logoWrapperClass: 'w-20 h-20 rounded-full bg-ink border-line',
-                logoInnerClass: 'w-16 h-16 rounded-full overflow-hidden ring-1 ring-line bg-white/5 flex items-center justify-center',
-                logoImageClass: 'w-10 h-10 object-contain'
-              },
-              {
-                badgeKey: 'about.cases.showcase',
-                url: 'https://financemarket.netlify.app/app',
-                logoSrc: '/project-logos/congress_tracker_app_icon.svg',
-                titleKey: 'about.cases.congress.title',
-                industryKey: 'about.cases.congress.industry',
-                resultKey: 'about.cases.congress.result',
-                descKey: 'about.cases.congress.desc',
-                metricsKeys: [
-                  'about.cases.congress.metrics.nextjs',
-                  'about.cases.congress.metrics.prisma',
-                  'about.cases.congress.metrics.charts'
-                ],
-                logoWrapperClass: 'w-20 h-20 rounded-full bg-ink border-line',
-                logoInnerClass: 'w-16 h-16 rounded-full overflow-hidden ring-1 ring-line bg-white/5 flex items-center justify-center',
-                logoImageClass: 'w-10 h-10 object-contain'
               }
             ].map((project, i) => (
               <div
@@ -735,18 +633,20 @@ export default function LandingPage() {
               </div>
             ))}
 
-            <div className="relative rounded-3xl p-8 border border-dashed border-line flex flex-col items-center justify-center text-center xl:col-span-1 md:col-span-2 xl:col-span-1">
-              <Sparkles className="w-10 h-10 text-brand-2 mb-4" strokeWidth={1.5} />
-              <h3 className="text-xl font-bold mb-3">{t('about.cases.yourProject.title')}</h3>
-              <p className="text-gray-400 text-sm mb-6 max-w-xs">{t('about.cases.yourProject.desc')}</p>
-              <button
-                onClick={() => setModalOpen(true)}
-                className="inline-flex items-center gap-2 btn-primary px-6 py-3 text-sm"
+            {['client', 'app'].map((key) => (
+              <div
+                key={key}
+                className="relative rounded-3xl p-8 border border-dashed border-line flex flex-col justify-center"
               >
-                {t('cta.button')}
-                <ArrowRight className="w-4 h-4" />
-              </button>
-            </div>
+                <div className="absolute -top-3 left-6 px-3 py-1 bg-surface border border-line text-gray-400 text-xs font-semibold rounded-full">
+                  {t('about.cases.upcoming.badge')}
+                </div>
+                <Clock className="w-8 h-8 text-brand-2 mb-5" strokeWidth={1.5} aria-hidden="true" />
+                <p className="text-xs text-gray-500 uppercase tracking-wider mb-2">{t(`about.cases.upcoming.${key}.kicker`)}</p>
+                <h3 className="text-xl font-bold mb-3">{t('about.cases.upcoming.title')}</h3>
+                <p className="text-gray-400 text-sm leading-relaxed">{t(`about.cases.upcoming.${key}.desc`)}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>

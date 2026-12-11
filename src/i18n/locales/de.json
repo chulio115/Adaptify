@@ -23,10 +23,6 @@
       "Auch nach dem Start da"
     ]
   },
-  "stats": {
-    "projects": "Projekte gebaut",
-    "setup": "Wochen bis zur neuen Website"
-  },
   "problem": {
     "badge": "Das Problem",
     "title": "Kommt Ihnen das bekannt vor?",
@@ -325,8 +321,8 @@
     },
     "cases": {
       "badge": "Projekte",
-      "title": "Was ich bisher gebaut habe",
-      "subtitle": "Fünf Projekte, Kundenarbeit und eigene Entwicklungen. Hier sehen Sie, wie ich arbeite.",
+      "title": "Woran ich arbeite",
+      "subtitle": "Ein Kundenprojekt kurz vor dem Start und zwei weitere in Arbeit. Sobald sie live sind, zeige ich sie hier.",
       "showcase": "Showcase",
       "customerProject": "Kundenprojekt",
       "easyLiving": {
@@ -364,31 +360,17 @@
           "auth": "Anmeldung ohne Passwort"
         }
       },
-      "haushalt": {
-        "title": "Haushaltsapp",
-        "industry": "Personal Finance",
-        "result": "Finanzen übersichtlich managen",
-        "desc": "Persönliche Finanz-App fürs Handy. Monatsübersichten, Diagramme und auf allen Geräten synchron.",
-        "metrics": {
-          "charts": "Diagramme für Ein- und Ausgaben",
-          "fuel": "Tankpreise per Foto erfassen",
-          "photo": "Quittungen per Foto"
+      "upcoming": {
+        "badge": "In Arbeit",
+        "title": "Bald hier zu sehen",
+        "client": {
+          "kicker": "Kundenprojekt",
+          "desc": "Eine neue Website für einen Betrieb aus der Region. Ich zeige sie, sobald sie live ist und der Kunde zugestimmt hat."
+        },
+        "app": {
+          "kicker": "Eigene App",
+          "desc": "Eine App aus eigener Entwicklung, die ich gerade überarbeite. Sie kommt hierher, wenn sie fertig ist."
         }
-      },
-      "congress": {
-        "title": "Market Movers & Congress Tracker",
-        "industry": "Data & Analytics",
-        "result": "Congress-Tracking & Marktanalyse",
-        "desc": "Web-App, die Abstimmungen im US-Kongress verfolgt und mit Marktdaten in Diagrammen verbindet.",
-        "metrics": {
-          "nextjs": "Moderne Web-App",
-          "prisma": "Eigene Datenbank",
-          "charts": "Interaktive Diagramme"
-        }
-      },
-      "yourProject": {
-        "title": "Ihr Projekt könnte hier stehen",
-        "desc": "Schauen wir in 30 Minuten, was bei Ihnen möglich ist."
       }
     },
     "quote": {
@@ -427,7 +409,7 @@
       },
       {
         "title": "Umsetzung",
-        "desc": "Ich baue, Sie sehen und testen die Zwischenstände. Nichts geht live, bevor Sie es freigeben."
+        "desc": "Ich baue, Sie sehen und testen die Zwischenstände. Eine Website steht meist nach 2 bis 4 Wochen. Nichts geht live, bevor Sie es freigeben."
       },
       {
         "title": "Pflege",

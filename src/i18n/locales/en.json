@@ -23,10 +23,6 @@
       "Still here after launch"
     ]
   },
-  "stats": {
-    "projects": "projects built",
-    "setup": "weeks to your new website"
-  },
   "problem": {
     "badge": "Sound familiar?",
     "title": "Does this sound familiar?",
@@ -325,8 +321,8 @@
     },
     "cases": {
       "badge": "Projects",
-      "title": "What I've built so far",
-      "subtitle": "Five projects, client work and my own builds. This is how I work.",
+      "title": "What I'm working on",
+      "subtitle": "One client project about to launch and two more in progress. I'll show them here once they're live.",
       "showcase": "Showcase",
       "customerProject": "Client Project",
       "easyLiving": {
@@ -364,31 +360,17 @@
           "auth": "Magic Link authentication"
         }
       },
-      "haushalt": {
-        "title": "Household Budget App",
-        "industry": "Personal Finance",
-        "result": "Manage finances clearly",
-        "desc": "Personal finance app as PWA with Neon PostgreSQL – monthly overviews, donut charts and multi-device sync.",
-        "metrics": {
-          "charts": "Donut charts for income/expenses",
-          "fuel": "Fuel price tracker with OCR",
-          "photo": "Photo upload for receipts"
+      "upcoming": {
+        "badge": "In progress",
+        "title": "Coming soon",
+        "client": {
+          "kicker": "Client project",
+          "desc": "A new website for a local business. I'll show it once it's live and the client has agreed."
+        },
+        "app": {
+          "kicker": "Own app",
+          "desc": "An app I developed myself and am currently reworking. It will appear here once it's ready."
         }
-      },
-      "congress": {
-        "title": "Market Movers & Congress Tracker",
-        "industry": "Data & Analytics",
-        "result": "Congress tracking & market analysis",
-        "desc": "Next.js app with Prisma and Supabase for tracking Congressional Votes and market analysis with charts.",
-        "metrics": {
-          "nextjs": "Next.js 16 with App Router",
-          "prisma": "Prisma ORM with PostgreSQL",
-          "charts": "Recharts for data visualization"
-        }
-      },
-      "yourProject": {
-        "title": "Your project could be here",
-        "desc": "Let's take 30 minutes and see what's possible for you."
       }
     },
     "quote": {
@@ -427,7 +409,7 @@
       },
       {
         "title": "Build",
-        "desc": "I build, you see and test the work in progress. Nothing goes live until you approve it."
+        "desc": "I build, you see and test the work in progress. A website is usually ready in 2 to 4 weeks. Nothing goes live until you approve it."
       },
       {
         "title": "Care",
