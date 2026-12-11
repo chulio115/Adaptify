@@ -656,7 +656,7 @@ export default function LandingPage() {
                 badgeKey: 'about.cases.showcase',
                 customerBadgeKey: 'about.cases.customerProject',
                 url: 'http://64.226.99.73',
-                logoSrc: '/project-logos/easy-living-favicon.ico',
+                logoSrc: '/project-logos/easy-living-modern-icon.svg',
                 titleKey: 'about.cases.easyLiving.title',
                 industryKey: 'about.cases.easyLiving.industry',
                 resultKey: 'about.cases.easyLiving.result',
@@ -667,8 +667,8 @@ export default function LandingPage() {
                   'about.cases.easyLiving.metrics.seo'
                 ],
                 logoWrapperClass: 'w-20 h-20 rounded-full bg-ink border-line',
-                logoInnerClass: 'w-16 h-16 rounded-full overflow-hidden ring-1 ring-line bg-white/5 flex items-center justify-center',
-                logoImageClass: 'w-[3.75rem] h-[3.75rem] object-contain'
+                logoInnerClass: 'w-16 h-16 rounded-full overflow-hidden ring-1 ring-white/10 bg-[#001D3D]',
+                logoImageClass: 'w-full h-full object-cover'
               },
               {
                 badgeKey: 'about.cases.showcase',

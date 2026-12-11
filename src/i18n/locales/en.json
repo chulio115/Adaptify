@@ -201,7 +201,67 @@
     "hero": {
       "title": "I'm Julius.",
       "titleHighlight": "I get small businesses digitally fit.",
-      "subtitle": "I saw with my father what it's like when day-to-day work leaves no time for digital things. So I take care of it for you. No jargon, no overpriced quotes."
+      "subtitle": "Since 2023, digitalisation has been my day job, at a software company in Hamburg. With my father I saw how much small businesses need exactly that, and how little time they have for it. So I take care of it for you. No jargon, and a clear price up front."
+    },
+    "expertise": {
+      "badge": "What I bring",
+      "title": "Digitalisation is my profession.",
+      "subtitle": "In my day job at a software company for the housing industry, I make sure teams work well together and processes run smoothly. I bring that know-how to you, at the size that fits your business.",
+      "cards": {
+        "process": {
+          "title": "Understand first, then build",
+          "desc": "As a Scrum Master and now Agile Master, I support teams that build software. I know how to turn a vague idea into clear steps, with results you see early."
+        },
+        "automation": {
+          "title": "Automation is my everyday work",
+          "desc": "As an Atlassian admin, I run Jira and Confluence across the whole company and automate workflows and processes. I do the same for you, with tools that suit a small business."
+        },
+        "explain": {
+          "title": "Explaining tech in plain words",
+          "desc": "Two years of senior customer support at Apple, now community manager: I'm used to explaining technology so that anyone can follow."
+        },
+        "practice": {
+          "title": "I know businesses from the inside",
+          "desc": "I'm a trained chef, and I founded and chaired the esports club Unleashed Gaming in Lüneburg. I know what work under time pressure looks like and what it takes to build something from scratch."
+        }
+      },
+      "ai": "I build with modern AI tools. That makes me fast and keeps your costs low. What gets built, and whether it holds up in daily work, is decided by my experience.",
+      "timeline": {
+        "title": "My background",
+        "items": [
+          {
+            "when": "since 2026",
+            "what": "Agile Master and Community Manager",
+            "where": "Software company for the housing industry, Hamburg"
+          },
+          {
+            "when": "since 2025",
+            "what": "Atlassian Admin",
+            "where": "same company"
+          },
+          {
+            "when": "since 2023",
+            "what": "Scrum Master",
+            "where": "same company"
+          },
+          {
+            "when": "2022 – 2023",
+            "what": "Scrum Master trainee",
+            "where": "karriere tutor"
+          },
+          {
+            "when": "2019 – 2021",
+            "what": "Senior Customer Support",
+            "where": "Apple"
+          },
+          {
+            "when": "before",
+            "what": "Training and work as a chef",
+            "where": ""
+          }
+        ],
+        "linkedin": "My LinkedIn profile"
+      }
     },
     "reality": {
       "badge": "Reality Check",
@@ -264,8 +324,8 @@
       },
       "solution": {
         "title": "The Solution",
-        "text1Bold": "So in 2025 I did it for him.",
-        "text1": "A completely new website: real-time booking calendar, automatic emails, easy to read on a phone and easy to find on Google.",
+        "text1Bold": "So in 2025 I started rebuilding it for him.",
+        "text1": "A completely new website: trips with online requests, automatic emails, an admin where he manages his dates himself, and easy to read on a phone.",
         "text2": "Everything he needed – without having to touch a single line of code himself."
       },
       "realization": {
@@ -305,14 +365,15 @@
       "title": "The person behind Adaptify",
       "subtitle": "No anonymous agency. One contact who knows your business.",
       "julius": {
-        "role": "Founder, consulting & development",
-        "quote": "My father built a catamaran with his own hands. But when it came to his website, he was stuck. That shouldn't happen. That's exactly why Adaptify exists.",
+        "role": "Founder · consulting, development & automation",
+        "quote": "In my job I digitalise processes for an entire company. With my father I saw that small businesses need exactly that too, just at their size. That's why Adaptify exists.",
         "skills": {
           "react": "Websites & apps",
-          "node": "AI",
-          "automation": "Automation",
-          "atlassian": "Project planning"
-        }
+          "node": "AI in daily work",
+          "automation": "Processes & automation",
+          "atlassian": "Agile project management"
+        },
+        "linkedin": "LinkedIn profile"
       },
       "hiring": {
         "badge": "Join in",
@@ -332,12 +393,12 @@
         "brandShort": "Easy Living",
         "title": "Easy Living Catamaran",
         "industry": "Charter & Tourism",
-        "result": "Relaunch for visibility & trust",
-        "desc": "A modern website for a hand-built catamaran with clear offer structure, strong imagery and a professional presence for charter and tourism.",
+        "result": "New website with requests and dates",
+        "desc": "A new presence for a self-built catamaran in Travemünde. Guests request trips online, the skipper confirms and manages his own dates. Plus a new logo and brand colours. Launch is in preparation.",
         "metrics": {
-          "tours": "Offers & tours structured clearly",
-          "gallery": "Gallery & storytelling",
-          "seo": "SEO-optimized"
+          "tours": "Request in three steps",
+          "gallery": "Dates managed by the owner",
+          "seo": "New logo & brand colours"
         }
       },
       "biss": {

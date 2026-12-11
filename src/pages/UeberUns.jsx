@@ -15,7 +15,12 @@ import {
   Calendar,
   Compass,
   Ship,
-  Hammer
+  Hammer,
+  Workflow,
+  MessagesSquare,
+  ChefHat,
+  Linkedin,
+  ExternalLink
 } from 'lucide-react';
 import Logo from '../components/Logo';
 import Divider from '../components/Divider';
@@ -52,6 +57,7 @@ function useFadeIn() {
 export default function UeberUns() {
   const { t } = useTranslation();
   const heroFade = useFadeIn();
+  const expertiseFade = useFadeIn();
   const storyFade = useFadeIn();
   const missionFade = useFadeIn();
   const teamFade = useFadeIn();
@@ -143,6 +149,72 @@ export default function UeberUns() {
           </p>
         </div>
       </section>
+
+      <Divider />
+
+      {/* ERFAHRUNG */}
+      <section 
+        ref={expertiseFade.ref}
+        className={`py-10 md:py-16 px-6 transition-all duration-1000 delay-200 ${
+          expertiseFade.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
+        }`}
+      >
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-12 md:mb-16">
+            <span className="kicker mb-4 block">{t('about.expertise.badge')}</span>
+            <h2 className="text-2xl md:text-4xl font-bold mb-6">{t('about.expertise.title')}</h2>
+            <p className="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
+              {t('about.expertise.subtitle')}
+            </p>
+          </div>
+
+          <div className="grid lg:grid-cols-5 gap-6 lg:gap-8">
+            <div className="lg:col-span-3 grid sm:grid-cols-2 gap-6">
+              {[
+                { icon: Compass, key: 'process' },
+                { icon: Workflow, key: 'automation' },
+                { icon: MessagesSquare, key: 'explain' },
+                { icon: ChefHat, key: 'practice' }
+              ].map((card) => (
+                <div key={card.key} className="bg-surface border border-line rounded-3xl p-7 transition-colors duration-300 hover:border-brand/40 flex flex-col">
+                  <card.icon className="w-7 h-7 text-brand mb-5" strokeWidth={1.75} />
+                  <h3 className="text-lg font-semibold mb-3 leading-tight">{t(`about.expertise.cards.${card.key}.title`)}</h3>
+                  <p className="text-gray-400 text-sm leading-relaxed flex-1">{t(`about.expertise.cards.${card.key}.desc`)}</p>
+                </div>
+              ))}
+              <p className="sm:col-span-2 text-gray-300 leading-relaxed border-l-2 border-brand-2 pl-5 py-1">
+                {t('about.expertise.ai')}
+              </p>
+            </div>
+
+            <div className="lg:col-span-2 bg-surface border border-line rounded-3xl p-7 md:p-8 flex flex-col">
+              <h3 className="text-lg font-semibold mb-6">{t('about.expertise.timeline.title')}</h3>
+              <ol className="relative border-l border-line ml-1 space-y-6 flex-1">
+                {t('about.expertise.timeline.items', { returnObjects: true }).map((item, i) => (
+                  <li key={i} className="pl-6 relative">
+                    <span className={`absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full ${i === 0 ? 'bg-brand' : 'bg-line border border-gray-600'}`} />
+                    <p className="text-xs uppercase tracking-wider text-gray-500 mb-1">{item.when}</p>
+                    <p className="font-semibold leading-snug">{item.what}</p>
+                    {item.where && <p className="text-sm text-gray-400">{item.where}</p>}
+                  </li>
+                ))}
+              </ol>
+              <a
+                href="https://www.linkedin.com/in/julius-schulze-946789262/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-8 inline-flex items-center gap-2 text-sm text-cyan-400 hover:text-cyan-300 transition-colors"
+              >
+                <Linkedin className="w-4 h-4" />
+                {t('about.expertise.timeline.linkedin')}
+                <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <Divider />
 
       {/* STORY - Easy Living */}
       <section 
@@ -328,6 +400,15 @@ export default function UeberUns() {
                   <span key={j} className="text-xs px-3 py-1 rounded-full bg-white/5 border border-line text-gray-400">{skill}</span>
                 ))}
               </div>
+              <a
+                href="https://www.linkedin.com/in/julius-schulze-946789262/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-6 inline-flex items-center gap-2 text-sm text-cyan-400 hover:text-cyan-300 transition-colors"
+              >
+                <Linkedin className="w-4 h-4" />
+                {t('about.team.julius.linkedin')}
+              </a>
             </div>
             
             <div className="bg-surface border border-line rounded-3xl p-8">
