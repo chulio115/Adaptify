@@ -648,17 +648,33 @@ export default function LandingPage() {
                   <h3 id="lab-project-title" className="text-2xl font-bold mb-2 text-balance">{labProject.name}</h3>
                   <p className="text-cyan-400 font-semibold">{t('about.cases.lab.result')}</p>
                 </div>
-                <div className="shrink-0 w-20 h-20 rounded-full bg-ink border border-line flex items-center justify-center">
-                  <img
-                    src={labProject.logoSrc}
-                    alt=""
-                    width="56"
-                    height="56"
-                    loading="lazy"
-                    decoding="async"
-                    className="w-14 h-14"
-                  />
-                </div>
+                {(() => {
+                  const logo = (
+                    <img
+                      src={labProject.logoSrc}
+                      alt=""
+                      width="56"
+                      height="56"
+                      loading="lazy"
+                      decoding="async"
+                      className="w-14 h-14"
+                    />
+                  );
+                  const ring = 'shrink-0 w-20 h-20 rounded-full bg-ink border border-line flex items-center justify-center';
+                  return labProject.demoLive ? (
+                    <a
+                      href={labProject.siteUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={t('about.cases.lab.siteLabel', { name: labProject.name })}
+                      className={`${ring} transition-colors duration-200 hover:border-brand`}
+                    >
+                      {logo}
+                    </a>
+                  ) : (
+                    <div className={ring}>{logo}</div>
+                  );
+                })()}
               </div>
               <p className="text-gray-400 text-sm mb-6 leading-relaxed">{t('about.cases.lab.desc', { name: labProject.name })}</p>
               <ul className="space-y-2 mb-8">

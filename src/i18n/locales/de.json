@@ -351,7 +351,8 @@
         ],
         "demo": "Demo ansehen",
         "newTab": "(öffnet in neuem Tab)",
-        "demoSoon": "Demo folgt in Kürze"
+        "demoSoon": "Demo folgt in Kürze",
+        "siteLabel": "{{name}}: Website ansehen (öffnet in neuem Tab)"
       },
       "biss": {
         "title": "BISS App & Landing Page",
