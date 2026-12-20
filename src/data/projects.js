@@ -48,8 +48,8 @@ export const projects = [
     icon: 'sparkles',
     url: 'https://claudescc.netlify.app',
     cta: { href: 'https://claudescc.netlify.app', labelKey: 'projects.ctaView' },
-    // erst true, wenn das Impressum der Kreativecke live ist
-    linkLive: false,
+    // Impressum der Kreativecke live seit 2026-12-20
+    linkLive: true,
   },
   {
     id: 'anglerApp',
