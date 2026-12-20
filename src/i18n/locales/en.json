@@ -330,13 +330,17 @@
         "brandShort": "Easy Living",
         "title": "Easy Living Catamaran",
         "industry": "Charter & Tourism",
-        "result": "New website with requests and dates",
-        "desc": "A new presence for a self-built catamaran in Travemünde. Guests request trips online, the skipper confirms and manages his own dates. Plus a new logo and brand colours. Launch is in preparation.",
-        "metrics": {
-          "tours": "Request in three steps",
-          "gallery": "Dates managed by the owner",
-          "seo": "New logo & brand colours"
-        }
+        "result": "Website with booking requests and its own admin",
+        "desc": "A new presence for a self-built catamaran in Travemünde. Guests pick a trip and send their request in three steps. The skipper confirms requests in the admin, manages dates and sees open payments at a glance.",
+        "points": [
+          "Request in three steps: date, guests, contact",
+          "Admin with calendar, reservations and payment status",
+          "Prices calculated on the server, no double bookings",
+          "Customer data stored encrypted",
+          "New logo and brand colours"
+        ],
+        "status": "Launch for the 2027 season in preparation",
+        "siteLabel": "Easy Living: visit website (opens in a new tab)"
       },
       "lab": {
         "badge": "Lab · own project",
