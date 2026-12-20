@@ -322,7 +322,7 @@
     "cases": {
       "badge": "Projekte",
       "title": "Woran ich arbeite",
-      "subtitle": "Ein Kundenprojekt kurz vor dem Start und zwei weitere in Arbeit. Sobald sie live sind, zeige ich sie hier.",
+      "subtitle": "Ein Kundenprojekt kurz vor dem Start, eins in Arbeit und eine eigene App aus meinem Labor.",
       "showcase": "Showcase",
       "customerProject": "Kundenprojekt",
       "easyLiving": {
@@ -338,6 +338,21 @@
           "seo": "Neues Logo & Markenfarben"
         }
       },
+      "lab": {
+        "badge": "Labor · eigenes Projekt",
+        "industry": "Freizeit & Karten",
+        "result": "Private Karte für Freundeskreise und Paare",
+        "desc": "Mit {{name}} sammeln Freundeskreise ihre Lieblingsorte, und Paare stellen sich Missionen auf der Karte. Login nur mit Google, Einladung per Link. Daran zeige ich, wie ich Apps baue: sauber getestet, sparsam mit Daten und ohne laufende Kosten.",
+        "points": [
+          "Zwei Modi: Crew für Gruppen, Duo für zwei",
+          "Drei Karten-Looks: Klar, Neon-Nacht, Comic",
+          "Über 270 automatische Tests bei jeder Änderung",
+          "0 € Betrieb, komplett im kostenlosen Tarif"
+        ],
+        "demo": "Demo ansehen",
+        "newTab": "(öffnet in neuem Tab)",
+        "demoSoon": "Demo folgt in Kürze"
+      },
       "biss": {
         "title": "BISS App & Landing Page",
         "industry": "Outdoor & Consumer App",
@@ -349,27 +364,12 @@
           "waters": "200+ Gewässer im Fokus"
         }
       },
-      "spotmap": {
-        "title": "SpotMap",
-        "industry": "PWA & Social Mapping",
-        "result": "Private Spots mit Freunden teilen",
-        "desc": "Web-App fürs Handy, mit der Freunde ihre geheimen Lieblingsorte teilen. Mit interaktiver Karte, Kategorien und Anmeldung per E-Mail-Link.",
-        "metrics": {
-          "categories": "11 Kategorien mit Emoji-Markern",
-          "darkmode": "Dunkles Design",
-          "auth": "Anmeldung ohne Passwort"
-        }
-      },
       "upcoming": {
         "badge": "In Arbeit",
-        "title": "Bald hier zu sehen",
         "client": {
-          "kicker": "Kundenprojekt",
-          "desc": "Eine neue Website für einen Betrieb aus der Region. Ich zeige sie, sobald sie live ist und der Kunde zugestimmt hat."
-        },
-        "app": {
-          "kicker": "Eigene App",
-          "desc": "Eine App aus eigener Entwicklung, die ich gerade überarbeite. Sie kommt hierher, wenn sie fertig ist."
+          "kicker": "Kundenprojekt · Hundetraining",
+          "title": "Website für eine mobile Hundetrainerin",
+          "desc": "Ein neuer Auftritt für eine Hundetrainerin aus der Region, mit Angeboten, Einsatzgebiet und Kontaktformular. Ich zeige die Seite, sobald sie live ist und die Kundin zugestimmt hat."
         }
       }
     },
