@@ -25,6 +25,7 @@ import {
 import Logo from './Logo';
 import Divider from './Divider';
 import { toolGroups } from '../data/toolIcons';
+import { labProject } from '../data/labProjects';
 import ThemeToggle from './ThemeToggle';
 import LanguageToggle from './LanguageToggle';
 import { useTranslation } from 'react-i18next';
@@ -633,20 +634,71 @@ export default function LandingPage() {
               </div>
             ))}
 
-            {['client', 'app'].map((key) => (
-              <div
-                key={key}
-                className="relative rounded-3xl p-8 border border-dashed border-line flex flex-col justify-center"
-              >
-                <div className="absolute -top-3 left-6 px-3 py-1 bg-surface border border-line text-gray-400 text-xs font-semibold rounded-full">
-                  {t('about.cases.upcoming.badge')}
-                </div>
-                <Clock className="w-8 h-8 text-brand-2 mb-5" strokeWidth={1.5} aria-hidden="true" />
-                <p className="text-xs text-gray-500 uppercase tracking-wider mb-2">{t(`about.cases.upcoming.${key}.kicker`)}</p>
-                <h3 className="text-xl font-bold mb-3">{t('about.cases.upcoming.title')}</h3>
-                <p className="text-gray-400 text-sm leading-relaxed">{t(`about.cases.upcoming.${key}.desc`)}</p>
+            {/* Labor: eigenes Projekt, keine Kundenreferenz. Name und Demo-Schalter in src/data/labProjects.js */}
+            <article
+              aria-labelledby="lab-project-title"
+              className="relative rounded-3xl p-8 border border-line bg-surface flex flex-col"
+            >
+              <div className="absolute -top-3 left-6 px-3 py-1 bg-surface border border-brand-2/50 text-brand-2 text-xs font-semibold rounded-full">
+                {t('about.cases.lab.badge')}
               </div>
-            ))}
+              <div className="flex items-start justify-between gap-6 mb-6">
+                <div className="min-w-0">
+                  <p className="text-xs text-gray-500 uppercase tracking-wider mb-2">{t('about.cases.lab.industry')}</p>
+                  <h3 id="lab-project-title" className="text-2xl font-bold mb-2 text-balance">{labProject.name}</h3>
+                  <p className="text-cyan-400 font-semibold">{t('about.cases.lab.result')}</p>
+                </div>
+                <div className="shrink-0 w-20 h-20 rounded-full bg-ink border border-line flex items-center justify-center">
+                  <img
+                    src={labProject.logoSrc}
+                    alt=""
+                    width="56"
+                    height="56"
+                    loading="lazy"
+                    decoding="async"
+                    className="w-14 h-14"
+                  />
+                </div>
+              </div>
+              <p className="text-gray-400 text-sm mb-6 leading-relaxed">{t('about.cases.lab.desc', { name: labProject.name })}</p>
+              <ul className="space-y-2 mb-8">
+                {t('about.cases.lab.points', { returnObjects: true }).map((point) => (
+                  <li key={point} className="flex items-start gap-2 text-sm text-gray-300">
+                    <CheckCircle2 className="w-4 h-4 mt-0.5 shrink-0 text-cyan-400" aria-hidden="true" />
+                    {point}
+                  </li>
+                ))}
+              </ul>
+              <div className="mt-auto">
+                {labProject.demoLive ? (
+                  <a
+                    href={labProject.demoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-secondary px-5 py-2.5 text-sm"
+                  >
+                    {t('about.cases.lab.demo')}
+                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                    <span className="sr-only">{t('about.cases.lab.newTab')}</span>
+                  </a>
+                ) : (
+                  <p className="inline-flex items-center gap-2 text-sm text-gray-500">
+                    <Clock className="w-4 h-4" aria-hidden="true" />
+                    {t('about.cases.lab.demoSoon')}
+                  </p>
+                )}
+              </div>
+            </article>
+
+            <div className="relative rounded-3xl p-8 border border-dashed border-line flex flex-col justify-center">
+              <div className="absolute -top-3 left-6 px-3 py-1 bg-surface border border-line text-gray-400 text-xs font-semibold rounded-full">
+                {t('about.cases.upcoming.badge')}
+              </div>
+              <Clock className="w-8 h-8 text-brand-2 mb-5" strokeWidth={1.5} aria-hidden="true" />
+              <p className="text-xs text-gray-500 uppercase tracking-wider mb-2">{t('about.cases.upcoming.client.kicker')}</p>
+              <h3 className="text-xl font-bold mb-3">{t('about.cases.upcoming.client.title')}</h3>
+              <p className="text-gray-400 text-sm leading-relaxed">{t('about.cases.upcoming.client.desc')}</p>
+            </div>
           </div>
         </div>
       </section>

@@ -322,7 +322,7 @@
     "cases": {
       "badge": "Projects",
       "title": "What I'm working on",
-      "subtitle": "One client project about to launch and two more in progress. I'll show them here once they're live.",
+      "subtitle": "One client project about to launch, one in progress and an app of my own from my lab.",
       "showcase": "Showcase",
       "customerProject": "Client Project",
       "easyLiving": {
@@ -338,6 +338,21 @@
           "seo": "New logo & brand colours"
         }
       },
+      "lab": {
+        "badge": "Lab · own project",
+        "industry": "Leisure & maps",
+        "result": "A private map for friends and couples",
+        "desc": "With {{name}}, groups of friends collect their favourite places and couples set each other missions on the map. Google sign-in only, invites by link. It shows how I build apps: properly tested, sparing with data and with no running costs.",
+        "points": [
+          "Two modes: Crew for groups, Duo for two",
+          "Three map looks: Clear, Neon Night, Comic",
+          "More than 270 automated tests on every change",
+          "€0 to run, entirely on free tiers"
+        ],
+        "demo": "View demo",
+        "newTab": "(opens in a new tab)",
+        "demoSoon": "Demo coming soon"
+      },
       "biss": {
         "title": "BISS App & Landing Page",
         "industry": "Outdoor & Consumer App",
@@ -349,27 +364,12 @@
           "waters": "200+ waters in focus"
         }
       },
-      "spotmap": {
-        "title": "SpotMap",
-        "industry": "PWA & Social Mapping",
-        "result": "Share private spots with friends",
-        "desc": "Progressive Web App for sharing secret spots with friends – with interactive map, categories and Magic Link auth.",
-        "metrics": {
-          "categories": "11 categories with emoji markers",
-          "darkmode": "Dark Mode design",
-          "auth": "Magic Link authentication"
-        }
-      },
       "upcoming": {
         "badge": "In progress",
-        "title": "Coming soon",
         "client": {
-          "kicker": "Client project",
-          "desc": "A new website for a local business. I'll show it once it's live and the client has agreed."
-        },
-        "app": {
-          "kicker": "Own app",
-          "desc": "An app I developed myself and am currently reworking. It will appear here once it's ready."
+          "kicker": "Client project · Dog training",
+          "title": "Website for a mobile dog trainer",
+          "desc": "A new presence for a local dog trainer, with services, service area and a contact form. I'll show it once it's live and the client has agreed."
         }
       }
     },
