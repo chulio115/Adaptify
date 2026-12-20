@@ -571,68 +571,72 @@ export default function LandingPage() {
           </div>
 
           <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
-            {[
-              {
-                badgeKey: 'about.cases.showcase',
-                customerBadgeKey: 'about.cases.customerProject',
-                url: 'http://64.226.99.73',
-                logoSrc: '/project-logos/easy-living-modern-icon.svg',
-                titleKey: 'about.cases.easyLiving.title',
-                industryKey: 'about.cases.easyLiving.industry',
-                resultKey: 'about.cases.easyLiving.result',
-                descKey: 'about.cases.easyLiving.desc',
-                metricsKeys: [
-                  'about.cases.easyLiving.metrics.tours',
-                  'about.cases.easyLiving.metrics.gallery',
-                  'about.cases.easyLiving.metrics.seo'
-                ],
-                logoWrapperClass: 'w-20 h-20 rounded-full bg-ink border-line',
-                logoInnerClass: 'w-16 h-16 rounded-full overflow-hidden ring-1 ring-white/10 bg-[#001D3D]',
-                logoImageClass: 'w-full h-full object-cover'
-              }
-            ].map((project, i) => (
-              <div
-                key={i}
-                className="relative rounded-3xl p-8 border border-line bg-surface"
-              >
-                <div className="absolute -top-3 left-6 flex gap-2">
-                  <div className="px-3 py-1 bg-brand text-brand-on text-xs font-semibold rounded-full">
-                    {t(project.badgeKey)}
-                  </div>
-                  {project.customerBadgeKey && (
+            {/* Easy Living: Link erst setzen, wenn die Seite unter eigener Domain mit HTTPS und Impressum läuft */}
+            {(() => {
+              const easyLivingUrl = null; // später z. B. 'https://katamaran-easy-living.de'
+              const ring = 'shrink-0 w-20 h-20 rounded-full bg-ink border border-line flex items-center justify-center';
+              const logo = (
+                <div className="w-16 h-16 rounded-full overflow-hidden ring-1 ring-white/10 bg-[#001D3D]">
+                  <img
+                    src="/project-logos/easy-living-modern-icon.svg"
+                    alt=""
+                    width="64"
+                    height="64"
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+              );
+              return (
+                <article
+                  aria-labelledby="easy-living-title"
+                  className="relative rounded-3xl p-8 border border-line bg-surface flex flex-col"
+                >
+                  <div className="absolute -top-3 left-6 flex gap-2">
+                    <div className="px-3 py-1 bg-brand text-brand-on text-xs font-semibold rounded-full">
+                      {t('about.cases.showcase')}
+                    </div>
                     <div className="px-3 py-1 bg-surface border border-brand-2/50 text-brand-2 text-xs font-semibold rounded-full">
-                      {t(project.customerBadgeKey)}
+                      {t('about.cases.customerProject')}
                     </div>
-                  )}
-                </div>
-                <div className="flex items-start justify-between gap-6 mb-6">
-                  <div className="min-w-0">
-                    <p className="text-xs text-gray-500 uppercase tracking-wider mb-2">{t(project.industryKey)}</p>
-                    <h3 className="text-2xl font-bold mb-2 text-balance">{t(project.titleKey)}</h3>
-                    <p className="text-cyan-400 font-semibold">{t(project.resultKey)}</p>
                   </div>
-                  <a 
-                    href={project.url} 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                    className={`shrink-0 ${project.logoWrapperClass} border flex items-center justify-center transition-colors duration-200 hover:border-brand`}
-                  >
-                    <div className={project.logoInnerClass}>
-                      <img src={project.logoSrc} alt={t(project.titleKey)} className={project.logoImageClass} />
+                  <div className="flex items-start justify-between gap-6 mb-6">
+                    <div className="min-w-0">
+                      <p className="text-xs text-gray-500 uppercase tracking-wider mb-2">{t('about.cases.easyLiving.industry')}</p>
+                      <h3 id="easy-living-title" className="text-2xl font-bold mb-2 text-balance">{t('about.cases.easyLiving.title')}</h3>
+                      <p className="text-cyan-400 font-semibold">{t('about.cases.easyLiving.result')}</p>
                     </div>
-                  </a>
-                </div>
-                <p className="text-gray-400 text-sm mb-6 leading-relaxed">{t(project.descKey)}</p>
-                <div className="space-y-2">
-                  {project.metricsKeys.map((metric, index) => (
-                    <div key={index} className="flex items-center gap-2 text-sm text-gray-300">
-                      <CheckCircle2 className="w-4 h-4 text-cyan-400" />
-                      {t(metric)}
-                    </div>
-                  ))}
-                </div>
-              </div>
-            ))}
+                    {easyLivingUrl ? (
+                      <a
+                        href={easyLivingUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={t('about.cases.easyLiving.siteLabel')}
+                        className={`${ring} transition-colors duration-200 hover:border-brand`}
+                      >
+                        {logo}
+                      </a>
+                    ) : (
+                      <div className={ring}>{logo}</div>
+                    )}
+                  </div>
+                  <p className="text-gray-400 text-sm mb-6 leading-relaxed">{t('about.cases.easyLiving.desc')}</p>
+                  <ul className="space-y-2 mb-8">
+                    {t('about.cases.easyLiving.points', { returnObjects: true }).map((point) => (
+                      <li key={point} className="flex items-start gap-2 text-sm text-gray-300">
+                        <CheckCircle2 className="w-4 h-4 mt-0.5 shrink-0 text-cyan-400" aria-hidden="true" />
+                        {point}
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="mt-auto inline-flex items-center gap-2 text-sm text-gray-500">
+                    <Clock className="w-4 h-4" aria-hidden="true" />
+                    {t('about.cases.easyLiving.status')}
+                  </p>
+                </article>
+              );
+            })()}
 
             {/* Labor: eigenes Projekt, keine Kundenreferenz. Name und Demo-Schalter in src/data/labProjects.js */}
             <article

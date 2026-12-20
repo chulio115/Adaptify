@@ -330,13 +330,17 @@
         "brandShort": "Easy Living",
         "title": "Easy Living Katamaran",
         "industry": "Charter & Tourismus",
-        "result": "Neue Website mit Anfragen und Terminen",
-        "desc": "Neuer Auftritt für einen selbst gebauten Katamaran in Travemünde. Gäste fragen Törns online an, der Skipper bestätigt und pflegt seine Termine selbst. Dazu ein neues Logo und eigene Markenfarben. Der Start ist in Vorbereitung.",
-        "metrics": {
-          "tours": "Anfrage in drei Schritten",
-          "gallery": "Termine selbst pflegen",
-          "seo": "Neues Logo & Markenfarben"
-        }
+        "result": "Website mit Buchungsanfragen und eigenem Admin",
+        "desc": "Neuer Auftritt für einen selbst gebauten Katamaran in Travemünde. Gäste wählen einen Törn und schicken ihre Anfrage in drei Schritten. Der Skipper bestätigt im eigenen Admin, pflegt seine Termine und sieht offene Zahlungen auf einen Blick.",
+        "points": [
+          "Anfrage in drei Schritten: Termin, Personen, Kontakt",
+          "Admin mit Kalender, Reservierungen und Zahlungsstatus",
+          "Preis berechnet der Server, keine Doppelbuchungen",
+          "Kundendaten verschlüsselt gespeichert",
+          "Neues Logo und eigene Markenfarben"
+        ],
+        "status": "Start zur Saison 2027 in Vorbereitung",
+        "siteLabel": "Easy Living: Website ansehen (öffnet in neuem Tab)"
       },
       "lab": {
         "badge": "Labor · eigenes Projekt",
