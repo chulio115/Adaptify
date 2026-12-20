@@ -3,6 +3,7 @@
     "problem": "Problem",
     "services": "Services",
     "technology": "How I work",
+    "projects": "Projects",
     "about": "About me",
     "bookCall": "Free intro call",
     "backToHome": "Back to Home",
@@ -322,61 +323,7 @@
     "cases": {
       "badge": "Projects",
       "title": "What I'm working on",
-      "subtitle": "One client project about to launch, one in progress and an app of my own from my lab.",
-      "showcase": "Showcase",
-      "customerProject": "Client Project",
-      "easyLiving": {
-        "brandEyebrow": "Catamaran",
-        "brandShort": "Easy Living",
-        "title": "Easy Living Catamaran",
-        "industry": "Charter & Tourism",
-        "result": "Website with booking requests and its own admin",
-        "desc": "A new presence for a self-built catamaran in Travemünde. Guests pick a trip and send their request in three steps. The skipper confirms requests in the admin, manages dates and sees open payments at a glance.",
-        "points": [
-          "Request in three steps: date, guests, contact",
-          "Admin with calendar, reservations and payment status",
-          "Prices calculated on the server, no double bookings",
-          "Customer data stored encrypted",
-          "New logo and brand colours"
-        ],
-        "status": "Launch for the 2027 season in preparation",
-        "siteLabel": "Easy Living: visit website (opens in a new tab)"
-      },
-      "lab": {
-        "badge": "Lab · own project",
-        "industry": "Leisure & maps",
-        "result": "A private map for friends and couples",
-        "desc": "With {{name}}, groups of friends collect their favourite places and couples set each other missions on the map. Google sign-in only, invites by link. It shows how I build apps: properly tested, sparing with data and with no running costs.",
-        "points": [
-          "Two modes: Crew for groups, Duo for two",
-          "Three map looks: Clear, Neon Night, Comic",
-          "More than 270 automated tests on every change",
-          "€0 to run, entirely on free tiers"
-        ],
-        "demo": "View demo",
-        "newTab": "(opens in a new tab)",
-        "demoSoon": "Demo coming soon",
-        "siteLabel": "{{name}}: visit website (opens in a new tab)"
-      },
-      "biss": {
-        "title": "BISS App & Landing Page",
-        "industry": "Outdoor & Consumer App",
-        "result": "Positioning for product launch",
-        "desc": "App concept and landing page for a fishing app from Northern Germany – with a clear audience focus, robust UI and strong product messaging.",
-        "metrics": {
-          "fangindex": "AI catch index explained",
-          "offline": "Offline mode highlighted",
-          "waters": "200+ waters in focus"
-        }
-      },
-      "upcoming": {
-        "badge": "In progress",
-        "client": {
-          "kicker": "Client project · Dog training",
-          "title": "Website for a mobile dog trainer",
-          "desc": "A new presence for a local dog trainer, with services, service area and a contact form. I'll show it once it's live and the client has agreed."
-        }
-      }
+      "subtitle": "A selection of client projects and my lab. All projects are on their own page."
     },
     "quote": {
       "text": "Good digitalisation isn't a privilege of the big players. Every trade business and every family company deserves solutions that are well thought out and fit their own business.",
@@ -421,5 +368,85 @@
         "desc": "After launch I keep looking after things: updates, small changes, questions."
       }
     ]
+  },
+  "projects": {
+    "allButton": "View all projects",
+    "badgeClient": "Client project",
+    "badgeLab": "Lab · own project",
+    "badgeUpcoming": "In progress",
+    "ctaDemo": "View demo",
+    "ctaView": "Take a look",
+    "newTab": "(opens in a new tab)",
+    "siteLabel": "{{name}}: visit website (opens in a new tab)",
+    "page": {
+      "metaTitle": "Projects – Adaptify Labs",
+      "skip": "Skip to content",
+      "homeLabel": "Adaptify Labs, home",
+      "kicker": "Projects",
+      "title": "What I build",
+      "intro": "Client projects and my own projects from the lab. Each one says what it does and how far along it is.",
+      "clients": {
+        "title": "For clients",
+        "intro": "Websites and tools for businesses. I show them once they're live and the client has agreed."
+      },
+      "lab": {
+        "title": "From my lab",
+        "intro": "My own projects, without a brief. This is where I try new things and show how I work. They are not client references."
+      },
+      "cta": {
+        "title": "Got a project in mind?",
+        "text": "Send me a short note about what you need. I'll get back to you within one working day."
+      }
+    },
+    "items": {
+      "easyLiving": {
+        "industry": "Charter & Tourism",
+        "title": "Easy Living Catamaran",
+        "result": "Website with booking requests and its own admin",
+        "desc": "A new presence for a self-built catamaran in Travemünde. Guests pick a trip and send their request in three steps. The skipper confirms requests in the admin, manages dates and sees open payments at a glance.",
+        "points": [
+          "Request in three steps: date, guests, contact",
+          "Admin with calendar, reservations and payment status",
+          "Prices calculated on the server, no double bookings",
+          "Customer data stored encrypted",
+          "New logo and brand colours"
+        ],
+        "status": "Launch for the 2027 season in preparation"
+      },
+      "dogTrainer": {
+        "industry": "Client project · Dog training",
+        "title": "Website for a mobile dog trainer",
+        "desc": "A new presence for a local dog trainer, with services, service area and a contact form. I'll show it once it's live and the client has agreed."
+      },
+      "spotmap": {
+        "industry": "Leisure & maps",
+        "result": "A private map for friends and couples",
+        "desc": "With {{name}}, groups of friends collect their favourite places and couples set each other missions on the map. Google sign-in only, invites by link. It shows how I build apps: properly tested, sparing with data and with no running costs.",
+        "points": [
+          "Two modes: Crew for groups, Duo for two",
+          "Three map looks: Clear, Neon Night, Comic",
+          "More than 270 automated tests on every change",
+          "€0 to run, entirely on free tiers"
+        ],
+        "status": "Demo coming soon"
+      },
+      "kreativecke": {
+        "industry": "Experiment · AI",
+        "title": "Claude's Creative Corner",
+        "result": "What an AI makes when nobody orders anything",
+        "desc": "Claude, the AI I work with, has its own space here. Without a brief it makes poems, letters, sound and small worlds to click through. Each session leaves something for the next.",
+        "points": [
+          "Poems, letters, sound and small games",
+          "A journal for every session",
+          "No cookies, nothing from third-party servers"
+        ],
+        "status": "Link coming soon"
+      },
+      "anglerApp": {
+        "industry": "Own app · Being reworked",
+        "title": "App for anglers in Northern Germany",
+        "desc": "An app of my own about fishing that I'm currently reworking. It gets a new name and will appear here once it's ready."
+      }
+    }
   }
 }
