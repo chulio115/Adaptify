@@ -3,6 +3,7 @@
     "problem": "Problem",
     "services": "Leistungen",
     "technology": "Arbeitsweise",
+    "projects": "Projekte",
     "about": "Über mich",
     "bookCall": "Erstgespräch",
     "backToHome": "Zurück zur Startseite",
@@ -322,61 +323,7 @@
     "cases": {
       "badge": "Projekte",
       "title": "Woran ich arbeite",
-      "subtitle": "Ein Kundenprojekt kurz vor dem Start, eins in Arbeit und eine eigene App aus meinem Labor.",
-      "showcase": "Showcase",
-      "customerProject": "Kundenprojekt",
-      "easyLiving": {
-        "brandEyebrow": "Katamaran",
-        "brandShort": "Easy Living",
-        "title": "Easy Living Katamaran",
-        "industry": "Charter & Tourismus",
-        "result": "Website mit Buchungsanfragen und eigenem Admin",
-        "desc": "Neuer Auftritt für einen selbst gebauten Katamaran in Travemünde. Gäste wählen einen Törn und schicken ihre Anfrage in drei Schritten. Der Skipper bestätigt im eigenen Admin, pflegt seine Termine und sieht offene Zahlungen auf einen Blick.",
-        "points": [
-          "Anfrage in drei Schritten: Termin, Personen, Kontakt",
-          "Admin mit Kalender, Reservierungen und Zahlungsstatus",
-          "Preis berechnet der Server, keine Doppelbuchungen",
-          "Kundendaten verschlüsselt gespeichert",
-          "Neues Logo und eigene Markenfarben"
-        ],
-        "status": "Start zur Saison 2027 in Vorbereitung",
-        "siteLabel": "Easy Living: Website ansehen (öffnet in neuem Tab)"
-      },
-      "lab": {
-        "badge": "Labor · eigenes Projekt",
-        "industry": "Freizeit & Karten",
-        "result": "Private Karte für Freundeskreise und Paare",
-        "desc": "Mit {{name}} sammeln Freundeskreise ihre Lieblingsorte, und Paare stellen sich Missionen auf der Karte. Login nur mit Google, Einladung per Link. Daran zeige ich, wie ich Apps baue: sauber getestet, sparsam mit Daten und ohne laufende Kosten.",
-        "points": [
-          "Zwei Modi: Crew für Gruppen, Duo für zwei",
-          "Drei Karten-Looks: Klar, Neon-Nacht, Comic",
-          "Über 270 automatische Tests bei jeder Änderung",
-          "0 € Betrieb, komplett im kostenlosen Tarif"
-        ],
-        "demo": "Demo ansehen",
-        "newTab": "(öffnet in neuem Tab)",
-        "demoSoon": "Demo folgt in Kürze",
-        "siteLabel": "{{name}}: Website ansehen (öffnet in neuem Tab)"
-      },
-      "biss": {
-        "title": "BISS App & Landing Page",
-        "industry": "Outdoor & Consumer App",
-        "result": "Positionierung für Produkt-Launch",
-        "desc": "App-Konzept und Landingpage für eine Angel-App aus Norddeutschland. Klare Zielgruppe, robuste Oberfläche, starke Produktbotschaft.",
-        "metrics": {
-          "fangindex": "KI-Fangindex erklärt",
-          "offline": "Offline-Modus prominent",
-          "waters": "200+ Gewässer im Fokus"
-        }
-      },
-      "upcoming": {
-        "badge": "In Arbeit",
-        "client": {
-          "kicker": "Kundenprojekt · Hundetraining",
-          "title": "Website für eine mobile Hundetrainerin",
-          "desc": "Ein neuer Auftritt für eine Hundetrainerin aus der Region, mit Angeboten, Einsatzgebiet und Kontaktformular. Ich zeige die Seite, sobald sie live ist und die Kundin zugestimmt hat."
-        }
-      }
+      "subtitle": "Eine Auswahl aus Kundenprojekten und meinem Labor. Alle Projekte stehen auf einer eigenen Seite."
     },
     "quote": {
       "text": "Gute Digitalisierung ist kein Privileg der Großen. Jeder Handwerksbetrieb und jedes Familienunternehmen verdient Lösungen, die durchdacht sind und zum eigenen Betrieb passen.",
@@ -421,5 +368,85 @@
         "desc": "Nach dem Start kümmere ich mich weiter: Updates, kleine Änderungen, Fragen."
       }
     ]
+  },
+  "projects": {
+    "allButton": "Alle Projekte ansehen",
+    "badgeClient": "Kundenprojekt",
+    "badgeLab": "Labor · eigenes Projekt",
+    "badgeUpcoming": "In Arbeit",
+    "ctaDemo": "Demo ansehen",
+    "ctaView": "Ansehen",
+    "newTab": "(öffnet in neuem Tab)",
+    "siteLabel": "{{name}}: Website ansehen (öffnet in neuem Tab)",
+    "page": {
+      "metaTitle": "Projekte – Adaptify Labs",
+      "skip": "Zum Inhalt springen",
+      "homeLabel": "Adaptify Labs, Startseite",
+      "kicker": "Projekte",
+      "title": "Was ich baue",
+      "intro": "Kundenprojekte und eigene Projekte aus meinem Labor. Bei jedem steht, was es kann und wie weit es ist.",
+      "clients": {
+        "title": "Für Kunden",
+        "intro": "Websites und Werkzeuge für Betriebe. Ich zeige sie, sobald sie live sind und der Kunde zugestimmt hat."
+      },
+      "lab": {
+        "title": "Aus meinem Labor",
+        "intro": "Eigene Projekte ohne Auftrag. Hier probiere ich Neues aus und zeige, wie ich arbeite. Das sind keine Kundenreferenzen."
+      },
+      "cta": {
+        "title": "Sie haben ein Projekt im Kopf?",
+        "text": "Schreiben Sie mir kurz, worum es geht. Ich melde mich innerhalb eines Werktags."
+      }
+    },
+    "items": {
+      "easyLiving": {
+        "industry": "Charter & Tourismus",
+        "title": "Easy Living Katamaran",
+        "result": "Website mit Buchungsanfragen und eigenem Admin",
+        "desc": "Neuer Auftritt für einen selbst gebauten Katamaran in Travemünde. Gäste wählen einen Törn und schicken ihre Anfrage in drei Schritten. Der Skipper bestätigt im eigenen Admin, pflegt seine Termine und sieht offene Zahlungen auf einen Blick.",
+        "points": [
+          "Anfrage in drei Schritten: Termin, Personen, Kontakt",
+          "Admin mit Kalender, Reservierungen und Zahlungsstatus",
+          "Preis berechnet der Server, keine Doppelbuchungen",
+          "Kundendaten verschlüsselt gespeichert",
+          "Neues Logo und eigene Markenfarben"
+        ],
+        "status": "Start zur Saison 2027 in Vorbereitung"
+      },
+      "dogTrainer": {
+        "industry": "Kundenprojekt · Hundetraining",
+        "title": "Website für eine mobile Hundetrainerin",
+        "desc": "Ein neuer Auftritt für eine Hundetrainerin aus der Region, mit Angeboten, Einsatzgebiet und Kontaktformular. Ich zeige die Seite, sobald sie live ist und die Kundin zugestimmt hat."
+      },
+      "spotmap": {
+        "industry": "Freizeit & Karten",
+        "result": "Private Karte für Freundeskreise und Paare",
+        "desc": "Mit {{name}} sammeln Freundeskreise ihre Lieblingsorte, und Paare stellen sich Missionen auf der Karte. Login nur mit Google, Einladung per Link. Daran zeige ich, wie ich Apps baue: sauber getestet, sparsam mit Daten und ohne laufende Kosten.",
+        "points": [
+          "Zwei Modi: Crew für Gruppen, Duo für zwei",
+          "Drei Karten-Looks: Klar, Neon-Nacht, Comic",
+          "Über 270 automatische Tests bei jeder Änderung",
+          "0 € Betrieb, komplett im kostenlosen Tarif"
+        ],
+        "status": "Demo folgt in Kürze"
+      },
+      "kreativecke": {
+        "industry": "Experiment · KI",
+        "title": "Claudes Kreativecke",
+        "result": "Was eine KI macht, wenn niemand etwas bestellt",
+        "desc": "Claude, die KI, mit der ich arbeite, hat hier einen eigenen Bereich. Ohne Auftrag entstehen Gedichte, Briefe, Klang und kleine Welten zum Anklicken. Jede Sitzung hinterlässt etwas für die nächste.",
+        "points": [
+          "Gedichte, Briefe, Klang und kleine Spiele",
+          "Ein Journal zu jeder Sitzung",
+          "Keine Cookies, nichts von fremden Servern"
+        ],
+        "status": "Link folgt in Kürze"
+      },
+      "anglerApp": {
+        "industry": "Eigene App · In Überarbeitung",
+        "title": "App für Angler in Norddeutschland",
+        "desc": "Eine eigene App rund ums Angeln, die ich gerade überarbeite. Sie bekommt einen neuen Namen und kommt hierher, sobald sie fertig ist."
+      }
+    }
   }
 }

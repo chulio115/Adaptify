@@ -9,7 +9,6 @@ import {
   Bot,
   Palette,
   Headphones,
-  Clock,
   CheckCircle2,
   X,
   Linkedin,
@@ -25,7 +24,8 @@ import {
 import Logo from './Logo';
 import Divider from './Divider';
 import { toolGroups } from '../data/toolIcons';
-import { labProject } from '../data/labProjects';
+import { homeProjects } from '../data/projects';
+import ProjectCard from './ProjectCard';
 import ThemeToggle from './ThemeToggle';
 import LanguageToggle from './LanguageToggle';
 import { useTranslation } from 'react-i18next';
@@ -157,7 +157,7 @@ export default function LandingPage() {
           
           {/* Navigation Links */}
           <div className="flex items-center gap-2 sm:gap-3 md:gap-8">
-            <nav className="hidden md:flex items-center gap-6">
+            <nav className="hidden lg:flex items-center gap-6 whitespace-nowrap">
               <a href="#problem" className="text-sm text-gray-300 hover:text-white transition-colors">
                 {t('nav.problem')}
               </a>
@@ -167,6 +167,9 @@ export default function LandingPage() {
               <a href="#technologie" className="text-sm text-gray-300 hover:text-white transition-colors">
                 {t('nav.technology')}
               </a>
+              <Link to="/projekte" className="text-sm text-gray-300 hover:text-white transition-colors">
+                {t('nav.projects')}
+              </Link>
               <Link to="/ueber-uns" className="text-sm text-gray-300 hover:text-white transition-colors">
                 {t('nav.about')}
               </Link>
@@ -196,7 +199,7 @@ export default function LandingPage() {
             {/* Mobile Menu Button */}
             <button 
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="md:hidden w-10 h-10 flex items-center justify-center rounded-full bg-surface border border-line"
+              className="lg:hidden w-10 h-10 flex items-center justify-center rounded-full bg-surface border border-line"
               aria-label="Menü öffnen"
             >
               <div className="space-y-1.5">
@@ -209,7 +212,7 @@ export default function LandingPage() {
         </div>
         
         {/* Mobile Menu Panel */}
-        <div className={`md:hidden absolute top-full left-0 right-0 bg-surface border-b border-line transition-all duration-300 ${
+        <div className={`lg:hidden absolute top-full left-0 right-0 bg-surface border-b border-line transition-all duration-300 ${
           mobileMenuOpen ? 'opacity-100 visible' : 'opacity-0 invisible'
         }`}>
           <nav className="flex flex-col p-6 gap-2">
@@ -234,6 +237,13 @@ export default function LandingPage() {
             >
               {t('nav.technology')}
             </a>
+            <Link 
+              to="/projekte" 
+              onClick={() => setMobileMenuOpen(false)}
+              className="text-lg text-white hover:text-cyan-400 transition-colors py-3 px-4 rounded-xl hover:bg-white/5"
+            >
+              {t('nav.projects')}
+            </Link>
             <Link 
               to="/ueber-uns" 
               onClick={() => setMobileMenuOpen(false)}
@@ -571,154 +581,16 @@ export default function LandingPage() {
           </div>
 
           <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
-            {/* Easy Living: Link erst setzen, wenn die Seite unter eigener Domain mit HTTPS und Impressum läuft */}
-            {(() => {
-              const easyLivingUrl = null; // später z. B. 'https://katamaran-easy-living.de'
-              const ring = 'shrink-0 w-20 h-20 rounded-full bg-ink border border-line flex items-center justify-center';
-              const logo = (
-                <div className="w-16 h-16 rounded-full overflow-hidden ring-1 ring-white/10 bg-[#001D3D]">
-                  <img
-                    src="/project-logos/easy-living-modern-icon.svg"
-                    alt=""
-                    width="64"
-                    height="64"
-                    loading="lazy"
-                    decoding="async"
-                    className="w-full h-full object-cover"
-                  />
-                </div>
-              );
-              return (
-                <article
-                  aria-labelledby="easy-living-title"
-                  className="relative rounded-3xl p-8 border border-line bg-surface flex flex-col"
-                >
-                  <div className="absolute -top-3 left-6 flex gap-2">
-                    <div className="px-3 py-1 bg-brand text-brand-on text-xs font-semibold rounded-full">
-                      {t('about.cases.showcase')}
-                    </div>
-                    <div className="px-3 py-1 bg-surface border border-brand-2/50 text-brand-2 text-xs font-semibold rounded-full">
-                      {t('about.cases.customerProject')}
-                    </div>
-                  </div>
-                  <div className="flex items-start justify-between gap-6 mb-6">
-                    <div className="min-w-0">
-                      <p className="text-xs text-gray-500 uppercase tracking-wider mb-2">{t('about.cases.easyLiving.industry')}</p>
-                      <h3 id="easy-living-title" className="text-2xl font-bold mb-2 text-balance">{t('about.cases.easyLiving.title')}</h3>
-                      <p className="text-cyan-400 font-semibold">{t('about.cases.easyLiving.result')}</p>
-                    </div>
-                    {easyLivingUrl ? (
-                      <a
-                        href={easyLivingUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={t('about.cases.easyLiving.siteLabel')}
-                        className={`${ring} transition-colors duration-200 hover:border-brand`}
-                      >
-                        {logo}
-                      </a>
-                    ) : (
-                      <div className={ring}>{logo}</div>
-                    )}
-                  </div>
-                  <p className="text-gray-400 text-sm mb-6 leading-relaxed">{t('about.cases.easyLiving.desc')}</p>
-                  <ul className="space-y-2 mb-8">
-                    {t('about.cases.easyLiving.points', { returnObjects: true }).map((point) => (
-                      <li key={point} className="flex items-start gap-2 text-sm text-gray-300">
-                        <CheckCircle2 className="w-4 h-4 mt-0.5 shrink-0 text-cyan-400" aria-hidden="true" />
-                        {point}
-                      </li>
-                    ))}
-                  </ul>
-                  <p className="mt-auto inline-flex items-center gap-2 text-sm text-gray-500">
-                    <Clock className="w-4 h-4" aria-hidden="true" />
-                    {t('about.cases.easyLiving.status')}
-                  </p>
-                </article>
-              );
-            })()}
+            {homeProjects().map((project) => (
+              <ProjectCard key={project.id} project={project} />
+            ))}
+          </div>
 
-            {/* Labor: eigenes Projekt, keine Kundenreferenz. Name und Demo-Schalter in src/data/labProjects.js */}
-            <article
-              aria-labelledby="lab-project-title"
-              className="relative rounded-3xl p-8 border border-line bg-surface flex flex-col"
-            >
-              <div className="absolute -top-3 left-6 px-3 py-1 bg-surface border border-brand-2/50 text-brand-2 text-xs font-semibold rounded-full">
-                {t('about.cases.lab.badge')}
-              </div>
-              <div className="flex items-start justify-between gap-6 mb-6">
-                <div className="min-w-0">
-                  <p className="text-xs text-gray-500 uppercase tracking-wider mb-2">{t('about.cases.lab.industry')}</p>
-                  <h3 id="lab-project-title" className="text-2xl font-bold mb-2 text-balance">{labProject.name}</h3>
-                  <p className="text-cyan-400 font-semibold">{t('about.cases.lab.result')}</p>
-                </div>
-                {(() => {
-                  const logo = (
-                    <img
-                      src={labProject.logoSrc}
-                      alt=""
-                      width="56"
-                      height="56"
-                      loading="lazy"
-                      decoding="async"
-                      className="w-14 h-14"
-                    />
-                  );
-                  const ring = 'shrink-0 w-20 h-20 rounded-full bg-ink border border-line flex items-center justify-center';
-                  return labProject.demoLive ? (
-                    <a
-                      href={labProject.siteUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={t('about.cases.lab.siteLabel', { name: labProject.name })}
-                      className={`${ring} transition-colors duration-200 hover:border-brand`}
-                    >
-                      {logo}
-                    </a>
-                  ) : (
-                    <div className={ring}>{logo}</div>
-                  );
-                })()}
-              </div>
-              <p className="text-gray-400 text-sm mb-6 leading-relaxed">{t('about.cases.lab.desc', { name: labProject.name })}</p>
-              <ul className="space-y-2 mb-8">
-                {t('about.cases.lab.points', { returnObjects: true }).map((point) => (
-                  <li key={point} className="flex items-start gap-2 text-sm text-gray-300">
-                    <CheckCircle2 className="w-4 h-4 mt-0.5 shrink-0 text-cyan-400" aria-hidden="true" />
-                    {point}
-                  </li>
-                ))}
-              </ul>
-              <div className="mt-auto">
-                {labProject.demoLive ? (
-                  <a
-                    href={labProject.demoUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn-secondary px-5 py-2.5 text-sm"
-                  >
-                    {t('about.cases.lab.demo')}
-                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                    <span className="sr-only">{t('about.cases.lab.newTab')}</span>
-                  </a>
-                ) : (
-                  <p className="inline-flex items-center gap-2 text-sm text-gray-500">
-                    <Clock className="w-4 h-4" aria-hidden="true" />
-                    {t('about.cases.lab.demoSoon')}
-                  </p>
-                )}
-              </div>
-            </article>
-
-            <div className="relative rounded-3xl p-8 border border-dashed border-line flex flex-col justify-center">
-              <div className="absolute -top-3 left-6 px-3 py-1 bg-surface border border-line text-gray-400 text-xs font-semibold rounded-full">
-                {t('about.cases.upcoming.badge')}
-              </div>
-              <Clock className="w-8 h-8 text-brand-2 mb-5" strokeWidth={1.5} aria-hidden="true" />
-              <p className="text-xs text-gray-500 uppercase tracking-wider mb-2">{t('about.cases.upcoming.client.kicker')}</p>
-              <h3 className="text-xl font-bold mb-3">{t('about.cases.upcoming.client.title')}</h3>
-              <p className="text-gray-400 text-sm leading-relaxed">{t('about.cases.upcoming.client.desc')}</p>
-            </div>
+          <div className="mt-12 text-center">
+            <Link to="/projekte" className="btn-secondary px-6 py-3 text-sm">
+              {t('projects.allButton')}
+              <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
           </div>
         </div>
       </section>
@@ -817,6 +689,7 @@ export default function LandingPage() {
             <div>
               <h4 className="text-xs font-semibold tracking-[0.2em] text-gray-400 uppercase mb-4">{t('footer.company')}</h4>
               <ul className="space-y-2.5 text-sm text-gray-500">
+                <li><Link to="/projekte" className="hover:text-white transition-colors">{t('nav.projects')}</Link></li>
                 <li><Link to="/ueber-uns" className="hover:text-white transition-colors">{t('nav.about')}</Link></li>
                 <li><Link to="/impressum" className="hover:text-white transition-colors">{t('footer.legal.imprint')}</Link></li>
                 <li><Link to="/datenschutz" className="hover:text-white transition-colors">{t('footer.legal.privacy')}</Link></li>

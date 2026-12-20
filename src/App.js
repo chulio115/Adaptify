@@ -9,6 +9,7 @@ const Impressum = lazy(() => import('./pages/Impressum'));
 const Datenschutz = lazy(() => import('./pages/Datenschutz'));
 // AGB vorübergehend offline, bis ein Anwalt sie geprüft hat (src/pages/AGB.jsx bleibt erhalten)
 const UeberUns = lazy(() => import('./pages/UeberUns'));
+const Projekte = lazy(() => import('./pages/Projekte'));
 
 // Loading fallback component
 const PageLoader = () => (
@@ -55,6 +56,11 @@ function App() {
           } />
           {/* AGB offline bis zur anwaltlichen Prüfung */}
           <Route path="/agb" element={<Navigate to="/" replace />} />
+          <Route path="/projekte" element={
+            <Suspense fallback={<PageLoader />}>
+              <Projekte />
+            </Suspense>
+          } />
           <Route path="/ueber-uns" element={
             <Suspense fallback={<PageLoader />}>
               <UeberUns />
