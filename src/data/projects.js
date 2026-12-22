@@ -41,6 +41,18 @@ export const projects = [
     linkLive: true,
   },
   {
+    id: 'monatsblick',
+    kind: 'lab',
+    status: 'live',
+    featured: false,
+    name: 'Monatsblick',
+    logo: { src: '/project-logos/monatsblick-icon.svg' },
+    url: 'https://monatsblick.netlify.app',
+    cta: { href: 'https://monatsblick.netlify.app', labelKey: 'projects.ctaView' },
+    // Impressum und Datenschutz sind live, geprüft am 23.12.2026
+    linkLive: true,
+  },
+  {
     id: 'kreativecke',
     kind: 'lab',
     status: 'live',
