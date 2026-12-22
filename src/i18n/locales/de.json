@@ -430,6 +430,18 @@
         ],
         "status": "Demo folgt in Kürze"
       },
+      "monatsblick": {
+        "industry": "Alltag & Finanzen",
+        "result": "Gemeinsam sehen, was im Monat übrig bleibt",
+        "desc": "Mit {{name}} führt ein Haushalt Einnahmen, Ausgaben und Raten an einem Ort statt in Tabellen und Chatverläufen. Alle Mitglieder arbeiten mit demselben Stand. Auf der Startseite der App können Sie einen Beispielmonat ohne Anmeldung ausprobieren.",
+        "points": [
+          "Einladung per Link, getrennte Rechte für Verwaltung und Mitglieder",
+          "Tankbeleg fotografieren statt abtippen",
+          "Der Server prüft bei jedem Abruf, wer die Daten sehen darf",
+          "Über 80 automatische Tests bei jeder Änderung"
+        ],
+        "status": "Link folgt in Kürze"
+      },
       "kreativecke": {
         "industry": "Experiment · KI",
         "title": "Claudes Kreativecke",

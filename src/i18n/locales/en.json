@@ -430,6 +430,18 @@
         ],
         "status": "Demo coming soon"
       },
+      "monatsblick": {
+        "industry": "Everyday life & finances",
+        "result": "See together what's left at the end of the month",
+        "desc": "With {{name}}, a household keeps income, expenses and instalments in one place instead of in spreadsheets and chat threads. All members work from the same figures. You can try a sample month on the app's home page without signing in. The app is in German.",
+        "points": [
+          "Invites by link, separate rights for owners and members",
+          "Photograph a fuel receipt instead of typing it in",
+          "The server checks on every request who may see the data",
+          "More than 80 automated tests on every change"
+        ],
+        "status": "Link coming soon"
+      },
       "kreativecke": {
         "industry": "Experiment · AI",
         "title": "Claude's Creative Corner",
