@@ -28,6 +28,12 @@ export const projects = [
     featured: true,
   },
   {
+    id: 'restaurant',
+    kind: 'client',
+    status: 'upcoming',
+    featured: false,
+  },
+  {
     id: 'spotmap',
     kind: 'lab',
     status: 'live',
