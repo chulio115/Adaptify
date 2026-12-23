@@ -418,6 +418,11 @@
         "title": "Website für eine mobile Hundetrainerin",
         "desc": "Ein neuer Auftritt für eine Hundetrainerin aus der Region, mit Angeboten, Einsatzgebiet und Kontaktformular. Ich zeige die Seite, sobald sie live ist und die Kundin zugestimmt hat."
       },
+      "restaurant": {
+        "industry": "Gastronomie",
+        "title": "Restaurant in der Region",
+        "desc": "Neuer Webauftritt für ein Restaurant. Der erste Prototyp steht."
+      },
       "spotmap": {
         "industry": "Freizeit & Karten",
         "result": "Private Karte für Freundeskreise und Paare",

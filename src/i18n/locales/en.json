@@ -418,6 +418,11 @@
         "title": "Website for a mobile dog trainer",
         "desc": "A new presence for a local dog trainer, with services, service area and a contact form. I'll show it once it's live and the client has agreed."
       },
+      "restaurant": {
+        "industry": "Hospitality",
+        "title": "Local restaurant",
+        "desc": "A new website for a restaurant. The first prototype is ready."
+      },
       "spotmap": {
         "industry": "Leisure & maps",
         "result": "A private map for friends and couples",
